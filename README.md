@@ -122,9 +122,7 @@ Hazard
 
 `Hazard` -> The shot lands in a bunker, water, trees, or another penalty area.
 
-## TODO List
-
-- **Data Cleansing/Features**
-- **Model Prep - Bayesian Network**
-- **Visualization**
-- **Explenation and zoom**
+## Data used from
+https://hackmotion.com/golf-club-distances-by-handicap/
+https://www.kaggle.com/datasets/jamieb122/golf-swing-and-trajectory-data
+https://www.kaggle.com/datasets/evancallaghan/pga-tour-strokes-gained-baseline-values
