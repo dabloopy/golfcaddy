@@ -46,7 +46,8 @@ never calls Python.
 twice, in TypeScript for the device and in Python for artifact generation. Both must reproduce
 `ml/fixtures/golden-v1.json` to `1e-9`, or the build is red. The scoring path contains no RNG:
 cross-language parity of random draws is unachievable, so the integral uses fixed quadrature nodes
-shipped as data. Fixtures regenerate byte-identically.
+shipped as data. Fixtures regenerate byte-identically on a given CPU architecture — see
+[Regenerating the fixtures](#regenerating-the-fixtures).
 
 ## Layout
 
@@ -61,7 +62,7 @@ docs/               Architecture, API spec, deployment & QA report
 
 ## Getting started
 
-**Prerequisites:** Node 20+, [pnpm](https://pnpm.io) 9+, and — only if you intend to work on `ml/` —
+**Prerequisites:** Node 22+, [pnpm](https://pnpm.io) 9+, and — only if you intend to work on `ml/` —
 Python 3.11+ with [uv](https://docs.astral.sh/uv/). Docker is an alternative to installing `uv`
 locally (see below).
 
@@ -76,20 +77,33 @@ Drizzle migrations.
 ### Working on the model
 
 ```bash
-pnpm ml:export        # regenerate model-v1.json + golden fixtures
 pnpm ml:test          # pytest + hypothesis property tests
 ```
 
-Regeneration is deterministic: the same inputs produce byte-identical fixtures. If a regeneration
-changes them, the model changed — that's a real diff, not noise.
-
-Without `uv` installed, use the container instead:
+Without `uv` installed locally, use the container:
 
 ```bash
 docker compose run --rm ml pytest
 docker compose run --rm ml ruff check .
+```
+
+### Regenerating the fixtures
+
+**Always regenerate through the container**, never with a local `pnpm ml:export`:
+
+```bash
 docker compose run --rm ml python -m caddybot_ml.export
 ```
+
+The fixtures are a build output, and the compose service pins `linux/amd64` for a reason.
+`libm` transcendentals (`exp`, `pow`, `sin`) differ by one unit in the last place between
+arm64 and x86_64, and the ballistics ODE amplifies that — so identical source produces
+different *bytes* on an Apple Silicon machine than on CI. The values still agree far inside
+the `1e-9` parity tolerance, and both test suites pass against either build, but the
+byte-identity gate needs one canonical producing architecture.
+
+Regenerating natively on arm64 will therefore appear to "change" the fixtures when nothing
+changed. Use the container and the diff means what it says: a genuine model change.
 
 ## Testing
 

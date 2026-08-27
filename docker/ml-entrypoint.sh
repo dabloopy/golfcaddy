@@ -6,6 +6,6 @@
 set -e
 
 cd /workspace/ml
-uv sync --frozen 2>/dev/null || uv sync
+uv sync --frozen --extra dev 2>/dev/null || uv sync --extra dev
 
 exec uv run "$@"

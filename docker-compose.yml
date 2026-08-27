@@ -13,6 +13,11 @@
 
 services:
   ml:
+    # Pinned: golden-v1.json is a build output and libm transcendentals (exp/pow/sin)
+    # differ by an ULP between arm64 and x86_64, so the same source produces different
+    # BYTES on each. Values still agree far inside the 1e-9 parity tolerance, but the
+    # byte-identity gate needs one canonical producing architecture. CI runs x86_64.
+    platform: linux/amd64
     build:
       context: .
       dockerfile: Dockerfile

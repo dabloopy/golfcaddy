@@ -19,7 +19,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.8356729146590913,
           "baseDistanceYd": 145.41,
-          "elevationDeltaYd": 4.691105070791746,
+          "elevationDeltaYd": 4.691105070791745,
           "windDeltaYd": 22.492086368524042
         },
         "playsLikeYd": 174.42886435397486
@@ -150,7 +150,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.5958451203030302,
           "baseDistanceYd": 209.87,
-          "elevationDeltaYd": -7.7434747809614235,
+          "elevationDeltaYd": -7.743474780961423,
           "factors": [
             "-8 yd downhill",
             "-1 yd wind",
@@ -194,7 +194,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.226347537878787,
           "baseDistanceYd": 170.0,
-          "elevationDeltaYd": -10.291618226324312,
+          "elevationDeltaYd": -10.29161822632431,
           "windDeltaYd": 7.920894429660626
         },
         "playsLikeYd": 158.40292866545752
@@ -325,7 +325,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -17.18143629409091,
           "baseDistanceYd": 222.36,
-          "elevationDeltaYd": 1.0444686913854944,
+          "elevationDeltaYd": 1.0444686913854941,
           "factors": [
             "+1 yd uphill",
             "+35 yd wind",
@@ -369,7 +369,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.951423767840908,
           "baseDistanceYd": 136.77,
-          "elevationDeltaYd": 11.858321263402553,
+          "elevationDeltaYd": 11.858321263402551,
           "windDeltaYd": -9.173514898646554
         },
         "playsLikeYd": 133.50338259691512
@@ -500,7 +500,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.490021649242426,
           "baseDistanceYd": 171.35,
-          "elevationDeltaYd": -11.345090958152785,
+          "elevationDeltaYd": -11.345090958152781,
           "factors": [
             "-11 yd downhill",
             "-15 yd wind",
@@ -544,8 +544,8 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.760480196060609,
           "baseDistanceYd": 169.72,
-          "elevationDeltaYd": 14.24439198079183,
-          "windDeltaYd": 0.0987577916169458
+          "elevationDeltaYd": 14.244391980791827,
+          "windDeltaYd": 0.09875779161694578
         },
         "playsLikeYd": 174.30266957634817
       }
@@ -675,7 +675,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.772129538522726,
           "baseDistanceYd": 194.79,
-          "elevationDeltaYd": 10.381658630754094,
+          "elevationDeltaYd": 10.381658630754092,
           "factors": [
             "+10 yd uphill",
             "-13 yd wind",
@@ -719,7 +719,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.53904234469697,
           "baseDistanceYd": 71.11,
-          "elevationDeltaYd": -15.441929359707956,
+          "elevationDeltaYd": -15.441929359707952,
           "windDeltaYd": -9.886757363925556
         },
         "playsLikeYd": 42.24227093166952
@@ -850,7 +850,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.2310694096969685,
           "baseDistanceYd": 215.92,
-          "elevationDeltaYd": 9.364202060697536,
+          "elevationDeltaYd": 9.364202060697535,
           "factors": [
             "+9 yd uphill",
             "+35 yd wind",
@@ -894,7 +894,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.067410203636365,
           "baseDistanceYd": 130.32,
-          "elevationDeltaYd": 0.9814404082846457,
+          "elevationDeltaYd": 0.9814404082846455,
           "windDeltaYd": 26.004214105889186
         },
         "playsLikeYd": 146.23824431053745
@@ -1025,7 +1025,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.7187353850000008,
           "baseDistanceYd": 178.97,
-          "elevationDeltaYd": -8.904995998105639,
+          "elevationDeltaYd": -8.904995998105637,
           "factors": [
             "-9 yd downhill",
             "-8 yd wind",
@@ -1069,7 +1069,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.0455774598863634,
           "baseDistanceYd": 103.49,
-          "elevationDeltaYd": 9.472250546013276,
+          "elevationDeltaYd": 9.472250546013274,
           "windDeltaYd": 0.9475510691312508
         },
         "playsLikeYd": 111.86422415525816
@@ -1200,7 +1200,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.677251761250001,
           "baseDistanceYd": 182.79,
-          "elevationDeltaYd": -11.183018230179172,
+          "elevationDeltaYd": -11.18301823017917,
           "factors": [
             "-11 yd downhill",
             "+2 yd wind",
@@ -1241,7 +1241,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -18.728487026212125,
           "baseDistanceYd": 204.34,
-          "elevationDeltaYd": 4.8081575965504655,
+          "elevationDeltaYd": 4.808157596550465,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 190.41967057033835
@@ -1369,7 +1369,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.672177416287879,
           "baseDistanceYd": 109.03,
-          "elevationDeltaYd": -9.589303071771997,
+          "elevationDeltaYd": -9.589303071771996,
           "factors": [
             "-10 yd downhill",
             "+2 yd altitude/temp"
@@ -1412,7 +1412,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.0324477016666673,
           "baseDistanceYd": 223.63,
-          "elevationDeltaYd": -19.69183644879376,
+          "elevationDeltaYd": -19.691836448793758,
           "windDeltaYd": -26.93380401630315
         },
         "playsLikeYd": 174.97191183323642
@@ -1543,7 +1543,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.47016317878788,
           "baseDistanceYd": 73.54,
-          "elevationDeltaYd": -10.5887515609426,
+          "elevationDeltaYd": -10.588751560942596,
           "factors": [
             "-11 yd downhill",
             "+11 yd wind",
@@ -1587,7 +1587,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -14.395195091136365,
           "baseDistanceYd": 190.49,
-          "elevationDeltaYd": 1.665747481951004,
+          "elevationDeltaYd": 1.6657474819510039,
           "windDeltaYd": 23.443734300751483
         },
         "playsLikeYd": 201.20428669156613
@@ -1718,7 +1718,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 2.180398883484849,
           "baseDistanceYd": 159.56,
-          "elevationDeltaYd": -8.094632358237583,
+          "elevationDeltaYd": -8.09463235823758,
           "factors": [
             "-8 yd downhill",
             "-3 yd wind",
@@ -1762,7 +1762,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.5993420104545475,
           "baseDistanceYd": 208.92,
-          "elevationDeltaYd": 22.28500009637154,
+          "elevationDeltaYd": 22.285000096371537,
           "windDeltaYd": 40.064160800565446
         },
         "playsLikeYd": 264.6698188864824
@@ -1893,7 +1893,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.388827667007577,
           "baseDistanceYd": 172.79,
-          "elevationDeltaYd": 2.3500545556173624,
+          "elevationDeltaYd": 2.350054555617362,
           "factors": [
             "+2 yd uphill",
             "-12 yd wind",
@@ -1937,7 +1937,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.137749605340911,
           "baseDistanceYd": 211.41,
-          "elevationDeltaYd": 10.390662671197074,
+          "elevationDeltaYd": 10.390662671197072,
           "windDeltaYd": 12.64797851628402
         },
         "playsLikeYd": 225.3108915821402
@@ -2068,7 +2068,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.370246185454546,
           "baseDistanceYd": 144.81,
-          "elevationDeltaYd": 2.728224254222455,
+          "elevationDeltaYd": 2.7282242542224546,
           "factors": [
             "+3 yd uphill",
             "+33 yd wind",
@@ -2112,7 +2112,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.693243816477275,
           "baseDistanceYd": 131.55,
-          "elevationDeltaYd": -16.04520006938751,
+          "elevationDeltaYd": -16.045200069387505,
           "windDeltaYd": 18.519215934300966
         },
         "playsLikeYd": 126.3307720484362
@@ -2240,7 +2240,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.7373609101515175,
           "baseDistanceYd": 121.24,
-          "elevationDeltaYd": -11.786288939858727,
+          "elevationDeltaYd": -11.786288939858723,
           "factors": [
             "-12 yd downhill",
             "-8 yd altitude/temp"
@@ -2283,7 +2283,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.639261661931818,
           "baseDistanceYd": 138.75,
-          "elevationDeltaYd": 11.426127322139589,
+          "elevationDeltaYd": 11.426127322139587,
           "windDeltaYd": 25.59574851006211
         },
         "playsLikeYd": 172.1326141702699
@@ -2414,7 +2414,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.8760946940909107,
           "baseDistanceYd": 202.71,
-          "elevationDeltaYd": -12.857769752573155,
+          "elevationDeltaYd": -12.857769752573153,
           "factors": [
             "-13 yd downhill",
             "-4 yd altitude/temp"
@@ -2457,7 +2457,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.731659793030303,
           "baseDistanceYd": 220.24,
-          "elevationDeltaYd": 9.841416204175392,
+          "elevationDeltaYd": 9.84141620417539,
           "windDeltaYd": -11.707983886871725
         },
         "playsLikeYd": 211.6417725242734
@@ -2588,7 +2588,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.546526002537881,
           "baseDistanceYd": 218.33,
-          "elevationDeltaYd": 2.503123243147995,
+          "elevationDeltaYd": 2.5031232431479946,
           "factors": [
             "+3 yd uphill",
             "-22 yd wind",
@@ -2632,7 +2632,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.5953715966666675,
           "baseDistanceYd": 182.03,
-          "elevationDeltaYd": -19.997973823855027,
+          "elevationDeltaYd": -19.997973823855023,
           "windDeltaYd": 25.73124924409263
         },
         "playsLikeYd": 186.16790382357092
@@ -2763,7 +2763,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.181182053750001,
           "baseDistanceYd": 85.59,
-          "elevationDeltaYd": 6.879086898435498,
+          "elevationDeltaYd": 6.879086898435496,
           "factors": [
             "+7 yd uphill",
             "+2 yd wind",
@@ -2807,7 +2807,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.861564245454547,
           "baseDistanceYd": 154.1,
-          "elevationDeltaYd": 17.828000077097233,
+          "elevationDeltaYd": 17.82800007709723,
           "windDeltaYd": -21.5091761677626
         },
         "playsLikeYd": 137.55725966388007
@@ -2935,7 +2935,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.1747133920454542,
           "baseDistanceYd": 158.9,
-          "elevationDeltaYd": 12.200474800235733,
+          "elevationDeltaYd": 12.20047480023573,
           "factors": [
             "+12 yd uphill",
             "+1 yd altitude/temp"
@@ -2978,7 +2978,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.695581153181817,
           "baseDistanceYd": 110.86,
-          "elevationDeltaYd": -14.667581881611813,
+          "elevationDeltaYd": -14.66758188161181,
           "windDeltaYd": -0.3916815644741781
         },
         "playsLikeYd": 90.10515540073219
@@ -3106,7 +3106,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.42131287840909165,
           "baseDistanceYd": 143.91,
-          "elevationDeltaYd": 11.615212171442137,
+          "elevationDeltaYd": 11.615212171442135,
           "factors": [
             "+12 yd uphill"
           ],
@@ -3148,10 +3148,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.0354806884848475,
           "baseDistanceYd": 146.54,
-          "elevationDeltaYd": -10.552735399170686,
+          "elevationDeltaYd": -10.552735399170684,
           "windDeltaYd": 1.6871046460092471
         },
-        "playsLikeYd": 133.6388885583537
+        "playsLikeYd": 133.63888855835373
       }
     },
     {
@@ -3276,7 +3276,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.642745389999998,
           "baseDistanceYd": 141.23,
-          "elevationDeltaYd": -8.175668722224387,
+          "elevationDeltaYd": -8.175668722224385,
           "factors": [
             "-8 yd downhill",
             "-4 yd altitude/temp"
@@ -3285,7 +3285,7 @@
           "windDeltaYd": 0.0
         },
         "modelVersion": "v1",
-        "playsLikeYd": 129.4115858877756,
+        "playsLikeYd": 129.41158588777563,
         "recommended": {
           "carryEstimate": {
             "meanYd": 125.256332,
@@ -3319,7 +3319,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -13.439426167803033,
           "baseDistanceYd": 199.9,
-          "elevationDeltaYd": -7.617418214759727,
+          "elevationDeltaYd": -7.617418214759726,
           "windDeltaYd": 4.4473193186191615
         },
         "playsLikeYd": 183.2904749360564
@@ -3450,7 +3450,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.139464168939395,
           "baseDistanceYd": 77.8,
-          "elevationDeltaYd": 11.390111160367677,
+          "elevationDeltaYd": 11.390111160367674,
           "factors": [
             "+11 yd uphill",
             "-8 yd wind",
@@ -3494,7 +3494,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.23703896363636393,
           "baseDistanceYd": 76.65,
-          "elevationDeltaYd": -15.31587279350626,
+          "elevationDeltaYd": -15.315872793506257,
           "windDeltaYd": 3.3371038016140195
         },
         "playsLikeYd": 64.4341920444714
@@ -3622,7 +3622,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.9988902330681824,
           "baseDistanceYd": 80.97,
-          "elevationDeltaYd": 11.696248535428943,
+          "elevationDeltaYd": 11.69624853542894,
           "factors": [
             "+12 yd uphill",
             "-4 yd altitude/temp"
@@ -3665,7 +3665,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.683344444848484,
           "baseDistanceYd": 62.56,
-          "elevationDeltaYd": 14.505509153638203,
+          "elevationDeltaYd": 14.505509153638199,
           "windDeltaYd": -6.123703249381316
         },
         "playsLikeYd": 66.2584614594084
@@ -3796,7 +3796,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.57476774,
           "baseDistanceYd": 83.38,
-          "elevationDeltaYd": -4.123850522884108,
+          "elevationDeltaYd": -4.123850522884107,
           "factors": [
             "-4 yd downhill",
             "+1 yd wind",
@@ -3840,7 +3840,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.508415749128792,
           "baseDistanceYd": 228.61,
-          "elevationDeltaYd": 20.42116372467501,
+          "elevationDeltaYd": 20.421163724675008,
           "windDeltaYd": -5.047747190742161
         },
         "playsLikeYd": 236.47500078480405
@@ -3971,7 +3971,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.011367025454545,
           "baseDistanceYd": 78.68,
-          "elevationDeltaYd": 10.093529336578788,
+          "elevationDeltaYd": 10.093529336578786,
           "factors": [
             "+10 yd uphill",
             "-1 yd wind",
@@ -4015,7 +4015,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.1722121256060607,
           "baseDistanceYd": 60.38,
-          "elevationDeltaYd": 17.251741488746614,
+          "elevationDeltaYd": 17.25174148874661,
           "windDeltaYd": -2.630260102510597
         },
         "playsLikeYd": 72.82926926062994
@@ -4143,7 +4143,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 3.8836064476136363,
           "baseDistanceYd": 186.61,
-          "elevationDeltaYd": -7.212236394825698,
+          "elevationDeltaYd": -7.212236394825697,
           "factors": [
             "-7 yd downhill",
             "+4 yd altitude/temp"
@@ -4186,7 +4186,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.816477376818181,
           "baseDistanceYd": 221.96,
-          "elevationDeltaYd": 7.42833336545718,
+          "elevationDeltaYd": 7.428333365457179,
           "windDeltaYd": 76.1807584906195
         },
         "playsLikeYd": 292.7526144792585
@@ -4317,7 +4317,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.8281100716666672,
           "baseDistanceYd": 201.41,
-          "elevationDeltaYd": 1.4766626326484575,
+          "elevationDeltaYd": 1.4766626326484573,
           "factors": [
             "+1 yd uphill",
             "+50 yd wind",
@@ -4361,7 +4361,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.440225243977273,
           "baseDistanceYd": 212.97,
-          "elevationDeltaYd": 9.949464689491133,
+          "elevationDeltaYd": 9.949464689491132,
           "windDeltaYd": 0.11454703834852495
         },
         "playsLikeYd": 218.59378648386237
@@ -4489,7 +4489,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.5462270209848485,
           "baseDistanceYd": 88.01,
-          "elevationDeltaYd": 1.6117232392931338,
+          "elevationDeltaYd": 1.6117232392931333,
           "factors": [
             "+2 yd uphill",
             "-2 yd altitude/temp"
@@ -4532,7 +4532,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.1377857123106068,
           "baseDistanceYd": 69.47,
-          "elevationDeltaYd": 8.706907108360113,
+          "elevationDeltaYd": 8.706907108360111,
           "windDeltaYd": 4.5569051226833945
         },
         "playsLikeYd": 81.5960265187329
@@ -4663,7 +4663,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.658441076818184,
           "baseDistanceYd": 96.92,
-          "elevationDeltaYd": 0.1890848493025464,
+          "elevationDeltaYd": 0.18908484930254635,
           "factors": [
             "+26 yd wind",
             "-5 yd altitude/temp"
@@ -4706,10 +4706,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.688892942348486,
           "baseDistanceYd": 123.38,
-          "elevationDeltaYd": 20.934394029924782,
+          "elevationDeltaYd": 20.934394029924775,
           "windDeltaYd": 2.391443335107642
         },
-        "playsLikeYd": 140.01694442268396
+        "playsLikeYd": 140.01694442268393
       }
     },
     {
@@ -4834,7 +4834,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.0128019874242433,
           "baseDistanceYd": 100.04,
-          "elevationDeltaYd": -0.6933111141093369,
+          "elevationDeltaYd": -0.6933111141093367,
           "factors": [
             "-1 yd downhill",
             "-3 yd altitude/temp"
@@ -4874,7 +4874,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.448217155757576,
           "baseDistanceYd": 184.24,
-          "elevationDeltaYd": -13.190919248963358,
+          "elevationDeltaYd": -13.190919248963354,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 164.60086359527907
@@ -5005,7 +5005,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.0835113166666686,
           "baseDistanceYd": 88.9,
-          "elevationDeltaYd": -11.291066715494914,
+          "elevationDeltaYd": -11.29106671549491,
           "factors": [
             "-11 yd downhill",
             "+25 yd wind",
@@ -5049,7 +5049,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.957329319090909,
           "baseDistanceYd": 73.64,
-          "elevationDeltaYd": -10.120541457907722,
+          "elevationDeltaYd": -10.12054145790772,
           "windDeltaYd": -1.237943097623409
         },
         "playsLikeYd": 57.32418612537796
@@ -5180,7 +5180,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.38470170170454443,
           "baseDistanceYd": 208.35,
-          "elevationDeltaYd": -9.913448527719218,
+          "elevationDeltaYd": -9.913448527719217,
           "factors": [
             "-10 yd downhill",
             "+17 yd wind"
@@ -5223,7 +5223,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.291231348522729,
           "baseDistanceYd": 160.53,
-          "elevationDeltaYd": 14.253396021234808,
+          "elevationDeltaYd": 14.253396021234805,
           "windDeltaYd": 13.903080857365087
         },
         "playsLikeYd": 179.39524553007718
@@ -5351,7 +5351,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.264489280871213,
           "baseDistanceYd": 214.07,
-          "elevationDeltaYd": -3.6646444602922092,
+          "elevationDeltaYd": -3.6646444602922084,
           "factors": [
             "-4 yd downhill",
             "-4 yd altitude/temp"
@@ -5394,7 +5394,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.439499132765154,
           "baseDistanceYd": 183.83,
-          "elevationDeltaYd": 1.9358686952403559,
+          "elevationDeltaYd": 1.9358686952403557,
           "windDeltaYd": -15.336461707562899
         },
         "playsLikeYd": 162.9899078549123
@@ -5522,7 +5522,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.478743753636364,
           "baseDistanceYd": 72.86,
-          "elevationDeltaYd": 3.6106202176343385,
+          "elevationDeltaYd": 3.6106202176343376,
           "factors": [
             "+4 yd uphill",
             "-3 yd altitude/temp"
@@ -5562,7 +5562,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.5501422508333333,
           "baseDistanceYd": 116.71,
-          "elevationDeltaYd": -17.809991996211277,
+          "elevationDeltaYd": -17.809991996211274,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 95.34986575295538
@@ -5693,7 +5693,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.0248944379545457,
           "baseDistanceYd": 149.79,
-          "elevationDeltaYd": 8.923004078991594,
+          "elevationDeltaYd": 8.923004078991593,
           "factors": [
             "+9 yd uphill",
             "-3 yd wind",
@@ -5737,7 +5737,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.959796590909091,
           "baseDistanceYd": 159.75,
-          "elevationDeltaYd": 7.590406093430791,
+          "elevationDeltaYd": 7.59040609343079,
           "windDeltaYd": -6.583593638540263
         },
         "playsLikeYd": 151.79701586398144
@@ -5868,7 +5868,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.7113540358333341,
           "baseDistanceYd": 161.26,
-          "elevationDeltaYd": -7.689450538303553,
+          "elevationDeltaYd": -7.689450538303552,
           "factors": [
             "-8 yd downhill",
             "-6 yd wind",
@@ -5912,7 +5912,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.9619473757196975,
           "baseDistanceYd": 76.69,
-          "elevationDeltaYd": 6.086731339453398,
+          "elevationDeltaYd": 6.086731339453397,
           "windDeltaYd": -3.9298893241290305
         },
         "playsLikeYd": 70.88489463960465
@@ -6043,7 +6043,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.47389470571969744,
           "baseDistanceYd": 163.67,
-          "elevationDeltaYd": -0.8463798016399696,
+          "elevationDeltaYd": -0.8463798016399694,
           "factors": [
             "-1 yd downhill",
             "-4 yd wind"
@@ -6086,7 +6086,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.00292106003788,
           "baseDistanceYd": 174.49,
-          "elevationDeltaYd": 9.877432365947305,
+          "elevationDeltaYd": 9.877432365947303,
           "windDeltaYd": 7.615003667403404
         },
         "playsLikeYd": 183.97951497331283
@@ -6214,7 +6214,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.632147626060607,
           "baseDistanceYd": 138.04,
-          "elevationDeltaYd": 12.074418234034034,
+          "elevationDeltaYd": 12.074418234034033,
           "factors": [
             "+12 yd uphill",
             "-5 yd altitude/temp"
@@ -6257,10 +6257,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.693017121818183,
           "baseDistanceYd": 68.56,
-          "elevationDeltaYd": -19.77287281278057,
+          "elevationDeltaYd": -19.772872812780562,
           "windDeltaYd": -0.5381915415142677
         },
-        "playsLikeYd": 44.55591852388699
+        "playsLikeYd": 44.555918523886994
       }
     },
     {
@@ -6388,7 +6388,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.99570730181818,
           "baseDistanceYd": 226.56,
-          "elevationDeltaYd": 6.906099019764433,
+          "elevationDeltaYd": 6.906099019764431,
           "factors": [
             "+7 yd uphill",
             "-1 yd wind",
@@ -6429,7 +6429,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.921903550757578,
           "baseDistanceYd": 203.8,
-          "elevationDeltaYd": 19.69183644879376,
+          "elevationDeltaYd": 19.691836448793758,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 218.5699328980362
@@ -6560,7 +6560,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.0514256357575755,
           "baseDistanceYd": 154.72,
-          "elevationDeltaYd": -6.906099019764433,
+          "elevationDeltaYd": -6.906099019764431,
           "factors": [
             "-7 yd downhill",
             "+1 yd wind",
@@ -6604,10 +6604,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.589797660606061,
           "baseDistanceYd": 179.05,
-          "elevationDeltaYd": -19.619804125249935,
+          "elevationDeltaYd": -19.619804125249928,
           "windDeltaYd": 0.11283680844107183
         },
-        "playsLikeYd": 146.9532350225851
+        "playsLikeYd": 146.95323502258512
       }
     },
     {
@@ -6735,7 +6735,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.624991878181818,
           "baseDistanceYd": 163.06,
-          "elevationDeltaYd": 6.005694975466593,
+          "elevationDeltaYd": 6.005694975466592,
           "factors": [
             "+6 yd uphill",
             "-11 yd wind",
@@ -6779,7 +6779,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.54498233727273,
           "baseDistanceYd": 119.26,
-          "elevationDeltaYd": -17.17070512475981,
+          "elevationDeltaYd": -17.170705124759806,
           "windDeltaYd": 2.525191797469274
         },
         "playsLikeYd": 100.06950433543675
@@ -6910,14 +6910,14 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.797607456969696,
           "baseDistanceYd": 144.14,
-          "elevationDeltaYd": -1.3596101068897384,
+          "elevationDeltaYd": -1.3596101068897382,
           "factors": [
             "-1 yd downhill",
             "+30 yd wind",
             "-7 yd altitude/temp"
           ],
           "summaryLine": "144 to the pin, -1 yd downhill, +30 yd wind, -7 yd altitude/temp = plays 166.",
-          "windDeltaYd": 29.9514065611937
+          "windDeltaYd": 29.951406561193707
         },
         "modelVersion": "v1",
         "playsLikeYd": 165.93418899733425,
@@ -6954,7 +6954,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.746959633712125,
           "baseDistanceYd": 231.31,
-          "elevationDeltaYd": 0.3241454559472224,
+          "elevationDeltaYd": 0.3241454559472223,
           "windDeltaYd": -26.179174592697517
         },
         "playsLikeYd": 192.7080112295376
@@ -7082,7 +7082,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.414329771363637,
           "baseDistanceYd": 83.26,
-          "elevationDeltaYd": 5.34840002312917,
+          "elevationDeltaYd": 5.348400023129169,
           "factors": [
             "+5 yd uphill",
             "-4 yd altitude/temp"
@@ -7125,7 +7125,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -15.24558537310606,
           "baseDistanceYd": 177.25,
-          "elevationDeltaYd": -20.7182970592933,
+          "elevationDeltaYd": -20.718297059293295,
           "windDeltaYd": -22.140909119591687
         },
         "playsLikeYd": 119.14520844800896
@@ -7253,7 +7253,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -14.372934190340912,
           "baseDistanceYd": 196.05,
-          "elevationDeltaYd": 6.717014170461886,
+          "elevationDeltaYd": 6.717014170461885,
           "factors": [
             "+7 yd uphill",
             "-14 yd altitude/temp"
@@ -7296,8 +7296,8 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.1047354990909097,
           "baseDistanceYd": 87.17,
-          "elevationDeltaYd": -17.737959672667447,
-          "windDeltaYd": 4.448018883676259
+          "elevationDeltaYd": -17.737959672667444,
+          "windDeltaYd": 4.448018883676258
         },
         "playsLikeYd": 71.7753237119179
       }
@@ -7424,7 +7424,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.346998933636364,
           "baseDistanceYd": 146.16,
-          "elevationDeltaYd": -4.033810118454324,
+          "elevationDeltaYd": -4.033810118454323,
           "factors": [
             "-4 yd downhill",
             "-1 yd altitude/temp"
@@ -7467,7 +7467,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.966185353636368,
           "baseDistanceYd": 226.44,
-          "elevationDeltaYd": 19.2596425075308,
+          "elevationDeltaYd": 19.259642507530796,
           "windDeltaYd": 6.71044623668502
         },
         "playsLikeYd": 242.44390339057944
@@ -7598,7 +7598,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.682433508333336,
           "baseDistanceYd": 164.68,
-          "elevationDeltaYd": 1.1615212171442137,
+          "elevationDeltaYd": 1.1615212171442135,
           "factors": [
             "+1 yd uphill",
             "+5 yd wind",
@@ -7642,7 +7642,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.892714383636363,
           "baseDistanceYd": 171.92,
-          "elevationDeltaYd": 4.871185879651315,
+          "elevationDeltaYd": 4.871185879651314,
           "windDeltaYd": -10.21941686513821
         },
         "playsLikeYd": 157.67905463087672
@@ -7773,7 +7773,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.2038333733333344,
           "baseDistanceYd": 152.59,
-          "elevationDeltaYd": -3.88074143092369,
+          "elevationDeltaYd": -3.8807414309236896,
           "factors": [
             "-4 yd downhill",
             "+24 yd wind",
@@ -7814,7 +7814,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.787574718750001,
           "baseDistanceYd": 222.75,
-          "elevationDeltaYd": -6.536933361602318,
+          "elevationDeltaYd": -6.536933361602317,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 209.4254919196477
@@ -7945,7 +7945,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.735423018522727,
           "baseDistanceYd": 142.17,
-          "elevationDeltaYd": -5.087282850282796,
+          "elevationDeltaYd": -5.087282850282795,
           "factors": [
             "-5 yd downhill",
             "+25 yd wind",
@@ -7989,7 +7989,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.786340477500003,
           "baseDistanceYd": 210.87,
-          "elevationDeltaYd": -16.702495021724932,
+          "elevationDeltaYd": -16.70249502172493,
           "windDeltaYd": 43.81788926218734
         },
         "playsLikeYd": 225.19905376296242
@@ -8120,7 +8120,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.535453536363637,
           "baseDistanceYd": 95.14,
-          "elevationDeltaYd": 2.8542808204241528,
+          "elevationDeltaYd": 2.8542808204241523,
           "factors": [
             "+3 yd uphill",
             "-11 yd wind",
@@ -8164,7 +8164,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.723332809090909,
           "baseDistanceYd": 131.36,
-          "elevationDeltaYd": -12.965818237888897,
+          "elevationDeltaYd": -12.965818237888895,
           "windDeltaYd": 28.464146629964358
         },
         "playsLikeYd": 141.13499558298454
@@ -8295,7 +8295,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.5722467406060616,
           "baseDistanceYd": 139.49,
-          "elevationDeltaYd": 3.2054383977003105,
+          "elevationDeltaYd": 3.20543839770031,
           "factors": [
             "+3 yd uphill",
             "+8 yd wind",
@@ -8339,7 +8339,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.997520385454546,
           "baseDistanceYd": 176.37,
-          "elevationDeltaYd": 15.468941481036891,
+          "elevationDeltaYd": 15.468941481036888,
           "windDeltaYd": 2.558172325159056
         },
         "playsLikeYd": 191.3995934207414
@@ -8470,7 +8470,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.4229150903030314,
           "baseDistanceYd": 134.02,
-          "elevationDeltaYd": 5.546488912874695,
+          "elevationDeltaYd": 5.546488912874693,
           "factors": [
             "+6 yd uphill",
             "-14 yd wind",
@@ -8514,7 +8514,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -14.33211608090909,
           "baseDistanceYd": 204.72,
-          "elevationDeltaYd": -6.212787905655096,
+          "elevationDeltaYd": -6.212787905655095,
           "windDeltaYd": -0.1303433266980707
         },
         "playsLikeYd": 184.04475268673775
@@ -8627,8 +8627,8 @@
             },
             "clubClass": "wood_3",
             "clubId": "bag-wood_3",
-            "expectedStrokes": 2.8378101200604684,
-            "strokesGapFromBest": 0.3002713644925601
+            "expectedStrokes": 2.8378101200604675,
+            "strokesGapFromBest": 0.3002713644925592
           },
           {
             "carryEstimate": {
@@ -8645,7 +8645,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.6020357175000015,
           "baseDistanceYd": 164.67,
-          "elevationDeltaYd": 8.589854582601394,
+          "elevationDeltaYd": 8.589854582601392,
           "factors": [
             "+9 yd uphill",
             "-3 yd wind",
@@ -8689,7 +8689,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 4.529835085454547,
           "baseDistanceYd": 164.58,
-          "elevationDeltaYd": 12.578644498840825,
+          "elevationDeltaYd": 12.578644498840823,
           "windDeltaYd": 0.996764349335983
         },
         "playsLikeYd": 182.68524393363137
@@ -8817,7 +8817,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.657646061363638,
           "baseDistanceYd": 178.7,
-          "elevationDeltaYd": 9.28316569671073,
+          "elevationDeltaYd": 9.283165696710729,
           "factors": [
             "+9 yd uphill",
             "-6 yd altitude/temp"
@@ -8857,7 +8857,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.129400354545453,
           "baseDistanceYd": 177.78,
-          "elevationDeltaYd": -21.16849908144222,
+          "elevationDeltaYd": -21.168499081442217,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 154.48210056401234
@@ -8988,7 +8988,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.574119297500001,
           "baseDistanceYd": 180.51,
-          "elevationDeltaYd": 3.3855192065598785,
+          "elevationDeltaYd": 3.3855192065598776,
           "factors": [
             "+3 yd uphill",
             "+1 yd wind",
@@ -9032,7 +9032,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.9427829999621213,
           "baseDistanceYd": 89.11,
-          "elevationDeltaYd": 2.674200011564585,
+          "elevationDeltaYd": 2.6742000115645843,
           "windDeltaYd": -8.24340513936824
         },
         "playsLikeYd": 79.59801187223422
@@ -9163,7 +9163,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.641976785568183,
           "baseDistanceYd": 212.59,
-          "elevationDeltaYd": -5.996690935023615,
+          "elevationDeltaYd": -5.996690935023613,
           "factors": [
             "-6 yd downhill",
             "-5 yd wind",
@@ -9207,7 +9207,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.7935699847727277,
           "baseDistanceYd": 202.06,
-          "elevationDeltaYd": -5.141307092940666,
+          "elevationDeltaYd": -5.141307092940665,
           "windDeltaYd": 27.43580948705606
         },
         "playsLikeYd": 225.1480723788881
@@ -9338,7 +9338,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -14.65812117026515,
           "baseDistanceYd": 210.91,
-          "elevationDeltaYd": -7.851523266277166,
+          "elevationDeltaYd": -7.851523266277164,
           "factors": [
             "-8 yd downhill",
             "-8 yd wind",
@@ -9382,7 +9382,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.9938309753787885,
           "baseDistanceYd": 157.75,
-          "elevationDeltaYd": 20.817341504166063,
+          "elevationDeltaYd": 20.81734150416606,
           "windDeltaYd": -6.878716600694721
         },
         "playsLikeYd": 170.69479392809254
@@ -9513,7 +9513,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.522920542916668,
           "baseDistanceYd": 116.71,
-          "elevationDeltaYd": -7.005143464637196,
+          "elevationDeltaYd": -7.005143464637194,
           "factors": [
             "-7 yd downhill",
             "+12 yd wind",
@@ -9557,7 +9557,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.130541637878789,
           "baseDistanceYd": 179.83,
-          "elevationDeltaYd": 8.130648520009496,
+          "elevationDeltaYd": 8.130648520009494,
           "windDeltaYd": 78.03399157896814
         },
         "playsLikeYd": 253.86409846109885
@@ -9688,7 +9688,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.5276342070454545,
           "baseDistanceYd": 168.06,
-          "elevationDeltaYd": 3.781696986050928,
+          "elevationDeltaYd": 3.7816969860509277,
           "factors": [
             "+4 yd uphill",
             "+20 yd wind",
@@ -9729,7 +9729,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.314150889090908,
           "baseDistanceYd": 130.48,
-          "elevationDeltaYd": -6.97813134330826,
+          "elevationDeltaYd": -6.978131343308259,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 118.18771776760082
@@ -9860,7 +9860,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.793731099318183,
           "baseDistanceYd": 223.98,
-          "elevationDeltaYd": -3.943769714024539,
+          "elevationDeltaYd": -3.9437697140245382,
           "factors": [
             "-4 yd downhill",
             "+26 yd wind",
@@ -9904,7 +9904,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.92355697818182,
           "baseDistanceYd": 150.08,
-          "elevationDeltaYd": -18.953505132469534,
+          "elevationDeltaYd": -18.95350513246953,
           "windDeltaYd": 7.943598923951512
         },
         "playsLikeYd": 133.1465368133002
@@ -10028,14 +10028,14 @@
             },
             "clubClass": "wedge_pw",
             "clubId": "bag-wedge_pw",
-            "expectedStrokes": 2.193614977457665,
-            "strokesGapFromBest": 0.21450054309761368
+            "expectedStrokes": 2.193614977457664,
+            "strokesGapFromBest": 0.21450054309761235
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": -1.7454552939393941,
           "baseDistanceYd": 91.36,
-          "elevationDeltaYd": 5.79860204527809,
+          "elevationDeltaYd": 5.798602045278089,
           "factors": [
             "+6 yd uphill",
             "-1 yd wind",
@@ -10079,7 +10079,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.7647846043181826,
           "baseDistanceYd": 71.09,
-          "elevationDeltaYd": 15.874123300970918,
+          "elevationDeltaYd": 15.874123300970915,
           "windDeltaYd": 4.09586603193089
         },
         "playsLikeYd": 90.29520472858364
@@ -10210,7 +10210,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.4052560867424244,
           "baseDistanceYd": 171.62,
-          "elevationDeltaYd": 4.3129353721866535,
+          "elevationDeltaYd": 4.312935372186653,
           "factors": [
             "+4 yd uphill",
             "-9 yd wind",
@@ -10254,7 +10254,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.962382597500001,
           "baseDistanceYd": 143.22,
-          "elevationDeltaYd": 7.041159626409109,
+          "elevationDeltaYd": 7.041159626409108,
           "windDeltaYd": 15.240184805845331
         },
         "playsLikeYd": 159.53896183475442
@@ -10385,7 +10385,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.798025813333334,
           "baseDistanceYd": 229.03,
-          "elevationDeltaYd": 7.797499023619295,
+          "elevationDeltaYd": 7.797499023619293,
           "factors": [
             "+8 yd uphill",
             "+28 yd wind",
@@ -10429,7 +10429,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -13.030369526060609,
           "baseDistanceYd": 157.37,
-          "elevationDeltaYd": -2.5391394049199087,
+          "elevationDeltaYd": -2.5391394049199083,
           "windDeltaYd": 10.382961600664675
         },
         "playsLikeYd": 152.18345266968416
@@ -10560,7 +10560,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.440037623106062,
           "baseDistanceYd": 129.35,
-          "elevationDeltaYd": -10.273610145438354,
+          "elevationDeltaYd": -10.273610145438353,
           "factors": [
             "-10 yd downhill",
             "+3 yd wind",
@@ -10604,7 +10604,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.8119920436363652,
           "baseDistanceYd": 146.73,
-          "elevationDeltaYd": -17.79198391532532,
+          "elevationDeltaYd": -17.791983915325318,
           "windDeltaYd": 27.762707754501612
         },
         "playsLikeYd": 152.8887317955399
@@ -10732,7 +10732,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.925826381818181,
           "baseDistanceYd": 85.2,
-          "elevationDeltaYd": 2.052921220999075,
+          "elevationDeltaYd": 2.0529212209990746,
           "factors": [
             "+2 yd uphill",
             "-5 yd altitude/temp"
@@ -10741,7 +10741,7 @@
           "windDeltaYd": 0.0
         },
         "modelVersion": "v1",
-        "playsLikeYd": 82.3270948391809,
+        "playsLikeYd": 82.32709483918089,
         "recommended": {
           "carryEstimate": {
             "meanYd": 83.07582,
@@ -10772,10 +10772,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.874168287272727,
           "baseDistanceYd": 70.08,
-          "elevationDeltaYd": 20.60124453353458,
+          "elevationDeltaYd": 20.601244533534576,
           "windDeltaYd": 0.0
         },
-        "playsLikeYd": 88.80707624626186
+        "playsLikeYd": 88.80707624626184
       }
     },
     {
@@ -10893,14 +10893,14 @@
             },
             "clubClass": "hybrid_2",
             "clubId": "bag-hybrid_2",
-            "expectedStrokes": 3.075206889836163,
-            "strokesGapFromBest": 0.32485828307826736
+            "expectedStrokes": 3.0752068898361626,
+            "strokesGapFromBest": 0.3248582830782669
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": -7.057382443863638,
           "baseDistanceYd": 196.06,
-          "elevationDeltaYd": 2.64718789023565,
+          "elevationDeltaYd": 2.647187890235649,
           "factors": [
             "+3 yd uphill",
             "-7 yd altitude/temp"
@@ -10943,7 +10943,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.593947337765151,
           "baseDistanceYd": 184.31,
-          "elevationDeltaYd": -16.38735360622069,
+          "elevationDeltaYd": -16.387353606220685,
           "windDeltaYd": 9.839366905913888
         },
         "playsLikeYd": 169.16806596192805
@@ -11074,7 +11074,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.817393483295454,
           "baseDistanceYd": 85.83,
-          "elevationDeltaYd": 11.777284899415747,
+          "elevationDeltaYd": 11.777284899415745,
           "factors": [
             "+12 yd uphill",
             "-1 yd wind",
@@ -11118,7 +11118,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.293591457727274,
           "baseDistanceYd": 129.32,
-          "elevationDeltaYd": -5.8886424497078735,
+          "elevationDeltaYd": -5.888642449707873,
           "windDeltaYd": 23.285928409010726
         },
         "playsLikeYd": 140.42369450157557
@@ -11249,7 +11249,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.0660450095454546,
           "baseDistanceYd": 83.11,
-          "elevationDeltaYd": -12.425575811310193,
+          "elevationDeltaYd": -12.42557581131019,
           "factors": [
             "-12 yd downhill",
             "-3 yd altitude/temp"
@@ -11289,7 +11289,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -13.586498993787881,
           "baseDistanceYd": 182.12,
-          "elevationDeltaYd": 7.959571751592906,
+          "elevationDeltaYd": 7.959571751592904,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 176.49307275780504
@@ -11420,7 +11420,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.3287148266666662,
           "baseDistanceYd": 149.81,
-          "elevationDeltaYd": 4.303931331743676,
+          "elevationDeltaYd": 4.303931331743675,
           "factors": [
             "+4 yd uphill",
             "+2 yd wind",
@@ -11461,7 +11461,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.162648336931817,
           "baseDistanceYd": 79.05,
-          "elevationDeltaYd": 6.005694975466593,
+          "elevationDeltaYd": 6.005694975466592,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 77.89304663853477
@@ -11592,7 +11592,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.8968871835227272,
           "baseDistanceYd": 163.95,
-          "elevationDeltaYd": 3.718668702950079,
+          "elevationDeltaYd": 3.7186687029500787,
           "factors": [
             "+4 yd uphill",
             "+1 yd wind",
@@ -11636,7 +11636,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.750894473560607,
           "baseDistanceYd": 176.27,
-          "elevationDeltaYd": -12.065414193591057,
+          "elevationDeltaYd": -12.065414193591055,
           "windDeltaYd": 5.228281469280775
         },
         "playsLikeYd": 164.6819728021291
@@ -11767,7 +11767,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.752356535416666,
           "baseDistanceYd": 119.39,
-          "elevationDeltaYd": 9.508266707785191,
+          "elevationDeltaYd": 9.50826670778519,
           "factors": [
             "+10 yd uphill",
             "-3 yd wind",
@@ -11811,7 +11811,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.027967819242427,
           "baseDistanceYd": 217.01,
-          "elevationDeltaYd": -21.06045059612648,
+          "elevationDeltaYd": -21.060450596126476,
           "windDeltaYd": 60.545433273747975
         },
         "playsLikeYd": 247.46701485837903
@@ -11942,7 +11942,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.504475772121212,
           "baseDistanceYd": 200.96,
-          "elevationDeltaYd": 0.2791252537323304,
+          "elevationDeltaYd": 0.2791252537323303,
           "factors": [
             "+30 yd wind",
             "-5 yd altitude/temp"
@@ -11982,7 +11982,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.3030466,
           "baseDistanceYd": 179.19,
-          "elevationDeltaYd": 6.509921240273384,
+          "elevationDeltaYd": 6.509921240273383,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 180.39687464027338
@@ -12113,7 +12113,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.1637697870833326,
           "baseDistanceYd": 176.21,
-          "elevationDeltaYd": -3.8087091073798636,
+          "elevationDeltaYd": -3.808709107379863,
           "factors": [
             "-4 yd downhill",
             "+5 yd wind",
@@ -12157,7 +12157,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.193725862727273,
           "baseDistanceYd": 226.68,
-          "elevationDeltaYd": -11.975373789161273,
+          "elevationDeltaYd": -11.97537378916127,
           "windDeltaYd": -3.3158781084433677
         },
         "playsLikeYd": 204.1950222396681
@@ -12288,7 +12288,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.962926787500001,
           "baseDistanceYd": 177.3,
-          "elevationDeltaYd": -12.43457985175317,
+          "elevationDeltaYd": -12.434579851753169,
           "factors": [
             "-12 yd downhill",
             "-13 yd wind",
@@ -12332,7 +12332,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.618242254848485,
           "baseDistanceYd": 162.83,
-          "elevationDeltaYd": 17.05365259900109,
+          "elevationDeltaYd": 17.053652599001087,
           "windDeltaYd": 7.945956071977067
         },
         "playsLikeYd": 185.21136641612966
@@ -12463,7 +12463,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.6026398918181817,
           "baseDistanceYd": 208.44,
-          "elevationDeltaYd": 5.68154951951937,
+          "elevationDeltaYd": 5.681549519519369,
           "factors": [
             "+6 yd uphill",
             "+17 yd wind",
@@ -12638,7 +12638,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.132127944507576,
           "baseDistanceYd": 224.59,
-          "elevationDeltaYd": 9.859424285061348,
+          "elevationDeltaYd": 9.859424285061346,
           "factors": [
             "+10 yd uphill",
             "+19 yd wind",
@@ -12682,7 +12682,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.176404897727273,
           "baseDistanceYd": 179.56,
-          "elevationDeltaYd": 10.525723277841749,
+          "elevationDeltaYd": 10.525723277841747,
           "windDeltaYd": 21.87455266407821
         },
         "playsLikeYd": 205.78387104419267
@@ -12810,7 +12810,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.669634861553033,
           "baseDistanceYd": 185.95,
-          "elevationDeltaYd": 11.417123281696611,
+          "elevationDeltaYd": 11.41712328169661,
           "factors": [
             "+11 yd uphill",
             "-5 yd altitude/temp"
@@ -12853,7 +12853,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.749773009128788,
           "baseDistanceYd": 222.91,
-          "elevationDeltaYd": -21.294555647643914,
+          "elevationDeltaYd": -21.29455564764391,
           "windDeltaYd": -7.97223146136209
         },
         "playsLikeYd": 190.8934398818652
@@ -12981,7 +12981,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.9490627354545462,
           "baseDistanceYd": 153.39,
-          "elevationDeltaYd": 7.437337405900158,
+          "elevationDeltaYd": 7.437337405900157,
           "factors": [
             "+7 yd uphill",
             "-4 yd altitude/temp"
@@ -13021,7 +13021,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.3624831675000002,
           "baseDistanceYd": 100.59,
-          "elevationDeltaYd": 9.580299031329018,
+          "elevationDeltaYd": 9.580299031329016,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 108.80781586382902
@@ -13152,7 +13152,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.9641317475757574,
           "baseDistanceYd": 213.02,
-          "elevationDeltaYd": 5.0332586076249255,
+          "elevationDeltaYd": 5.033258607624925,
           "factors": [
             "+5 yd uphill",
             "-15 yd wind",
@@ -13196,7 +13196,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.367662564242424,
           "baseDistanceYd": 129.76,
-          "elevationDeltaYd": 19.997973823855027,
+          "elevationDeltaYd": 19.997973823855023,
           "windDeltaYd": 3.131827030428324
         },
         "playsLikeYd": 144.5221382900409
@@ -13327,7 +13327,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.082098105151517,
           "baseDistanceYd": 130.96,
-          "elevationDeltaYd": 2.386070717389276,
+          "elevationDeltaYd": 2.3860707173892757,
           "factors": [
             "+2 yd uphill",
             "-6 yd wind",
@@ -13371,7 +13371,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -10.142599664999999,
           "baseDistanceYd": 192.39,
-          "elevationDeltaYd": 13.497056624024623,
+          "elevationDeltaYd": 13.49705662402462,
           "windDeltaYd": 1.3309925087390129
         },
         "playsLikeYd": 197.0754494677636
@@ -13502,7 +13502,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.797698957159091,
           "baseDistanceYd": 129.21,
-          "elevationDeltaYd": 0.0720323235438272,
+          "elevationDeltaYd": 0.07203232354382719,
           "factors": [
             "+30 yd wind",
             "-5 yd altitude/temp"
@@ -13545,7 +13545,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.888234923712122,
           "baseDistanceYd": 239.54,
-          "elevationDeltaYd": 18.57533543386444,
+          "elevationDeltaYd": 18.575335433864435,
           "windDeltaYd": -7.166559419863389
         },
         "playsLikeYd": 244.0605410902889
@@ -13676,7 +13676,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.664281840984852,
           "baseDistanceYd": 228.22,
-          "elevationDeltaYd": -11.119989947078324,
+          "elevationDeltaYd": -11.119989947078322,
           "factors": [
             "-11 yd downhill",
             "+7 yd wind",
@@ -13720,7 +13720,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.657263934545455,
           "baseDistanceYd": 118.26,
-          "elevationDeltaYd": 13.145899046748465,
+          "elevationDeltaYd": 13.145899046748461,
           "windDeltaYd": -2.6558624180342423
         },
         "playsLikeYd": 122.09277269416876
@@ -13851,7 +13851,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.41860514969697,
           "baseDistanceYd": 90.91,
-          "elevationDeltaYd": -3.8357212287087985,
+          "elevationDeltaYd": -3.8357212287087976,
           "factors": [
             "-4 yd downhill",
             "+5 yd wind",
@@ -13895,7 +13895,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.4078104512878781,
           "baseDistanceYd": 113.99,
-          "elevationDeltaYd": -1.638735360622069,
+          "elevationDeltaYd": -1.6387353606220685,
           "windDeltaYd": -1.6536134128430164
         },
         "playsLikeYd": 111.10546167782279
@@ -14026,7 +14026,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.411651383333334,
           "baseDistanceYd": 89.89,
-          "elevationDeltaYd": 13.226935410735269,
+          "elevationDeltaYd": 13.226935410735267,
           "factors": [
             "+13 yd uphill",
             "-4 yd altitude/temp"
@@ -14069,7 +14069,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.387104936287878,
           "baseDistanceYd": 138.79,
-          "elevationDeltaYd": -14.964715216230102,
+          "elevationDeltaYd": -14.964715216230099,
           "windDeltaYd": 0.25883254559432484
         },
         "playsLikeYd": 121.69701239307634
@@ -14200,7 +14200,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.8278042768181815,
           "baseDistanceYd": 161.67,
-          "elevationDeltaYd": -12.758725307700393,
+          "elevationDeltaYd": -12.758725307700391,
           "factors": [
             "-13 yd downhill",
             "+36 yd wind",
@@ -14244,7 +14244,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.201331931515154,
           "baseDistanceYd": 203.57,
-          "elevationDeltaYd": 21.89782635732347,
+          "elevationDeltaYd": 21.897826357323467,
           "windDeltaYd": -5.6311151261192425
         },
         "playsLikeYd": 212.63537929968908
@@ -14375,7 +14375,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.324551225,
           "baseDistanceYd": 176.6,
-          "elevationDeltaYd": -5.2133394164844935,
+          "elevationDeltaYd": -5.213339416484493,
           "factors": [
             "-5 yd downhill",
             "-3 yd wind",
@@ -14419,7 +14419,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.6364785333333329,
           "baseDistanceYd": 138.4,
-          "elevationDeltaYd": 3.943769714024539,
+          "elevationDeltaYd": 3.9437697140245382,
           "windDeltaYd": -1.8085569699714321
         },
         "playsLikeYd": 141.17169127738646
@@ -14550,7 +14550,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.016263458181819,
           "baseDistanceYd": 132.16,
-          "elevationDeltaYd": -7.140204071281871,
+          "elevationDeltaYd": -7.14020407128187,
           "factors": [
             "-7 yd downhill",
             "+10 yd wind",
@@ -14591,7 +14591,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.189250729999999,
           "baseDistanceYd": 74.91,
-          "elevationDeltaYd": 5.051266688510883,
+          "elevationDeltaYd": 5.051266688510882,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 78.77201595851088
@@ -14705,7 +14705,7 @@
             "clubClass": "iron_8",
             "clubId": "bag-iron_8",
             "expectedStrokes": 2.0000738849648583,
-            "strokesGapFromBest": 0.027430911373464095
+            "strokesGapFromBest": 0.02743091137346365
           },
           {
             "carryEstimate": {
@@ -14716,13 +14716,13 @@
             "clubClass": "iron_7",
             "clubId": "bag-iron_7",
             "expectedStrokes": 2.215059228066548,
-            "strokesGapFromBest": 0.2424162544751538
+            "strokesGapFromBest": 0.24241625447515336
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": -7.127567246969699,
           "baseDistanceYd": 122.15,
-          "elevationDeltaYd": -6.446892957172535,
+          "elevationDeltaYd": -6.446892957172533,
           "factors": [
             "-6 yd downhill",
             "-6 yd wind",
@@ -14741,7 +14741,7 @@
           },
           "clubClass": "iron_9",
           "clubId": "bag-iron_9",
-          "expectedStrokes": 1.9726429735913942,
+          "expectedStrokes": 1.9726429735913946,
           "strokesGapFromBest": 0.0
         },
         "windAssumedCalm": false
@@ -14766,7 +14766,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.5846930009090916,
           "baseDistanceYd": 212.97,
-          "elevationDeltaYd": -20.187058673157576,
+          "elevationDeltaYd": -20.187058673157573,
           "windDeltaYd": 9.298392599514656
         },
         "playsLikeYd": 201.49664092544802
@@ -14897,7 +14897,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.472726859924244,
           "baseDistanceYd": 123.02,
-          "elevationDeltaYd": 3.988789916239431,
+          "elevationDeltaYd": 3.9887899162394302,
           "factors": [
             "+4 yd uphill",
             "+8 yd wind",
@@ -14938,7 +14938,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.4484072182196973,
           "baseDistanceYd": 139.57,
-          "elevationDeltaYd": -10.480703075626858,
+          "elevationDeltaYd": -10.480703075626856,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 129.53770414259284
@@ -15069,7 +15069,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.3287189307954566,
           "baseDistanceYd": 223.17,
-          "elevationDeltaYd": -0.9364202060697536,
+          "elevationDeltaYd": -0.9364202060697535,
           "factors": [
             "-1 yd downhill",
             "-2 yd wind",
@@ -15113,7 +15113,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.820161550568182,
           "baseDistanceYd": 190.65,
-          "elevationDeltaYd": -17.467838459378097,
+          "elevationDeltaYd": -17.467838459378093,
           "windDeltaYd": 21.629286897677208
         },
         "playsLikeYd": 185.99128688773095
@@ -15244,7 +15244,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.079432368371213,
           "baseDistanceYd": 229.75,
-          "elevationDeltaYd": 13.407016219594839,
+          "elevationDeltaYd": 13.407016219594835,
           "factors": [
             "+13 yd uphill",
             "+20 yd wind",
@@ -15288,7 +15288,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -13.33557099098485,
           "baseDistanceYd": 225.58,
-          "elevationDeltaYd": 14.361444506550548,
+          "elevationDeltaYd": 14.361444506550544,
           "windDeltaYd": -18.64424038319209
         },
         "playsLikeYd": 207.96163313237363
@@ -15409,14 +15409,14 @@
             },
             "clubClass": "iron_9",
             "clubId": "bag-iron_9",
-            "expectedStrokes": 2.331555634377142,
-            "strokesGapFromBest": 0.4470865779292603
+            "expectedStrokes": 2.3315556343771418,
+            "strokesGapFromBest": 0.4470865779292599
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": -6.81864222,
           "baseDistanceYd": 107.36,
-          "elevationDeltaYd": -6.771038413119757,
+          "elevationDeltaYd": -6.771038413119755,
           "factors": [
             "-7 yd downhill",
             "-7 yd altitude/temp"
@@ -15459,10 +15459,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -10.129720680000004,
           "baseDistanceYd": 213.84,
-          "elevationDeltaYd": -21.087462717455416,
+          "elevationDeltaYd": -21.08746271745541,
           "windDeltaYd": -29.982613489193803
         },
-        "playsLikeYd": 152.6402031133508
+        "playsLikeYd": 152.64020311335082
       }
     },
     {
@@ -15590,7 +15590,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.944197863749999,
           "baseDistanceYd": 200.97,
-          "elevationDeltaYd": -5.861630328378938,
+          "elevationDeltaYd": -5.861630328378937,
           "factors": [
             "-6 yd downhill",
             "+17 yd wind",
@@ -15634,7 +15634,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.070557236969697,
           "baseDistanceYd": 129.43,
-          "elevationDeltaYd": 11.82230510163064,
+          "elevationDeltaYd": 11.822305101630638,
           "windDeltaYd": -0.47260087958384567
         },
         "playsLikeYd": 134.7091469850771
@@ -15762,7 +15762,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.5959580645454547,
           "baseDistanceYd": 70.68,
-          "elevationDeltaYd": 2.791252537323304,
+          "elevationDeltaYd": 2.7912525373233037,
           "factors": [
             "+3 yd uphill",
             "-3 yd altitude/temp"
@@ -15802,7 +15802,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.510731056818181,
           "baseDistanceYd": 184.1,
-          "elevationDeltaYd": 14.271404102120764,
+          "elevationDeltaYd": 14.271404102120762,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 198.88213515893892
@@ -15933,7 +15933,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.980733934242423,
           "baseDistanceYd": 191.44,
-          "elevationDeltaYd": 13.190919248963358,
+          "elevationDeltaYd": 13.190919248963354,
           "factors": [
             "+13 yd uphill",
             "-14 yd wind",
@@ -15977,7 +15977,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.312991995871215,
           "baseDistanceYd": 128.09,
-          "elevationDeltaYd": 5.834618207050004,
+          "elevationDeltaYd": 5.834618207050003,
           "windDeltaYd": 6.548546484437992
         },
         "playsLikeYd": 132.16017269561678
@@ -16105,7 +16105,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.1103612189393943,
           "baseDistanceYd": 188.83,
-          "elevationDeltaYd": 9.90444448727624,
+          "elevationDeltaYd": 9.904444487276239,
           "factors": [
             "+10 yd uphill",
             "-2 yd altitude/temp"
@@ -16148,7 +16148,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.008764442424241438,
           "baseDistanceYd": 206.96,
-          "elevationDeltaYd": -12.569640458397847,
+          "elevationDeltaYd": -12.569640458397846,
           "windDeltaYd": 21.947266430411005
         },
         "playsLikeYd": 216.3463904144374
@@ -16258,7 +16258,7 @@
             },
             "clubClass": "iron_9",
             "clubId": "bag-iron_9",
-            "expectedStrokes": 2.152783664200492,
+            "expectedStrokes": 2.1527836642004923,
             "strokesGapFromBest": 0.431209820154848
           },
           {
@@ -16270,13 +16270,13 @@
             "clubClass": "wedge_gw",
             "clubId": "bag-wedge_gw",
             "expectedStrokes": 2.3060541174388205,
-            "strokesGapFromBest": 0.5844802733931767
+            "strokesGapFromBest": 0.5844802733931762
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": -3.77833059439394,
           "baseDistanceYd": 106.67,
-          "elevationDeltaYd": 8.607862663487351,
+          "elevationDeltaYd": 8.60786266348735,
           "factors": [
             "+9 yd uphill",
             "-4 yd altitude/temp"
@@ -16294,7 +16294,7 @@
           },
           "clubClass": "wedge_pw",
           "clubId": "bag-wedge_pw",
-          "expectedStrokes": 1.7215738440456438,
+          "expectedStrokes": 1.7215738440456443,
           "strokesGapFromBest": 0.0
         },
         "windAssumedCalm": true
@@ -16316,7 +16316,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.116424365833335,
           "baseDistanceYd": 159.31,
-          "elevationDeltaYd": 11.291066715494914,
+          "elevationDeltaYd": 11.29106671549491,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 166.48464234966158
@@ -16444,7 +16444,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.8430538857954549,
           "baseDistanceYd": 99.21,
-          "elevationDeltaYd": 10.831860652903014,
+          "elevationDeltaYd": 10.831860652903012,
           "factors": [
             "+11 yd uphill",
             "-1 yd altitude/temp"
@@ -16487,10 +16487,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.404157866212124,
           "baseDistanceYd": 189.38,
-          "elevationDeltaYd": -18.79143240449592,
+          "elevationDeltaYd": -18.791432404495918,
           "windDeltaYd": 65.31527111938297
         },
-        "playsLikeYd": 227.4996808486749
+        "playsLikeYd": 227.49968084867493
       }
     },
     {
@@ -16618,7 +16618,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.2081888289393934,
           "baseDistanceYd": 101.23,
-          "elevationDeltaYd": 11.867325303845531,
+          "elevationDeltaYd": 11.86732530384553,
           "factors": [
             "+12 yd uphill",
             "+8 yd wind",
@@ -16659,7 +16659,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.8417381696969676,
           "baseDistanceYd": 221.36,
-          "elevationDeltaYd": 7.302276799255482,
+          "elevationDeltaYd": 7.3022767992554805,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 229.50401496895248
@@ -16790,7 +16790,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.156814521704546,
           "baseDistanceYd": 124.29,
-          "elevationDeltaYd": -5.17732325471258,
+          "elevationDeltaYd": -5.177323254712579,
           "factors": [
             "-5 yd downhill",
             "+20 yd wind",
@@ -16834,7 +16834,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.080509118484848,
           "baseDistanceYd": 91.88,
-          "elevationDeltaYd": -12.344539447323388,
+          "elevationDeltaYd": -12.344539447323385,
           "windDeltaYd": -7.5320378255646006
         },
         "playsLikeYd": 65.92291360862717
@@ -16965,7 +16965,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -13.398251272348489,
           "baseDistanceYd": 199.19,
-          "elevationDeltaYd": 0.4682101030348768,
+          "elevationDeltaYd": 0.46821010303487676,
           "factors": [
             "-6 yd wind",
             "-13 yd altitude/temp"
@@ -17005,7 +17005,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.5408950371212119,
           "baseDistanceYd": 159.41,
-          "elevationDeltaYd": 4.249907089085805,
+          "elevationDeltaYd": 4.249907089085804,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 163.1190120519646
@@ -17136,7 +17136,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.165259044356061,
           "baseDistanceYd": 166.79,
-          "elevationDeltaYd": -6.086731339453398,
+          "elevationDeltaYd": -6.086731339453397,
           "factors": [
             "-6 yd downhill",
             "-14 yd wind",
@@ -17180,7 +17180,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.887154310113638,
           "baseDistanceYd": 139.61,
-          "elevationDeltaYd": 18.68338391918018,
+          "elevationDeltaYd": 18.683383919180176,
           "windDeltaYd": 26.560857211005416
         },
         "playsLikeYd": 176.96708682007198
@@ -17308,7 +17308,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.624177630454547,
           "baseDistanceYd": 207.18,
-          "elevationDeltaYd": -6.086731339453398,
+          "elevationDeltaYd": -6.086731339453397,
           "factors": [
             "-6 yd downhill",
             "-12 yd altitude/temp"
@@ -17351,7 +17351,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.957126025454548,
           "baseDistanceYd": 149.73,
-          "elevationDeltaYd": 18.980517253798467,
+          "elevationDeltaYd": 18.980517253798464,
           "windDeltaYd": -2.3227512832047896
         },
         "playsLikeYd": 153.43063994513912
@@ -17482,7 +17482,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.6408353505681823,
           "baseDistanceYd": 226.53,
-          "elevationDeltaYd": 4.060822239783258,
+          "elevationDeltaYd": 4.060822239783257,
           "factors": [
             "+4 yd uphill",
             "-12 yd wind",
@@ -17526,7 +17526,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -14.492440182499998,
           "baseDistanceYd": 170.94,
-          "elevationDeltaYd": 7.086179828624001,
+          "elevationDeltaYd": 7.086179828624,
           "windDeltaYd": -22.696951248954246
         },
         "playsLikeYd": 140.83678839716978
@@ -17654,7 +17654,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.936751259545455,
           "baseDistanceYd": 148.67,
-          "elevationDeltaYd": 1.1255050553723,
+          "elevationDeltaYd": 1.1255050553722998,
           "factors": [
             "+1 yd uphill",
             "-6 yd altitude/temp"
@@ -17697,10 +17697,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.291098892651517,
           "baseDistanceYd": 85.87,
-          "elevationDeltaYd": 17.359789974062355,
-          "windDeltaYd": 36.814087990771164
+          "elevationDeltaYd": 17.359789974062352,
+          "windDeltaYd": 36.81408799077117
         },
-        "playsLikeYd": 135.752779072182
+        "playsLikeYd": 135.75277907218202
       }
     },
     {
@@ -17825,7 +17825,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.83773160625,
           "baseDistanceYd": 210.21,
-          "elevationDeltaYd": -0.9184121251837969,
+          "elevationDeltaYd": -0.9184121251837967,
           "factors": [
             "-1 yd downhill",
             "-8 yd altitude/temp"
@@ -17865,7 +17865,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.2112379515151535,
           "baseDistanceYd": 155.2,
-          "elevationDeltaYd": 0.7743474780961425,
+          "elevationDeltaYd": 0.7743474780961422,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 151.76310952658096
@@ -17993,7 +17993,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.6623067958333334,
           "baseDistanceYd": 80.3,
-          "elevationDeltaYd": 3.3765151661169,
+          "elevationDeltaYd": 3.3765151661168993,
           "factors": [
             "+3 yd uphill",
             "-1 yd altitude/temp"
@@ -18036,7 +18036,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.860260553333335,
           "baseDistanceYd": 148.46,
-          "elevationDeltaYd": 7.077175788181023,
+          "elevationDeltaYd": 7.077175788181021,
           "windDeltaYd": -3.3560820410243055
         },
         "playsLikeYd": 146.32083319382338
@@ -18167,7 +18167,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.755213792727272,
           "baseDistanceYd": 229.92,
-          "elevationDeltaYd": -6.050715177681485,
+          "elevationDeltaYd": -6.050715177681483,
           "factors": [
             "-6 yd downhill",
             "+61 yd wind",
@@ -18211,7 +18211,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.2611818090909093,
           "baseDistanceYd": 131.55,
-          "elevationDeltaYd": -22.366036460358345,
+          "elevationDeltaYd": -22.36603646035834,
           "windDeltaYd": 33.48625414282882
         },
         "playsLikeYd": 143.9313994915614
@@ -18325,7 +18325,7 @@
             "clubClass": "iron_9",
             "clubId": "bag-iron_9",
             "expectedStrokes": 2.2107466432142333,
-            "strokesGapFromBest": 0.13981644859688735
+            "strokesGapFromBest": 0.1398164485968869
           },
           {
             "carryEstimate": {
@@ -18336,13 +18336,13 @@
             "clubClass": "iron_8",
             "clubId": "bag-iron_8",
             "expectedStrokes": 2.417243411125312,
-            "strokesGapFromBest": 0.3463132165079661
+            "strokesGapFromBest": 0.34631321650796565
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": 1.9113910018181814,
           "baseDistanceYd": 95.12,
-          "elevationDeltaYd": -13.325979855608033,
+          "elevationDeltaYd": -13.325979855608031,
           "factors": [
             "-13 yd downhill",
             "+5 yd wind",
@@ -18352,7 +18352,7 @@
           "windDeltaYd": 4.674479225753265
         },
         "modelVersion": "v1",
-        "playsLikeYd": 88.37989037196341,
+        "playsLikeYd": 88.37989037196343,
         "recommended": {
           "carryEstimate": {
             "meanYd": 80.583545,
@@ -18361,7 +18361,7 @@
           },
           "clubClass": "wedge_pw",
           "clubId": "bag-wedge_pw",
-          "expectedStrokes": 2.070930194617346,
+          "expectedStrokes": 2.0709301946173464,
           "strokesGapFromBest": 0.0
         },
         "windAssumedCalm": false
@@ -18386,7 +18386,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.9005190297727269,
           "baseDistanceYd": 69.54,
-          "elevationDeltaYd": 8.868979836333724,
+          "elevationDeltaYd": 8.868979836333722,
           "windDeltaYd": 3.617351737235335
         },
         "playsLikeYd": 82.92685060334179
@@ -18517,7 +18517,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.8474262290909105,
           "baseDistanceYd": 118.61,
-          "elevationDeltaYd": -4.754133353892596,
+          "elevationDeltaYd": -4.754133353892595,
           "factors": [
             "-5 yd downhill",
             "+32 yd wind",
@@ -18558,7 +18558,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.9543589486363624,
           "baseDistanceYd": 112.82,
-          "elevationDeltaYd": 17.134688962987898,
+          "elevationDeltaYd": 17.134688962987894,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 126.00033001435152
@@ -18671,8 +18671,8 @@
             },
             "clubClass": "wedge_lw",
             "clubId": "bag-wedge_lw",
-            "expectedStrokes": 2.1913382798541825,
-            "strokesGapFromBest": 0.4592513100875386
+            "expectedStrokes": 2.191338279854183,
+            "strokesGapFromBest": 0.45925131008753906
           },
           {
             "carryEstimate": {
@@ -18689,7 +18689,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.112987435833334,
           "baseDistanceYd": 73.99,
-          "elevationDeltaYd": -12.533624296625932,
+          "elevationDeltaYd": -12.53362429662593,
           "factors": [
             "-13 yd downhill",
             "-1 yd wind",
@@ -18733,7 +18733,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.8097492825757582,
           "baseDistanceYd": 72.76,
-          "elevationDeltaYd": -4.39397173617346,
+          "elevationDeltaYd": -4.393971736173459,
           "windDeltaYd": -0.1667772587218348
         },
         "playsLikeYd": 66.38950172252896
@@ -18861,7 +18861,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.9857957631060603,
           "baseDistanceYd": 80.33,
-          "elevationDeltaYd": 4.44799597883133,
+          "elevationDeltaYd": 4.4479959788313295,
           "factors": [
             "+4 yd uphill",
             "-1 yd altitude/temp"
@@ -18904,7 +18904,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.753402137689394,
           "baseDistanceYd": 168.95,
-          "elevationDeltaYd": 19.97996574296907,
+          "elevationDeltaYd": 19.979965742969068,
           "windDeltaYd": 37.663032633218734
         },
         "playsLikeYd": 224.8395962384984
@@ -19035,7 +19035,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.916019892916667,
           "baseDistanceYd": 118.93,
-          "elevationDeltaYd": -11.498159645683417,
+          "elevationDeltaYd": -11.498159645683414,
           "factors": [
             "-11 yd downhill",
             "+11 yd wind",
@@ -19079,7 +19079,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.593949062500004,
           "baseDistanceYd": 173.25,
-          "elevationDeltaYd": 10.597755601385577,
+          "elevationDeltaYd": 10.597755601385575,
           "windDeltaYd": 33.30533165502594
         },
         "playsLikeYd": 205.55913819391154
@@ -19210,7 +19210,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.407774784545455,
           "baseDistanceYd": 122.82,
-          "elevationDeltaYd": 7.140204071281871,
+          "elevationDeltaYd": 7.14020407128187,
           "factors": [
             "+7 yd uphill",
             "-7 yd wind",
@@ -19254,7 +19254,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.5275328218181827,
           "baseDistanceYd": 121.76,
-          "elevationDeltaYd": -1.7918040481527016,
+          "elevationDeltaYd": -1.7918040481527013,
           "windDeltaYd": 1.550646251731656
         },
         "playsLikeYd": 118.99130938176077
@@ -19385,7 +19385,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.643551391590909,
           "baseDistanceYd": 141.37,
-          "elevationDeltaYd": -10.480703075626858,
+          "elevationDeltaYd": -10.480703075626856,
           "factors": [
             "-10 yd downhill",
             "-10 yd wind",
@@ -19429,7 +19429,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -16.16215833882576,
           "baseDistanceYd": 188.51,
-          "elevationDeltaYd": 15.117783903760733,
+          "elevationDeltaYd": 15.11778390376073,
           "windDeltaYd": 21.126980743657036
         },
         "playsLikeYd": 208.59260630859202
@@ -19560,7 +19560,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -10.516405942424244,
           "baseDistanceYd": 223.84,
-          "elevationDeltaYd": -2.70121213289352,
+          "elevationDeltaYd": -2.7012121328935197,
           "factors": [
             "-3 yd downhill",
             "-22 yd wind",
@@ -19604,10 +19604,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.69977290102273,
           "baseDistanceYd": 138.59,
-          "elevationDeltaYd": 13.253947532064206,
+          "elevationDeltaYd": 13.253947532064203,
           "windDeltaYd": 38.301187872610015
         },
-        "playsLikeYd": 183.44536250365152
+        "playsLikeYd": 183.44536250365147
       }
     },
     {
@@ -19717,8 +19717,8 @@
             },
             "clubClass": "iron_6",
             "clubId": "bag-iron_6",
-            "expectedStrokes": 2.3627797226120113,
-            "strokesGapFromBest": 0.0024203255739796425
+            "expectedStrokes": 2.3627797226120117,
+            "strokesGapFromBest": 0.0024203255739800866
           },
           {
             "carryEstimate": {
@@ -19735,7 +19735,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.143092455227273,
           "baseDistanceYd": 137.29,
-          "elevationDeltaYd": -8.697903067917135,
+          "elevationDeltaYd": -8.697903067917133,
           "factors": [
             "-9 yd downhill",
             "-2 yd wind",
@@ -19779,7 +19779,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.819797021136364,
           "baseDistanceYd": 154.26,
-          "elevationDeltaYd": -1.485666673091436,
+          "elevationDeltaYd": -1.4856666730914356,
           "windDeltaYd": 5.323903162524282
         },
         "playsLikeYd": 153.27843946829648
@@ -19910,7 +19910,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.1023752200000003,
           "baseDistanceYd": 91.14,
-          "elevationDeltaYd": 3.277470721244138,
+          "elevationDeltaYd": 3.277470721244137,
           "factors": [
             "+3 yd uphill",
             "+5 yd wind",
@@ -19954,7 +19954,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.68829251060606,
           "baseDistanceYd": 94.76,
-          "elevationDeltaYd": 22.375040500801326,
+          "elevationDeltaYd": 22.375040500801322,
           "windDeltaYd": 0.10421444988598871
         },
         "playsLikeYd": 113.55096244008125
@@ -20082,7 +20082,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.867717971363641,
           "baseDistanceYd": 226.11,
-          "elevationDeltaYd": -5.12329901205471,
+          "elevationDeltaYd": -5.1232990120547095,
           "factors": [
             "-5 yd downhill",
             "-13 yd altitude/temp"
@@ -20125,7 +20125,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.9184718244318186,
           "baseDistanceYd": 146.37,
-          "elevationDeltaYd": 1.7287757650518527,
+          "elevationDeltaYd": 1.7287757650518525,
           "windDeltaYd": 35.04787488637231
         },
         "playsLikeYd": 179.22817882699238
@@ -20235,8 +20235,8 @@
             },
             "clubClass": "iron_9",
             "clubId": "bag-iron_9",
-            "expectedStrokes": 2.260540281825754,
-            "strokesGapFromBest": 0.15471222276080043
+            "expectedStrokes": 2.2605402818257536,
+            "strokesGapFromBest": 0.1547122227608
           },
           {
             "carryEstimate": {
@@ -20253,7 +20253,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.4347143536363633,
           "baseDistanceYd": 105.21,
-          "elevationDeltaYd": -11.615212171442137,
+          "elevationDeltaYd": -11.615212171442135,
           "factors": [
             "-12 yd downhill",
             "-3 yd altitude/temp"
@@ -20293,7 +20293,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -10.092656205681816,
           "baseDistanceYd": 181.67,
-          "elevationDeltaYd": 13.677137432884189,
+          "elevationDeltaYd": 13.677137432884187,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 185.25448122720238
@@ -20424,7 +20424,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.018994281931817725,
           "baseDistanceYd": 148.67,
-          "elevationDeltaYd": -2.593163647577779,
+          "elevationDeltaYd": -2.5931636475777786,
           "factors": [
             "-3 yd downhill",
             "-7 yd wind"
@@ -20467,7 +20467,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -10.38726691287879,
           "baseDistanceYd": 186.25,
-          "elevationDeltaYd": -18.935497051583578,
+          "elevationDeltaYd": -18.935497051583575,
           "windDeltaYd": -3.422175147484915
         },
         "playsLikeYd": 153.5050608880527
@@ -20598,7 +20598,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.125838990568181,
           "baseDistanceYd": 145.67,
-          "elevationDeltaYd": -10.372654590311116,
+          "elevationDeltaYd": -10.372654590311114,
           "factors": [
             "-10 yd downhill",
             "-12 yd wind",
@@ -20608,7 +20608,7 @@
           "windDeltaYd": -12.327057913266248
         },
         "modelVersion": "v1",
-        "playsLikeYd": 116.84444850585443,
+        "playsLikeYd": 116.84444850585446,
         "recommended": {
           "carryEstimate": {
             "meanYd": 122.42332,
@@ -20642,7 +20642,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.837216060416668,
           "baseDistanceYd": 130.45,
-          "elevationDeltaYd": 7.82451114494823,
+          "elevationDeltaYd": 7.824511144948228,
           "windDeltaYd": -9.963868801678812
         },
         "playsLikeYd": 121.47342628285273
@@ -20773,7 +20773,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.5686640962121209,
           "baseDistanceYd": 188.44,
-          "elevationDeltaYd": -6.969127302865282,
+          "elevationDeltaYd": -6.969127302865281,
           "factors": [
             "-7 yd downhill",
             "+1 yd altitude/temp"
@@ -20813,7 +20813,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -13.27619238537879,
           "baseDistanceYd": 216.58,
-          "elevationDeltaYd": -14.57754147718203,
+          "elevationDeltaYd": -14.577541477182029,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 188.7262661374392
@@ -20941,7 +20941,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.090975698674243,
           "baseDistanceYd": 121.61,
-          "elevationDeltaYd": -10.426678832968987,
+          "elevationDeltaYd": -10.426678832968985,
           "factors": [
             "-10 yd downhill",
             "-2 yd altitude/temp"
@@ -20984,7 +20984,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.934977251515152,
           "baseDistanceYd": 197.6,
-          "elevationDeltaYd": 9.031052564307334,
+          "elevationDeltaYd": 9.031052564307332,
           "windDeltaYd": 66.047835096467
         },
         "playsLikeYd": 263.7439104092592
@@ -21108,14 +21108,14 @@
             },
             "clubClass": "hybrid_3",
             "clubId": "bag-hybrid_3",
-            "expectedStrokes": 2.29267018308636,
-            "strokesGapFromBest": 0.07909128763192852
+            "expectedStrokes": 2.292670183086361,
+            "strokesGapFromBest": 0.07909128763192941
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": 1.6312226889393941,
           "baseDistanceYd": 204.97,
-          "elevationDeltaYd": 6.572949523374232,
+          "elevationDeltaYd": 6.5729495233742306,
           "factors": [
             "+7 yd uphill",
             "-28 yd wind",
@@ -21159,10 +21159,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.5594622404545461,
           "baseDistanceYd": 64.91,
-          "elevationDeltaYd": -17.49485058070703,
+          "elevationDeltaYd": -17.494850580707027,
           "windDeltaYd": -0.6835365996431075
         },
-        "playsLikeYd": 46.17215057919532
+        "playsLikeYd": 46.172150579195325
       }
     },
     {
@@ -21287,7 +21287,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.5337812732954553,
           "baseDistanceYd": 128.45,
-          "elevationDeltaYd": -4.664092949462811,
+          "elevationDeltaYd": -4.66409294946281,
           "factors": [
             "-5 yd downhill",
             "-1 yd altitude/temp"
@@ -21330,7 +21330,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.157630970833333,
           "baseDistanceYd": 223.85,
-          "elevationDeltaYd": 14.217379859462893,
+          "elevationDeltaYd": 14.217379859462891,
           "windDeltaYd": 22.8389772473959
         },
         "playsLikeYd": 248.74872613602543
@@ -21461,7 +21461,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.4771549096590895,
           "baseDistanceYd": 124.65,
-          "elevationDeltaYd": 4.05181819934028,
+          "elevationDeltaYd": 4.051818199340279,
           "factors": [
             "+4 yd uphill",
             "+12 yd wind",
@@ -21502,7 +21502,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.592232915833335,
           "baseDistanceYd": 91.93,
-          "elevationDeltaYd": 5.555492953317673,
+          "elevationDeltaYd": 5.555492953317672,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 92.89326003748434
@@ -21633,7 +21633,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.8111375500000015,
           "baseDistanceYd": 228.91,
-          "elevationDeltaYd": -7.617418214759727,
+          "elevationDeltaYd": -7.617418214759726,
           "factors": [
             "-8 yd downhill",
             "+37 yd wind",
@@ -21677,7 +21677,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.4388447935606075,
           "baseDistanceYd": 145.55,
-          "elevationDeltaYd": -14.388456627879483,
+          "elevationDeltaYd": -14.388456627879481,
           "windDeltaYd": -5.517172744263821
         },
         "playsLikeYd": 122.2055258342961
@@ -21808,7 +21808,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.5376467509090923,
           "baseDistanceYd": 198.06,
-          "elevationDeltaYd": -6.230795986541053,
+          "elevationDeltaYd": -6.230795986541052,
           "factors": [
             "-6 yd downhill",
             "-14 yd wind",
@@ -21852,7 +21852,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.532069517651517,
           "baseDistanceYd": 171.31,
-          "elevationDeltaYd": -19.07956169867123,
+          "elevationDeltaYd": -19.079561698671228,
           "windDeltaYd": 0.7137148557611712
         },
         "playsLikeYd": 150.41208363943844
@@ -21983,7 +21983,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.142024644015152,
           "baseDistanceYd": 70.42,
-          "elevationDeltaYd": -4.718117192120682,
+          "elevationDeltaYd": -4.718117192120681,
           "factors": [
             "-5 yd downhill",
             "-2 yd wind",
@@ -22027,7 +22027,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.1171562609090917,
           "baseDistanceYd": 83.44,
-          "elevationDeltaYd": 10.651779844043448,
+          "elevationDeltaYd": 10.651779844043446,
           "windDeltaYd": -2.4218314024432663
         },
         "playsLikeYd": 88.55279218069109
@@ -22158,7 +22158,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.57736736818182,
           "baseDistanceYd": 199.95,
-          "elevationDeltaYd": -4.10584244199815,
+          "elevationDeltaYd": -4.105842441998149,
           "factors": [
             "-4 yd downhill",
             "-1 yd wind",
@@ -22202,7 +22202,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -14.90343571378788,
           "baseDistanceYd": 177.74,
-          "elevationDeltaYd": 12.011389950933186,
+          "elevationDeltaYd": 12.011389950933184,
           "windDeltaYd": 5.408074023634065
         },
         "playsLikeYd": 180.2560282607794
@@ -22333,7 +22333,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.0462531649999994,
           "baseDistanceYd": 188.34,
-          "elevationDeltaYd": 5.23134749737045,
+          "elevationDeltaYd": 5.231347497370449,
           "factors": [
             "+5 yd uphill",
             "+10 yd wind"
@@ -22376,7 +22376,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.6658852630303032,
           "baseDistanceYd": 134.48,
-          "elevationDeltaYd": -8.337741450198,
+          "elevationDeltaYd": -8.337741450197997,
           "windDeltaYd": -6.335341735684084
         },
         "playsLikeYd": 121.47280207714822
@@ -22507,7 +22507,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -15.163593525568183,
           "baseDistanceYd": 229.99,
-          "elevationDeltaYd": 3.061373750612656,
+          "elevationDeltaYd": 3.0613737506126553,
           "factors": [
             "+3 yd uphill",
             "-3 yd wind",
@@ -22551,10 +22551,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.710565620454546,
           "baseDistanceYd": 78.6,
-          "elevationDeltaYd": -19.18761018398697,
+          "elevationDeltaYd": -19.187610183986965,
           "windDeltaYd": -7.238669416165321
         },
-        "playsLikeYd": 44.46315477939316
+        "playsLikeYd": 44.463154779393165
       }
     },
     {
@@ -22682,7 +22682,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.958732137121214,
           "baseDistanceYd": 227.3,
-          "elevationDeltaYd": -7.5453858912159,
+          "elevationDeltaYd": -7.545385891215899,
           "factors": [
             "-8 yd downhill",
             "-8 yd altitude/temp"
@@ -22722,7 +22722,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.9127963401893944,
           "baseDistanceYd": 92.41,
-          "elevationDeltaYd": -2.7192202137794768,
+          "elevationDeltaYd": -2.7192202137794763,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 87.77798344603113
@@ -22853,7 +22853,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.702212675000001,
           "baseDistanceYd": 112.2,
-          "elevationDeltaYd": -8.598858623044373,
+          "elevationDeltaYd": -8.598858623044372,
           "factors": [
             "-9 yd downhill",
             "-2 yd wind",
@@ -22863,7 +22863,7 @@
           "windDeltaYd": -2.424379510891229
         },
         "modelVersion": "v1",
-        "playsLikeYd": 95.4745491910644,
+        "playsLikeYd": 95.47454919106441,
         "recommended": {
           "carryEstimate": {
             "meanYd": 96.996601,
@@ -22897,10 +22897,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.574362458409093,
           "baseDistanceYd": 97.17,
-          "elevationDeltaYd": 15.234836429519454,
+          "elevationDeltaYd": 15.234836429519452,
           "windDeltaYd": 7.64158482606043
         },
-        "playsLikeYd": 113.47205879717079
+        "playsLikeYd": 113.47205879717077
       }
     },
     {
@@ -23025,7 +23025,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.692791365833334,
           "baseDistanceYd": 193.69,
-          "elevationDeltaYd": 8.868979836333724,
+          "elevationDeltaYd": 8.868979836333722,
           "factors": [
             "+9 yd uphill",
             "-3 yd altitude/temp"
@@ -23068,7 +23068,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.214382179166667,
           "baseDistanceYd": 83.74,
-          "elevationDeltaYd": -12.740717226814438,
+          "elevationDeltaYd": -12.740717226814434,
           "windDeltaYd": 5.874224649955282
         },
         "playsLikeYd": 74.65912524397417
@@ -23196,7 +23196,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.9048668596969698,
           "baseDistanceYd": 175.42,
-          "elevationDeltaYd": 6.572949523374232,
+          "elevationDeltaYd": 6.5729495233742306,
           "factors": [
             "+7 yd uphill",
             "-1 yd altitude/temp"
@@ -23239,7 +23239,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.37314382409091,
           "baseDistanceYd": 152.37,
-          "elevationDeltaYd": -12.812749550358264,
+          "elevationDeltaYd": -12.812749550358262,
           "windDeltaYd": 16.473608365519617
         },
         "playsLikeYd": 144.65771499107046
@@ -23370,7 +23370,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.3064383302272724,
           "baseDistanceYd": 180.61,
-          "elevationDeltaYd": 9.940460649048154,
+          "elevationDeltaYd": 9.940460649048152,
           "factors": [
             "+10 yd uphill",
             "+1 yd wind",
@@ -23414,10 +23414,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": 2.455419408068182,
           "baseDistanceYd": 165.39,
-          "elevationDeltaYd": 17.296761690961507,
+          "elevationDeltaYd": 17.296761690961503,
           "windDeltaYd": -0.08696591205009532
         },
-        "playsLikeYd": 185.0552151869796
+        "playsLikeYd": 185.05521518697958
       }
     },
     {
@@ -23545,7 +23545,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.998778982272728,
           "baseDistanceYd": 97.93,
-          "elevationDeltaYd": -13.16390712763442,
+          "elevationDeltaYd": -13.163907127634419,
           "factors": [
             "-13 yd downhill",
             "+9 yd wind",
@@ -23589,7 +23589,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.330043580113636,
           "baseDistanceYd": 196.15,
-          "elevationDeltaYd": 5.34840002312917,
+          "elevationDeltaYd": 5.348400023129169,
           "windDeltaYd": -27.142792737468834
         },
         "playsLikeYd": 168.02556370554672
@@ -23720,7 +23720,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.897794736969698,
           "baseDistanceYd": 138.56,
-          "elevationDeltaYd": 7.76148286184738,
+          "elevationDeltaYd": 7.761482861847379,
           "factors": [
             "+8 yd uphill",
             "+36 yd wind",
@@ -23764,7 +23764,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.930152213295454,
           "baseDistanceYd": 159.99,
-          "elevationDeltaYd": -6.437888916729556,
+          "elevationDeltaYd": -6.437888916729555,
           "windDeltaYd": 10.80371756742835
         },
         "playsLikeYd": 156.42567643740335
@@ -23895,7 +23895,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.133785192727276,
           "baseDistanceYd": 148.08,
-          "elevationDeltaYd": 2.458103040933103,
+          "elevationDeltaYd": 2.4581030409331026,
           "factors": [
             "+2 yd uphill",
             "+10 yd wind",
@@ -23939,7 +23939,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 3.0458215804545445,
           "baseDistanceYd": 143.13,
-          "elevationDeltaYd": 4.22289496775687,
+          "elevationDeltaYd": 4.2228949677568695,
           "windDeltaYd": -6.878881022680026
         },
         "playsLikeYd": 143.5198355255314
@@ -24070,17 +24070,17 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.298747933522727,
           "baseDistanceYd": 147.99,
-          "elevationDeltaYd": -8.373757611969912,
+          "elevationDeltaYd": -8.37375761196991,
           "factors": [
             "-8 yd downhill",
             "+29 yd wind",
             "-4 yd altitude/temp"
           ],
           "summaryLine": "148 to the pin, -8 yd downhill, +29 yd wind, -4 yd altitude/temp = plays 165.",
-          "windDeltaYd": 29.205461184074764
+          "windDeltaYd": 29.20546118407476
         },
         "modelVersion": "v1",
-        "playsLikeYd": 164.52295563858215,
+        "playsLikeYd": 164.52295563858212,
         "recommended": {
           "carryEstimate": {
             "meanYd": 152.0,
@@ -24114,7 +24114,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.781420490000001,
           "baseDistanceYd": 182.49,
-          "elevationDeltaYd": -6.617969725589124,
+          "elevationDeltaYd": -6.6179697255891226,
           "windDeltaYd": 15.37822886051336
         },
         "playsLikeYd": 186.46883864492426
@@ -24245,7 +24245,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.369442925151515,
           "baseDistanceYd": 77.48,
-          "elevationDeltaYd": 4.475008100160265,
+          "elevationDeltaYd": 4.475008100160264,
           "factors": [
             "+4 yd uphill",
             "+8 yd wind",
@@ -24289,7 +24289,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.955208213750001,
           "baseDistanceYd": 98.89,
-          "elevationDeltaYd": 2.2690181916305567,
+          "elevationDeltaYd": 2.2690181916305563,
           "windDeltaYd": 3.730113969367494
         },
         "playsLikeYd": 99.93392394724805
@@ -24420,7 +24420,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.5589557437500006,
           "baseDistanceYd": 178.53,
-          "elevationDeltaYd": -4.375963655287503,
+          "elevationDeltaYd": -4.375963655287502,
           "factors": [
             "-4 yd downhill",
             "+45 yd wind",
@@ -24464,7 +24464,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.376892668257579,
           "baseDistanceYd": 97.66,
-          "elevationDeltaYd": -12.344539447323388,
+          "elevationDeltaYd": -12.344539447323385,
           "windDeltaYd": 1.6547256712932188
         },
         "playsLikeYd": 78.59329355571225
@@ -24595,7 +24595,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.219938460227272,
           "baseDistanceYd": 81.42,
-          "elevationDeltaYd": -9.148105090066055,
+          "elevationDeltaYd": -9.148105090066053,
           "factors": [
             "-9 yd downhill",
             "-4 yd altitude/temp"
@@ -24638,7 +24638,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.6244907405303026,
           "baseDistanceYd": 235.75,
-          "elevationDeltaYd": -2.70121213289352,
+          "elevationDeltaYd": -2.7012121328935197,
           "windDeltaYd": 28.835345973086632
         },
         "playsLikeYd": 263.5086245807234
@@ -24769,7 +24769,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.942580451818182,
           "baseDistanceYd": 121.36,
-          "elevationDeltaYd": 3.718668702950079,
+          "elevationDeltaYd": 3.7186687029500787,
           "factors": [
             "+4 yd uphill",
             "+14 yd wind",
@@ -24813,7 +24813,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.109708530681819,
           "baseDistanceYd": 147.71,
-          "elevationDeltaYd": 4.438991938388351,
+          "elevationDeltaYd": 4.43899193838835,
           "windDeltaYd": 19.211375659133786
         },
         "playsLikeYd": 166.2506590668403
@@ -24944,7 +24944,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.5451458001893927,
           "baseDistanceYd": 160.25,
-          "elevationDeltaYd": 8.932008119434572,
+          "elevationDeltaYd": 8.93200811943457,
           "factors": [
             "+9 yd uphill",
             "-4 yd altitude/temp"
@@ -24953,7 +24953,7 @@
           "windDeltaYd": -0.17109874699768474
         },
         "modelVersion": "v1",
-        "playsLikeYd": 165.4657635722475,
+        "playsLikeYd": 165.46576357224748,
         "recommended": {
           "carryEstimate": {
             "meanYd": 162.96,
@@ -24987,7 +24987,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.100638117045455,
           "baseDistanceYd": 109.1,
-          "elevationDeltaYd": -11.444135403025548,
+          "elevationDeltaYd": -11.444135403025545,
           "windDeltaYd": 40.177480280519035
         },
         "playsLikeYd": 134.73270676044802
@@ -25115,7 +25115,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.8289932434090912,
           "baseDistanceYd": 221.02,
-          "elevationDeltaYd": 13.127890965862507,
+          "elevationDeltaYd": 13.127890965862505,
           "factors": [
             "+13 yd uphill",
             "+2 yd altitude/temp"
@@ -25155,7 +25155,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 5.317447122954547,
           "baseDistanceYd": 201.33,
-          "elevationDeltaYd": 13.866222282186737,
+          "elevationDeltaYd": 13.866222282186733,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 220.5136694051413
@@ -25286,7 +25286,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.3020179187500007,
           "baseDistanceYd": 70.45,
-          "elevationDeltaYd": 7.716462659632489,
+          "elevationDeltaYd": 7.716462659632488,
           "factors": [
             "+8 yd uphill",
             "-3 yd wind",
@@ -25327,7 +25327,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.784202464469699,
           "baseDistanceYd": 216.23,
-          "elevationDeltaYd": 19.664824327464824,
+          "elevationDeltaYd": 19.66482432746482,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 224.11062186299512
@@ -25455,7 +25455,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.674824872196971,
           "baseDistanceYd": 193.61,
-          "elevationDeltaYd": -3.763688905164971,
+          "elevationDeltaYd": -3.7636889051649702,
           "factors": [
             "-4 yd downhill",
             "-4 yd altitude/temp"
@@ -25498,7 +25498,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.166555220909093,
           "baseDistanceYd": 145.48,
-          "elevationDeltaYd": -13.109882884976551,
+          "elevationDeltaYd": -13.109882884976548,
           "windDeltaYd": -10.581271640561342
         },
         "playsLikeYd": 109.62229025355302
@@ -25629,7 +25629,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -10.873994794545457,
           "baseDistanceYd": 187.71,
-          "elevationDeltaYd": 3.09738991238457,
+          "elevationDeltaYd": 3.097389912384569,
           "factors": [
             "+3 yd uphill",
             "-4 yd wind",
@@ -25673,7 +25673,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.6476043316666664,
           "baseDistanceYd": 66.11,
-          "elevationDeltaYd": -12.578644498840825,
+          "elevationDeltaYd": -12.578644498840823,
           "windDeltaYd": -3.6126980931996493
         },
         "playsLikeYd": 47.271053076292866
@@ -25804,7 +25804,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.711564294583333,
           "baseDistanceYd": 151.91,
-          "elevationDeltaYd": 2.512127283590974,
+          "elevationDeltaYd": 2.5121272835909734,
           "factors": [
             "+3 yd uphill",
             "+27 yd wind",
@@ -25848,7 +25848,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.8289089439393932,
           "baseDistanceYd": 118.34,
-          "elevationDeltaYd": -3.5385878940905116,
+          "elevationDeltaYd": -3.5385878940905107,
           "windDeltaYd": -5.184757170000118
         },
         "playsLikeYd": 110.44556387984876
@@ -25979,7 +25979,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.672480348901514,
           "baseDistanceYd": 117.77,
-          "elevationDeltaYd": -11.93035358694638,
+          "elevationDeltaYd": -11.930353586946378,
           "factors": [
             "-12 yd downhill",
             "+2 yd wind",
@@ -26023,7 +26023,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.290607142045454,
           "baseDistanceYd": 131.55,
-          "elevationDeltaYd": 18.989521294241445,
+          "elevationDeltaYd": 18.98952129424144,
           "windDeltaYd": 3.685975949914345
         },
         "playsLikeYd": 148.93489010211036
@@ -26154,7 +26154,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.834118811249999,
           "baseDistanceYd": 188.83,
-          "elevationDeltaYd": 0.9994484891706025,
+          "elevationDeltaYd": 0.9994484891706024,
           "factors": [
             "+1 yd uphill",
             "+3 yd wind",
@@ -26198,7 +26198,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.6519830348863637,
           "baseDistanceYd": 162.27,
-          "elevationDeltaYd": 12.182466719349774,
+          "elevationDeltaYd": 12.182466719349772,
           "windDeltaYd": -19.684538264082555
         },
         "playsLikeYd": 155.4199114901536
@@ -26329,7 +26329,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.553659665151517,
           "baseDistanceYd": 182.15,
-          "elevationDeltaYd": 2.9803373866258505,
+          "elevationDeltaYd": 2.98033738662585,
           "factors": [
             "+3 yd uphill",
             "-22 yd wind",
@@ -26373,8 +26373,8 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.512716390000001,
           "baseDistanceYd": 133.98,
-          "elevationDeltaYd": -21.807785952893685,
-          "windDeltaYd": 45.542875321649205
+          "elevationDeltaYd": -21.80778595289368,
+          "windDeltaYd": 45.54287532164919
         },
         "playsLikeYd": 153.2023729787555
       }
@@ -26501,7 +26501,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 2.9663970299999987,
           "baseDistanceYd": 171.98,
-          "elevationDeltaYd": -7.959571751592906,
+          "elevationDeltaYd": -7.959571751592904,
           "factors": [
             "-8 yd downhill",
             "+3 yd altitude/temp"
@@ -26544,7 +26544,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -10.104649095568185,
           "baseDistanceYd": 225.03,
-          "elevationDeltaYd": -7.671442457417597,
+          "elevationDeltaYd": -7.671442457417595,
           "windDeltaYd": -20.20522098611433
         },
         "playsLikeYd": 187.04868746089988
@@ -26672,7 +26672,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.643770978181818,
           "baseDistanceYd": 78.57,
-          "elevationDeltaYd": 2.5391394049199087,
+          "elevationDeltaYd": 2.5391394049199083,
           "factors": [
             "+3 yd uphill",
             "-3 yd altitude/temp"
@@ -26715,7 +26715,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.992585172727273,
           "baseDistanceYd": 127.96,
-          "elevationDeltaYd": 19.160598062658035,
+          "elevationDeltaYd": 19.160598062658032,
           "windDeltaYd": -2.0678814042690092
         },
         "playsLikeYd": 137.06013148566174
@@ -26843,7 +26843,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.272189913257576,
           "baseDistanceYd": 92.05,
-          "elevationDeltaYd": -2.7102161733364984,
+          "elevationDeltaYd": -2.7102161733364976,
           "factors": [
             "-3 yd downhill",
             "-3 yd altitude/temp"
@@ -26852,7 +26852,7 @@
           "windDeltaYd": 0.0
         },
         "modelVersion": "v1",
-        "playsLikeYd": 86.06759391340591,
+        "playsLikeYd": 86.06759391340593,
         "recommended": {
           "carryEstimate": {
             "meanYd": 87.296941,
@@ -26886,7 +26886,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.139725069507575,
           "baseDistanceYd": 227.17,
-          "elevationDeltaYd": 14.370448546993527,
+          "elevationDeltaYd": 14.370448546993524,
           "windDeltaYd": 20.03414286807407
         },
         "playsLikeYd": 254.43486634556
@@ -27017,7 +27017,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.4031881265909085,
           "baseDistanceYd": 121.46,
-          "elevationDeltaYd": 8.55383842082948,
+          "elevationDeltaYd": 8.553838420829479,
           "factors": [
             "+9 yd uphill",
             "-5 yd altitude/temp"
@@ -27060,7 +27060,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -14.120834533750003,
           "baseDistanceYd": 213.99,
-          "elevationDeltaYd": 19.63781220613589,
+          "elevationDeltaYd": 19.637812206135887,
           "windDeltaYd": 5.589875295030841
         },
         "playsLikeYd": 225.09685296741674
@@ -27191,7 +27191,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.3919438948484868,
           "baseDistanceYd": 148.34,
-          "elevationDeltaYd": 2.8542808204241528,
+          "elevationDeltaYd": 2.8542808204241523,
           "factors": [
             "+3 yd uphill",
             "+3 yd wind",
@@ -27235,7 +27235,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.776264457386364,
           "baseDistanceYd": 105.45,
-          "elevationDeltaYd": 19.214622305315906,
+          "elevationDeltaYd": 19.214622305315903,
           "windDeltaYd": -0.4749316562974617
         },
         "playsLikeYd": 116.41342619163208
@@ -27363,7 +27363,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.852986676363637,
           "baseDistanceYd": 91.76,
-          "elevationDeltaYd": 5.042262648067904,
+          "elevationDeltaYd": 5.0422626480679025,
           "factors": [
             "+5 yd uphill",
             "-6 yd altitude/temp"
@@ -27406,7 +27406,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 2.1204477734090905,
           "baseDistanceYd": 118.99,
-          "elevationDeltaYd": -7.302276799255482,
+          "elevationDeltaYd": -7.3022767992554805,
           "windDeltaYd": -10.268957976107663
         },
         "playsLikeYd": 103.53921299804595
@@ -27534,7 +27534,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.954391940909091,
           "baseDistanceYd": 121.2,
-          "elevationDeltaYd": 9.868428325504327,
+          "elevationDeltaYd": 9.868428325504325,
           "factors": [
             "+10 yd uphill",
             "-4 yd altitude/temp"
@@ -27577,7 +27577,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.635441295833332,
           "baseDistanceYd": 223.51,
-          "elevationDeltaYd": -9.805400042403479,
+          "elevationDeltaYd": -9.805400042403477,
           "windDeltaYd": -33.5859404825927
         },
         "playsLikeYd": 181.75410077083717
@@ -27705,7 +27705,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.8162345433333337,
           "baseDistanceYd": 130.73,
-          "elevationDeltaYd": -12.173462678906796,
+          "elevationDeltaYd": -12.173462678906795,
           "factors": [
             "-12 yd downhill",
             "+1 yd altitude/temp"
@@ -27714,7 +27714,7 @@
           "windDeltaYd": 0.0
         },
         "modelVersion": "v1",
-        "playsLikeYd": 119.37277186442653,
+        "playsLikeYd": 119.37277186442654,
         "recommended": {
           "carryEstimate": {
             "meanYd": 119.007387,
@@ -27748,7 +27748,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.0013091085227286,
           "baseDistanceYd": 197.17,
-          "elevationDeltaYd": 13.578092988011427,
+          "elevationDeltaYd": 13.578092988011425,
           "windDeltaYd": 0.1905329372978919
         },
         "playsLikeYd": 208.9373168167866
@@ -27879,7 +27879,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.9910036439393934,
           "baseDistanceYd": 80.6,
-          "elevationDeltaYd": -0.6662989927804016,
+          "elevationDeltaYd": -0.6662989927804015,
           "factors": [
             "-1 yd downhill",
             "+24 yd wind",
@@ -27920,7 +27920,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.1689579133333337,
           "baseDistanceYd": 80.08,
-          "elevationDeltaYd": -16.954608154128326,
+          "elevationDeltaYd": -16.954608154128323,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 59.95643393253834
@@ -28034,7 +28034,7 @@
             "clubClass": "wedge_sw",
             "clubId": "bag-wedge_sw",
             "expectedStrokes": 2.359210049837376,
-            "strokesGapFromBest": 0.7732813364838105
+            "strokesGapFromBest": 0.7732813364838111
           },
           {
             "carryEstimate": {
@@ -28045,13 +28045,13 @@
             "clubClass": "wedge_gw",
             "clubId": "bag-wedge_gw",
             "expectedStrokes": 2.6866467427458804,
-            "strokesGapFromBest": 1.100718029392315
+            "strokesGapFromBest": 1.1007180293923156
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": -2.560881507954546,
           "baseDistanceYd": 71.01,
-          "elevationDeltaYd": -11.507163686126395,
+          "elevationDeltaYd": -11.507163686126393,
           "factors": [
             "-12 yd downhill",
             "+1 yd wind",
@@ -28061,7 +28061,7 @@
           "windDeltaYd": 0.6554177303560559
         },
         "modelVersion": "v1",
-        "playsLikeYd": 57.59737253627512,
+        "playsLikeYd": 57.597372536275124,
         "recommended": {
           "carryEstimate": {
             "meanYd": 64.947269,
@@ -28070,7 +28070,7 @@
           },
           "clubClass": "wedge_lw",
           "clubId": "bag-wedge_lw",
-          "expectedStrokes": 1.5859287133535656,
+          "expectedStrokes": 1.585928713353565,
           "strokesGapFromBest": 0.0
         },
         "windAssumedCalm": false
@@ -28095,7 +28095,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -16.476893035833335,
           "baseDistanceYd": 178.42,
-          "elevationDeltaYd": -18.251189977917218,
+          "elevationDeltaYd": -18.251189977917214,
           "windDeltaYd": -20.238840782900198
         },
         "playsLikeYd": 123.45307620334924
@@ -28223,7 +28223,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.137752658787878,
           "baseDistanceYd": 160.57,
-          "elevationDeltaYd": 1.7647919268237664,
+          "elevationDeltaYd": 1.7647919268237662,
           "factors": [
             "+2 yd uphill",
             "-4 yd altitude/temp"
@@ -28266,7 +28266,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.075531677575759,
           "baseDistanceYd": 131.06,
-          "elevationDeltaYd": 13.461040462252708,
+          "elevationDeltaYd": 13.461040462252706,
           "windDeltaYd": -15.132769475791413
         },
         "playsLikeYd": 120.31273930888554
@@ -28397,7 +28397,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.783328139090911,
           "baseDistanceYd": 161.88,
-          "elevationDeltaYd": 13.443032381366752,
+          "elevationDeltaYd": 13.443032381366748,
           "factors": [
             "+13 yd uphill",
             "+40 yd wind",
@@ -28441,7 +28441,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.145375166780305,
           "baseDistanceYd": 101.77,
-          "elevationDeltaYd": -9.661335395315824,
+          "elevationDeltaYd": -9.661335395315822,
           "windDeltaYd": 28.43419829924126
         },
         "playsLikeYd": 115.39748773714513
@@ -28569,7 +28569,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.000136869848484,
           "baseDistanceYd": 149.32,
-          "elevationDeltaYd": 6.996139424194217,
+          "elevationDeltaYd": 6.996139424194215,
           "factors": [
             "+7 yd uphill",
             "-9 yd altitude/temp"
@@ -28612,7 +28612,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.541449683219699,
           "baseDistanceYd": 81.19,
-          "elevationDeltaYd": -1.8818444525824856,
+          "elevationDeltaYd": -1.8818444525824851,
           "windDeltaYd": -0.08201753859716493
         },
         "playsLikeYd": 74.68468832560065
@@ -28743,7 +28743,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.911888270833333,
           "baseDistanceYd": 106.94,
-          "elevationDeltaYd": -1.9178606143543993,
+          "elevationDeltaYd": -1.9178606143543988,
           "factors": [
             "-2 yd downhill",
             "+12 yd wind",
@@ -28784,7 +28784,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -13.94962591386364,
           "baseDistanceYd": 180.03,
-          "elevationDeltaYd": -9.661335395315824,
+          "elevationDeltaYd": -9.661335395315822,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 156.41903869082054
@@ -28915,7 +28915,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.210576532878789,
           "baseDistanceYd": 193.96,
-          "elevationDeltaYd": 2.2510101107446,
+          "elevationDeltaYd": 2.2510101107445997,
           "factors": [
             "+2 yd uphill",
             "-3 yd wind",
@@ -28956,7 +28956,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.122944425378788,
           "baseDistanceYd": 185.3,
-          "elevationDeltaYd": -5.8886424497078735,
+          "elevationDeltaYd": -5.888642449707873,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 176.28841312491335
@@ -29087,7 +29087,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.077930866780303,
           "baseDistanceYd": 104.63,
-          "elevationDeltaYd": 7.338292961027396,
+          "elevationDeltaYd": 7.3382929610273955,
           "factors": [
             "+7 yd uphill",
             "+14 yd wind",
@@ -29131,7 +29131,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.522687138939393,
           "baseDistanceYd": 209.32,
-          "elevationDeltaYd": -12.029398031819142,
+          "elevationDeltaYd": -12.02939803181914,
           "windDeltaYd": 9.842458177706305
         },
         "playsLikeYd": 194.61037300694775
@@ -29262,7 +29262,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.649539821818181,
           "baseDistanceYd": 89.46,
-          "elevationDeltaYd": -9.715359637973693,
+          "elevationDeltaYd": -9.715359637973691,
           "factors": [
             "-10 yd downhill",
             "+25 yd wind",
@@ -29303,10 +29303,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.910990357954547,
           "baseDistanceYd": 98.71,
-          "elevationDeltaYd": 2.584159607134801,
+          "elevationDeltaYd": 2.5841596071348003,
           "windDeltaYd": 0.0
         },
-        "playsLikeYd": 95.38316924918026
+        "playsLikeYd": 95.38316924918024
       }
     },
     {
@@ -29434,7 +29434,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.6918135774621208,
           "baseDistanceYd": 97.45,
-          "elevationDeltaYd": 8.78794347234692,
+          "elevationDeltaYd": 8.787943472346917,
           "factors": [
             "+9 yd uphill",
             "+6 yd wind",
@@ -29475,10 +29475,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.851238390946969,
           "baseDistanceYd": 79.33,
-          "elevationDeltaYd": 18.377246544118915,
+          "elevationDeltaYd": 18.37724654411891,
           "windDeltaYd": 0.0
         },
-        "playsLikeYd": 90.85600815317194
+        "playsLikeYd": 90.85600815317193
       }
     },
     {
@@ -29606,7 +29606,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.425474157386365,
           "baseDistanceYd": 176.79,
-          "elevationDeltaYd": -1.4496505113195226,
+          "elevationDeltaYd": -1.4496505113195222,
           "factors": [
             "-1 yd downhill",
             "+50 yd wind",
@@ -29650,7 +29650,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 4.59521414469697,
           "baseDistanceYd": 154.3,
-          "elevationDeltaYd": 3.358507085230943,
+          "elevationDeltaYd": 3.3585070852309427,
           "windDeltaYd": 34.742729729508795
         },
         "playsLikeYd": 196.99645095943671
@@ -29781,7 +29781,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.112598526287879,
           "baseDistanceYd": 107.51,
-          "elevationDeltaYd": -3.439543449217749,
+          "elevationDeltaYd": -3.439543449217748,
           "factors": [
             "-3 yd downhill",
             "-11 yd wind",
@@ -29825,7 +29825,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.727511621628792,
           "baseDistanceYd": 195.49,
-          "elevationDeltaYd": -17.008632396786197,
+          "elevationDeltaYd": -17.008632396786194,
           "windDeltaYd": 11.549253942882036
         },
         "playsLikeYd": 182.30310992446707
@@ -29956,7 +29956,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.580251141098485,
           "baseDistanceYd": 76.93,
-          "elevationDeltaYd": -10.309626307210268,
+          "elevationDeltaYd": -10.309626307210266,
           "factors": [
             "-10 yd downhill",
             "+9 yd wind",
@@ -29997,7 +29997,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.164961009545454,
           "baseDistanceYd": 166.62,
-          "elevationDeltaYd": 12.821753590801242,
+          "elevationDeltaYd": 12.82175359080124,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 175.2767925812558
@@ -30125,7 +30125,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.486887851136364,
           "baseDistanceYd": 193.41,
-          "elevationDeltaYd": 7.086179828624001,
+          "elevationDeltaYd": 7.086179828624,
           "factors": [
             "+7 yd uphill",
             "-5 yd altitude/temp"
@@ -30168,7 +30168,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.112868592121213,
           "baseDistanceYd": 145.16,
-          "elevationDeltaYd": 17.55787886380788,
+          "elevationDeltaYd": 17.557878863807876,
           "windDeltaYd": 20.29713883407111
         },
         "playsLikeYd": 175.9021491057578
@@ -30296,7 +30296,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.2676778886363635,
           "baseDistanceYd": 84.42,
-          "elevationDeltaYd": 5.0782788098398175,
+          "elevationDeltaYd": 5.078278809839817,
           "factors": [
             "+5 yd uphill",
             "-2 yd altitude/temp"
@@ -30339,7 +30339,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.3555341455681837,
           "baseDistanceYd": 180.27,
-          "elevationDeltaYd": 21.429616254288593,
+          "elevationDeltaYd": 21.42961625428859,
           "windDeltaYd": -7.048613561461986
         },
         "playsLikeYd": 192.29546854725842
@@ -30470,7 +30470,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.7219821975,
           "baseDistanceYd": 168.63,
-          "elevationDeltaYd": 11.291066715494914,
+          "elevationDeltaYd": 11.29106671549491,
           "factors": [
             "+11 yd uphill",
             "+6 yd wind",
@@ -30514,10 +30514,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.7006956772727264,
           "baseDistanceYd": 115.32,
-          "elevationDeltaYd": -17.773975834439362,
+          "elevationDeltaYd": -17.77397583443936,
           "windDeltaYd": -15.980615793838489
         },
-        "playsLikeYd": 82.26610404899486
+        "playsLikeYd": 82.26610404899489
       }
     },
     {
@@ -30645,7 +30645,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -10.019403161931821,
           "baseDistanceYd": 196.65,
-          "elevationDeltaYd": -6.437888916729556,
+          "elevationDeltaYd": -6.437888916729555,
           "factors": [
             "-6 yd downhill",
             "-11 yd wind",
@@ -30689,10 +30689,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.9693050577651515,
           "baseDistanceYd": 105.25,
-          "elevationDeltaYd": -21.34857989030179,
+          "elevationDeltaYd": -21.348579890301785,
           "windDeltaYd": -11.218823237499642
         },
-        "playsLikeYd": 71.7132918144334
+        "playsLikeYd": 71.71329181443343
       }
     },
     {
@@ -30820,7 +30820,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.3634017857575764,
           "baseDistanceYd": 149.08,
-          "elevationDeltaYd": -0.9544282869557105,
+          "elevationDeltaYd": -0.9544282869557102,
           "factors": [
             "-1 yd downhill",
             "-4 yd wind",
@@ -30864,7 +30864,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.165142809583335,
           "baseDistanceYd": 91.91,
-          "elevationDeltaYd": 5.2943757804713,
+          "elevationDeltaYd": 5.294375780471298,
           "windDeltaYd": 36.117522120602324
         },
         "playsLikeYd": 127.15675509149028
@@ -30995,7 +30995,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.9243872750000002,
           "baseDistanceYd": 73.8,
-          "elevationDeltaYd": 3.781696986050928,
+          "elevationDeltaYd": 3.7816969860509277,
           "factors": [
             "+4 yd uphill",
             "+15 yd wind",
@@ -31036,7 +31036,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.798665627386364,
           "baseDistanceYd": 159.03,
-          "elevationDeltaYd": -8.085628317794605,
+          "elevationDeltaYd": -8.085628317794603,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 144.14570605481904
@@ -31167,7 +31167,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.4708836637878789,
           "baseDistanceYd": 120.83,
-          "elevationDeltaYd": 12.326531366437429,
+          "elevationDeltaYd": 12.326531366437427,
           "factors": [
             "+12 yd uphill",
             "-6 yd wind"
@@ -31210,7 +31210,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.176114145227273,
           "baseDistanceYd": 85.93,
-          "elevationDeltaYd": 19.29565866930271,
+          "elevationDeltaYd": 19.295658669302707,
           "windDeltaYd": 8.673836812897104
         },
         "playsLikeYd": 112.72338133697255
@@ -31338,7 +31338,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -13.283932600378792,
           "baseDistanceYd": 190.75,
-          "elevationDeltaYd": 12.074418234034034,
+          "elevationDeltaYd": 12.074418234034033,
           "factors": [
             "+12 yd uphill",
             "-13 yd altitude/temp"
@@ -31381,7 +31381,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.8604258091666663,
           "baseDistanceYd": 116.23,
-          "elevationDeltaYd": 15.549977845023697,
+          "elevationDeltaYd": 15.549977845023694,
           "windDeltaYd": 0.9765395364116113
         },
         "playsLikeYd": 130.89609157226866
@@ -31512,7 +31512,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.7506015844318181,
           "baseDistanceYd": 207.09,
-          "elevationDeltaYd": -3.9077535522526254,
+          "elevationDeltaYd": -3.907753552252625,
           "factors": [
             "-4 yd downhill",
             "+30 yd wind",
@@ -31553,7 +31553,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -16.752700282651517,
           "baseDistanceYd": 206.38,
-          "elevationDeltaYd": 1.3145899046748464,
+          "elevationDeltaYd": 1.3145899046748462,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 190.94188962202333
@@ -31681,7 +31681,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.397355843333334,
           "baseDistanceYd": 83.69,
-          "elevationDeltaYd": -12.911793995231026,
+          "elevationDeltaYd": -12.911793995231024,
           "factors": [
             "-13 yd downhill",
             "-2 yd altitude/temp"
@@ -31721,7 +31721,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.159758676212125,
           "baseDistanceYd": 223.48,
-          "elevationDeltaYd": -13.425024300480795,
+          "elevationDeltaYd": -13.425024300480793,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 200.89521702330705
@@ -31849,7 +31849,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.9777040375757595,
           "baseDistanceYd": 209.36,
-          "elevationDeltaYd": 4.67309698990579,
+          "elevationDeltaYd": 4.6730969899057895,
           "factors": [
             "+5 yd uphill",
             "-8 yd altitude/temp"
@@ -31892,7 +31892,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.701740871212121,
           "baseDistanceYd": 111.5,
-          "elevationDeltaYd": -1.035464650942516,
+          "elevationDeltaYd": -1.0354646509425158,
           "windDeltaYd": -2.458531173853374
         },
         "playsLikeYd": 104.30426330399199
@@ -32005,8 +32005,8 @@
             },
             "clubClass": "iron_9",
             "clubId": "bag-iron_9",
-            "expectedStrokes": 2.045593980161813,
-            "strokesGapFromBest": 0.19040780398604507
+            "expectedStrokes": 2.0455939801618124,
+            "strokesGapFromBest": 0.19040780398604462
           },
           {
             "carryEstimate": {
@@ -32023,14 +32023,14 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.979317003977274,
           "baseDistanceYd": 85.29,
-          "elevationDeltaYd": 8.805951553232875,
+          "elevationDeltaYd": 8.805951553232873,
           "factors": [
             "+9 yd uphill",
             "+15 yd wind",
             "-3 yd altitude/temp"
           ],
           "summaryLine": "85 to the pin, +9 yd uphill, +15 yd wind, -3 yd altitude/temp = plays 106.",
-          "windDeltaYd": 14.993351349418639
+          "windDeltaYd": 14.993351349418642
         },
         "modelVersion": "v1",
         "playsLikeYd": 106.10998589867425,
@@ -32067,7 +32067,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.12594872791666697,
           "baseDistanceYd": 208.51,
-          "elevationDeltaYd": -10.408670752083031,
+          "elevationDeltaYd": -10.40867075208303,
           "windDeltaYd": 5.3691686448435725
         },
         "playsLikeYd": 203.5964466206772
@@ -32198,7 +32198,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.9843870790909115,
           "baseDistanceYd": 206.46,
-          "elevationDeltaYd": -10.165561660122613,
+          "elevationDeltaYd": -10.165561660122611,
           "factors": [
             "-10 yd downhill",
             "+45 yd wind",
@@ -32242,7 +32242,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.991610406818182,
           "baseDistanceYd": 199.02,
-          "elevationDeltaYd": 12.89378591434507,
+          "elevationDeltaYd": 12.893785914345067,
           "windDeltaYd": -21.26657083197205
         },
         "playsLikeYd": 182.65560467555486
@@ -32373,7 +32373,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.994001815909092,
           "baseDistanceYd": 226.2,
-          "elevationDeltaYd": -8.625870744373307,
+          "elevationDeltaYd": -8.625870744373305,
           "factors": [
             "-9 yd downhill",
             "+9 yd wind",
@@ -32417,7 +32417,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -17.002320955568184,
           "baseDistanceYd": 223.83,
-          "elevationDeltaYd": -0.720323235438272,
+          "elevationDeltaYd": -0.7203232354382719,
           "windDeltaYd": 14.045357187215957
         },
         "playsLikeYd": 220.15271299620952
@@ -32548,7 +32548,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -14.245004444545454,
           "baseDistanceYd": 224.76,
-          "elevationDeltaYd": 13.16390712763442,
+          "elevationDeltaYd": 13.163907127634419,
           "factors": [
             "+13 yd uphill",
             "+31 yd wind",
@@ -32589,7 +32589,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.4710372925000006,
           "baseDistanceYd": 133.98,
-          "elevationDeltaYd": 11.570191969227244,
+          "elevationDeltaYd": 11.570191969227242,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 143.07915467672723
@@ -32720,7 +32720,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.7941879643939393,
           "baseDistanceYd": 163.7,
-          "elevationDeltaYd": -2.1789777872007727,
+          "elevationDeltaYd": -2.1789777872007723,
           "factors": [
             "-2 yd downhill",
             "+27 yd wind",
@@ -32764,7 +32764,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.32201624420454444,
           "baseDistanceYd": 169.21,
-          "elevationDeltaYd": 16.26129704001899,
+          "elevationDeltaYd": 16.261297040018988,
           "windDeltaYd": 33.932194538474974
         },
         "playsLikeYd": 219.72550782269852
@@ -32895,7 +32895,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.594307107045454,
           "baseDistanceYd": 115.13,
-          "elevationDeltaYd": 10.363650549868138,
+          "elevationDeltaYd": 10.363650549868137,
           "factors": [
             "+10 yd uphill",
             "-11 yd wind",
@@ -32939,10 +32939,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.883658207727273,
           "baseDistanceYd": 76.77,
-          "elevationDeltaYd": -20.31311523935927,
+          "elevationDeltaYd": -20.313115239359266,
           "windDeltaYd": 6.3101831790195
         },
-        "playsLikeYd": 58.88340973193295
+        "playsLikeYd": 58.883409731932964
       }
     },
     {
@@ -33067,7 +33067,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.0474744243939393,
           "baseDistanceYd": 93.64,
-          "elevationDeltaYd": -8.472802056842674,
+          "elevationDeltaYd": -8.472802056842673,
           "factors": [
             "-8 yd downhill",
             "-2 yd altitude/temp"
@@ -33110,10 +33110,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.48246740098485,
           "baseDistanceYd": 102.73,
-          "elevationDeltaYd": 12.89378591434507,
+          "elevationDeltaYd": 12.893785914345067,
           "windDeltaYd": -9.80874221569684
         },
-        "playsLikeYd": 100.3325762976634
+        "playsLikeYd": 100.33257629766338
       }
     },
     {
@@ -33221,7 +33221,7 @@
             "clubClass": "wood_3",
             "clubId": "bag-wood_3",
             "expectedStrokes": 2.7677102587621047,
-            "strokesGapFromBest": 0.36903699968018255
+            "strokesGapFromBest": 0.369036999680183
           },
           {
             "carryEstimate": {
@@ -33232,13 +33232,13 @@
             "clubClass": "hybrid_2",
             "clubId": "bag-hybrid_2",
             "expectedStrokes": 2.8966179770820806,
-            "strokesGapFromBest": 0.4979447180001584
+            "strokesGapFromBest": 0.4979447180001588
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": -1.9600233940909093,
           "baseDistanceYd": 220.17,
-          "elevationDeltaYd": -8.715911148803091,
+          "elevationDeltaYd": -8.71591114880309,
           "factors": [
             "-9 yd downhill",
             "-2 yd altitude/temp"
@@ -33256,7 +33256,7 @@
           },
           "clubClass": "driver",
           "clubId": "bag-driver",
-          "expectedStrokes": 2.398673259081922,
+          "expectedStrokes": 2.3986732590819217,
           "strokesGapFromBest": 0.0
         },
         "windAssumedCalm": true
@@ -33281,7 +33281,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.262031165909092,
           "baseDistanceYd": 144.45,
-          "elevationDeltaYd": -15.847111179641987,
+          "elevationDeltaYd": -15.847111179641983,
           "windDeltaYd": 22.25571379878075
         },
         "playsLikeYd": 145.59657145322967
@@ -33412,7 +33412,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.687767754924245,
           "baseDistanceYd": 170.15,
-          "elevationDeltaYd": 4.511024261932178,
+          "elevationDeltaYd": 4.511024261932177,
           "factors": [
             "+5 yd uphill",
             "-15 yd wind",
@@ -33422,7 +33422,7 @@
           "windDeltaYd": -14.590098844230734
         },
         "modelVersion": "v1",
-        "playsLikeYd": 154.38315766277722,
+        "playsLikeYd": 154.3831576627772,
         "recommended": {
           "carryEstimate": {
             "meanYd": 165.0,
@@ -33456,7 +33456,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.3476434959090897,
           "baseDistanceYd": 231.03,
-          "elevationDeltaYd": -14.712602083826706,
+          "elevationDeltaYd": -14.712602083826702,
           "windDeltaYd": 5.390939556945664
         },
         "playsLikeYd": 223.05598096902804
@@ -33584,7 +33584,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.03768661613636389,
           "baseDistanceYd": 98.18,
-          "elevationDeltaYd": 0.5942666692365745,
+          "elevationDeltaYd": 0.5942666692365743,
           "factors": [
             "+1 yd uphill"
           ],
@@ -33626,8 +33626,8 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.425079150000002,
           "baseDistanceYd": 204.66,
-          "elevationDeltaYd": -3.718668702950079,
-          "windDeltaYd": -15.749991330975414
+          "elevationDeltaYd": -3.7186687029500787,
+          "windDeltaYd": -15.749991330975416
         },
         "playsLikeYd": 172.76626081607452
       }
@@ -33757,7 +33757,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.6800699447727268,
           "baseDistanceYd": 151.18,
-          "elevationDeltaYd": -2.5571474858058654,
+          "elevationDeltaYd": -2.557147485805865,
           "factors": [
             "-3 yd downhill",
             "-12 yd wind",
@@ -33801,7 +33801,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.6451392581818185,
           "baseDistanceYd": 234.42,
-          "elevationDeltaYd": 8.724915189246069,
+          "elevationDeltaYd": 8.724915189246067,
           "windDeltaYd": 82.78870667317449
         },
         "playsLikeYd": 319.2884826042387
@@ -33914,8 +33914,8 @@
             },
             "clubClass": "iron_9",
             "clubId": "bag-iron_9",
-            "expectedStrokes": 2.01066357665379,
-            "strokesGapFromBest": 0.09185291711713672
+            "expectedStrokes": 2.0106635766537897,
+            "strokesGapFromBest": 0.09185291711713628
           },
           {
             "carryEstimate": {
@@ -33932,7 +33932,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.900181846363637,
           "baseDistanceYd": 112.72,
-          "elevationDeltaYd": 8.409773773741826,
+          "elevationDeltaYd": 8.409773773741824,
           "factors": [
             "+8 yd uphill",
             "+1 yd wind",
@@ -33976,7 +33976,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.0871812418181825,
           "baseDistanceYd": 139.68,
-          "elevationDeltaYd": -17.197717246088747,
+          "elevationDeltaYd": -17.197717246088743,
           "windDeltaYd": -17.632344366359124
         },
         "playsLikeYd": 100.76275714573396
@@ -34107,7 +34107,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.49013143931818204,
           "baseDistanceYd": 196.86,
-          "elevationDeltaYd": 0.0540242426578704,
+          "elevationDeltaYd": 0.05402424265787039,
           "factors": [
             "+56 yd wind"
           ],
@@ -34149,7 +34149,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.7408573174242429,
           "baseDistanceYd": 90.68,
-          "elevationDeltaYd": 16.48639805109345,
+          "elevationDeltaYd": 16.486398051093445,
           "windDeltaYd": 7.442341627534643
         },
         "playsLikeYd": 113.86788236120385
@@ -34277,7 +34277,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.9951702672727278,
           "baseDistanceYd": 174.36,
-          "elevationDeltaYd": 11.957365708275315,
+          "elevationDeltaYd": 11.957365708275313,
           "factors": [
             "+12 yd uphill",
             "-1 yd altitude/temp"
@@ -34320,10 +34320,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.933436338181821,
           "baseDistanceYd": 124.61,
-          "elevationDeltaYd": 15.82009905831305,
+          "elevationDeltaYd": 15.820099058313046,
           "windDeltaYd": -11.971508142256539
         },
-        "playsLikeYd": 121.5251545778747
+        "playsLikeYd": 121.52515457787467
       }
     },
     {
@@ -34430,8 +34430,8 @@
             },
             "clubClass": "iron_9",
             "clubId": "bag-iron_9",
-            "expectedStrokes": 2.054350067043498,
-            "strokesGapFromBest": 0.20384106504363864
+            "expectedStrokes": 2.054350067043497,
+            "strokesGapFromBest": 0.2038410650436373
           },
           {
             "carryEstimate": {
@@ -34448,7 +34448,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.02885418371212142,
           "baseDistanceYd": 114.25,
-          "elevationDeltaYd": -10.30062226676729,
+          "elevationDeltaYd": -10.300622266767288,
           "factors": [
             "-10 yd downhill"
           ],
@@ -34490,10 +34490,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.0031276074242423,
           "baseDistanceYd": 70.94,
-          "elevationDeltaYd": -12.758725307700393,
+          "elevationDeltaYd": -12.758725307700391,
           "windDeltaYd": 4.655226756172721
         },
-        "playsLikeYd": 63.839629055896566
+        "playsLikeYd": 63.83962905589657
       }
     },
     {
@@ -34618,7 +34618,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.133831649999999,
           "baseDistanceYd": 81.57,
-          "elevationDeltaYd": 12.227486921564667,
+          "elevationDeltaYd": 12.227486921564665,
           "factors": [
             "+12 yd uphill",
             "-4 yd altitude/temp"
@@ -34661,7 +34661,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.2921044884848478,
           "baseDistanceYd": 125.12,
-          "elevationDeltaYd": -4.078830320669216,
+          "elevationDeltaYd": -4.078830320669215,
           "windDeltaYd": -2.3334784599446663
         },
         "playsLikeYd": 118.99979570787097
@@ -34789,7 +34789,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -14.620449040757578,
           "baseDistanceYd": 210.22,
-          "elevationDeltaYd": -12.569640458397847,
+          "elevationDeltaYd": -12.569640458397846,
           "factors": [
             "-13 yd downhill",
             "-15 yd altitude/temp"
@@ -34832,10 +34832,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.294007701590911,
           "baseDistanceYd": 133.91,
-          "elevationDeltaYd": 16.81954754748365,
+          "elevationDeltaYd": 16.819547547483648,
           "windDeltaYd": -15.147616610759336
         },
-        "playsLikeYd": 128.2879232351334
+        "playsLikeYd": 128.28792323513338
       }
     },
     {
@@ -34963,7 +34963,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.7559274800000008,
           "baseDistanceYd": 109.56,
-          "elevationDeltaYd": 8.904995998105639,
+          "elevationDeltaYd": 8.904995998105637,
           "factors": [
             "+9 yd uphill",
             "-1 yd altitude/temp"
@@ -35006,7 +35006,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.957181099772728,
           "baseDistanceYd": 201.93,
-          "elevationDeltaYd": -11.48015156479746,
+          "elevationDeltaYd": -11.480151564797458,
           "windDeltaYd": -4.5659655468322935
         },
         "playsLikeYd": 180.9267017885975
@@ -35137,7 +35137,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.5725487450000006,
           "baseDistanceYd": 90.57,
-          "elevationDeltaYd": 0.5672545479076392,
+          "elevationDeltaYd": 0.5672545479076391,
           "factors": [
             "+1 yd uphill",
             "-1 yd wind",
@@ -35181,7 +35181,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.0065681068181824,
           "baseDistanceYd": 75.62,
-          "elevationDeltaYd": -14.86567077135734,
+          "elevationDeltaYd": -14.865670771357337,
           "windDeltaYd": 1.6100379671945009
         },
         "playsLikeYd": 60.35779908901898
@@ -35305,21 +35305,21 @@
             },
             "clubClass": "iron_6",
             "clubId": "bag-iron_6",
-            "expectedStrokes": 2.3154064132160324,
-            "strokesGapFromBest": 0.13158162257416262
+            "expectedStrokes": 2.315406413216033,
+            "strokesGapFromBest": 0.13158162257416306
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": -3.825884778333334,
           "baseDistanceYd": 107.47,
-          "elevationDeltaYd": 2.233002029858643,
+          "elevationDeltaYd": 2.2330020298586426,
           "factors": [
             "+2 yd uphill",
             "-3 yd wind",
             "-4 yd altitude/temp"
           ],
           "summaryLine": "107 to the pin, +2 yd uphill, -3 yd wind, -4 yd altitude/temp = plays 103.",
-          "windDeltaYd": -2.8353870440642797
+          "windDeltaYd": -2.8353870440642828
         },
         "modelVersion": "v1",
         "playsLikeYd": 103.04173020746103,
@@ -35356,10 +35356,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.8389252004924264,
           "baseDistanceYd": 124.43,
-          "elevationDeltaYd": -14.01929096971737,
+          "elevationDeltaYd": -14.019290969717368,
           "windDeltaYd": 32.58254045615123
         },
-        "playsLikeYd": 139.1543242859414
+        "playsLikeYd": 139.15432428594144
       }
     },
     {
@@ -35484,7 +35484,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.404622079242426,
           "baseDistanceYd": 89.74,
-          "elevationDeltaYd": -3.277470721244138,
+          "elevationDeltaYd": -3.277470721244137,
           "factors": [
             "-3 yd downhill",
             "-4 yd altitude/temp"
@@ -35527,7 +35527,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -10.436034478674244,
           "baseDistanceYd": 183.77,
-          "elevationDeltaYd": -5.4384404275589535,
+          "elevationDeltaYd": -5.438440427558953,
           "windDeltaYd": 4.358898299394679
         },
         "playsLikeYd": 172.25442339316146
@@ -35655,7 +35655,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.837276744772728,
           "baseDistanceYd": 125.06,
-          "elevationDeltaYd": -6.762034372676778,
+          "elevationDeltaYd": -6.762034372676777,
           "factors": [
             "-7 yd downhill",
             "-5 yd altitude/temp"
@@ -35695,10 +35695,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.4981117731818183,
           "baseDistanceYd": 61.88,
-          "elevationDeltaYd": 19.169602103101013,
+          "elevationDeltaYd": 19.16960210310101,
           "windDeltaYd": 0.0
         },
-        "playsLikeYd": 78.5514903299192
+        "playsLikeYd": 78.55149032991919
       }
     },
     {
@@ -35826,7 +35826,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.9955325802272733,
           "baseDistanceYd": 117.99,
-          "elevationDeltaYd": -9.553286910000082,
+          "elevationDeltaYd": -9.55328691000008,
           "factors": [
             "-10 yd downhill",
             "-1 yd altitude/temp"
@@ -35866,7 +35866,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.467893375909091,
           "baseDistanceYd": 133.62,
-          "elevationDeltaYd": 5.12329901205471,
+          "elevationDeltaYd": 5.1232990120547095,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 133.27540563614562
@@ -35997,14 +35997,14 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.5640026984090905,
           "baseDistanceYd": 163.17,
-          "elevationDeltaYd": 11.02994954264854,
+          "elevationDeltaYd": 11.029949542648538,
           "factors": [
             "+11 yd uphill",
             "+30 yd wind",
             "-3 yd altitude/temp"
           ],
           "summaryLine": "163 to the pin, +11 yd uphill, +30 yd wind, -3 yd altitude/temp = plays 201.",
-          "windDeltaYd": 29.663575023063384
+          "windDeltaYd": 29.66357502306338
         },
         "modelVersion": "v1",
         "playsLikeYd": 201.29952186730281,
@@ -36041,7 +36041,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.893149864924244,
           "baseDistanceYd": 229.21,
-          "elevationDeltaYd": -3.8897454713666693,
+          "elevationDeltaYd": -3.8897454713666684,
           "windDeltaYd": 2.0980793634737718
         },
         "playsLikeYd": 217.52518402718286
@@ -36169,7 +36169,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.3430233276136367,
           "baseDistanceYd": 114.93,
-          "elevationDeltaYd": -0.1170525257587192,
+          "elevationDeltaYd": -0.11705252575871919,
           "factors": [
             "-3 yd altitude/temp"
           ],
@@ -36211,7 +36211,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.2890184175757582,
           "baseDistanceYd": 209.36,
-          "elevationDeltaYd": 21.82579403377964,
+          "elevationDeltaYd": 21.825794033779637,
           "windDeltaYd": 7.008842983978317
         },
         "playsLikeYd": 236.9056186001822
@@ -36342,7 +36342,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.459619956553031,
           "baseDistanceYd": 91.69,
-          "elevationDeltaYd": -5.105290931168753,
+          "elevationDeltaYd": -5.105290931168752,
           "factors": [
             "-5 yd downhill",
             "-2 yd wind",
@@ -36386,7 +36386,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.8302561590909108,
           "baseDistanceYd": 224.54,
-          "elevationDeltaYd": -3.142410114599462,
+          "elevationDeltaYd": -3.1424101145994614,
           "windDeltaYd": -17.642123991841945
         },
         "playsLikeYd": 201.92520973446767
@@ -36517,7 +36517,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.411990821212123,
           "baseDistanceYd": 128.8,
-          "elevationDeltaYd": -2.8452767799811745,
+          "elevationDeltaYd": -2.845276779981174,
           "factors": [
             "-3 yd downhill",
             "+13 yd wind",
@@ -36558,7 +36558,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.9470701220454543,
           "baseDistanceYd": 104.38,
-          "elevationDeltaYd": 9.814404082846456,
+          "elevationDeltaYd": 9.814404082846455,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 112.24733396080099
@@ -36689,7 +36689,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.084828572121212,
           "baseDistanceYd": 108.16,
-          "elevationDeltaYd": -12.749721267257415,
+          "elevationDeltaYd": -12.749721267257412,
           "factors": [
             "-13 yd downhill",
             "+24 yd wind",
@@ -36733,7 +36733,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.689936887765155,
           "baseDistanceYd": 156.47,
-          "elevationDeltaYd": 19.48474351860526,
+          "elevationDeltaYd": 19.484743518605256,
           "windDeltaYd": -12.287074893354623
         },
         "playsLikeYd": 150.97773173748547
@@ -36864,7 +36864,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.779022508333336,
           "baseDistanceYd": 190.3,
-          "elevationDeltaYd": 1.1255050553723,
+          "elevationDeltaYd": 1.1255050553722998,
           "factors": [
             "+1 yd uphill",
             "+1 yd wind",
@@ -36908,7 +36908,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.9261843667424248,
           "baseDistanceYd": 125.14,
-          "elevationDeltaYd": -10.732816208030252,
+          "elevationDeltaYd": -10.73281620803025,
           "windDeltaYd": -1.0089322162001326
         },
         "playsLikeYd": 112.47206720902719
@@ -37039,7 +37039,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.638420978068185,
           "baseDistanceYd": 180.81,
-          "elevationDeltaYd": -6.662989927804016,
+          "elevationDeltaYd": -6.6629899278040154,
           "factors": [
             "-7 yd downhill",
             "+11 yd wind",
@@ -37083,7 +37083,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.4572825198863635,
           "baseDistanceYd": 184.95,
-          "elevationDeltaYd": -17.873020279312126,
+          "elevationDeltaYd": -17.873020279312122,
           "windDeltaYd": -23.2233054183924
         },
         "playsLikeYd": 138.3963917824091
@@ -37196,8 +37196,8 @@
             },
             "clubClass": "iron_9",
             "clubId": "bag-iron_9",
-            "expectedStrokes": 2.034676328078632,
-            "strokesGapFromBest": 0.30521054023074656
+            "expectedStrokes": 2.0346763280786315,
+            "strokesGapFromBest": 0.30521054023074523
           },
           {
             "carryEstimate": {
@@ -37208,13 +37208,13 @@
             "clubClass": "iron_8",
             "clubId": "bag-iron_8",
             "expectedStrokes": 2.371503593955393,
-            "strokesGapFromBest": 0.6420378061075076
+            "strokesGapFromBest": 0.6420378061075067
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": -2.0092374525,
           "baseDistanceYd": 136.07,
-          "elevationDeltaYd": -12.38955964953828,
+          "elevationDeltaYd": -12.389559649538276,
           "factors": [
             "-12 yd downhill",
             "-2 yd altitude/temp"
@@ -37223,7 +37223,7 @@
           "windDeltaYd": -0.2068865842139873
         },
         "modelVersion": "v1",
-        "playsLikeYd": 121.46431631374772,
+        "playsLikeYd": 121.46431631374773,
         "recommended": {
           "carryEstimate": {
             "meanYd": 119.007387,
@@ -37232,7 +37232,7 @@
           },
           "clubClass": "wedge_pw",
           "clubId": "bag-wedge_pw",
-          "expectedStrokes": 1.7294657878478854,
+          "expectedStrokes": 1.7294657878478863,
           "strokesGapFromBest": 0.0
         },
         "windAssumedCalm": false
@@ -37257,7 +37257,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.521800461250001,
           "baseDistanceYd": 107.67,
-          "elevationDeltaYd": -8.526826299500545,
+          "elevationDeltaYd": -8.526826299500543,
           "windDeltaYd": 39.92942412937652
         },
         "playsLikeYd": 135.55079736862598
@@ -37388,7 +37388,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.129527076363637,
           "baseDistanceYd": 90.17,
-          "elevationDeltaYd": 9.769383880631564,
+          "elevationDeltaYd": 9.769383880631562,
           "factors": [
             "+10 yd uphill",
             "-2 yd wind",
@@ -37432,7 +37432,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.5735562909090905,
           "baseDistanceYd": 62.4,
-          "elevationDeltaYd": -3.8357212287087985,
+          "elevationDeltaYd": -3.8357212287087976,
           "windDeltaYd": 4.745748552212353
         },
         "playsLikeYd": 59.736471032594466
@@ -37563,7 +37563,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.512470657575758,
           "baseDistanceYd": 189.7,
-          "elevationDeltaYd": -11.300070755937893,
+          "elevationDeltaYd": -11.30007075593789,
           "factors": [
             "-11 yd downhill",
             "+43 yd wind",
@@ -37607,7 +37607,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.4028594312500005,
           "baseDistanceYd": 113.05,
-          "elevationDeltaYd": -21.861810195551556,
+          "elevationDeltaYd": -21.861810195551552,
           "windDeltaYd": -12.634691455155474
         },
         "playsLikeYd": 74.15063891804297
@@ -37735,7 +37735,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.601972954772728,
           "baseDistanceYd": 162.18,
-          "elevationDeltaYd": 11.444135403025548,
+          "elevationDeltaYd": 11.444135403025545,
           "factors": [
             "+11 yd uphill",
             "-4 yd altitude/temp"
@@ -37778,7 +37778,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.7702585004924236,
           "baseDistanceYd": 91.27,
-          "elevationDeltaYd": -6.563945482931254,
+          "elevationDeltaYd": -6.563945482931253,
           "windDeltaYd": 7.840603876132157
         },
         "playsLikeYd": 89.77639989270847
@@ -37906,7 +37906,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.6160581151515152,
           "baseDistanceYd": 215.3,
-          "elevationDeltaYd": -6.140755582111269,
+          "elevationDeltaYd": -6.140755582111268,
           "factors": [
             "-6 yd downhill",
             "-1 yd altitude/temp"
@@ -37949,7 +37949,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.955341022272728,
           "baseDistanceYd": 124.76,
-          "elevationDeltaYd": 7.437337405900158,
+          "elevationDeltaYd": 7.437337405900157,
           "windDeltaYd": 2.257244758513784
         },
         "playsLikeYd": 129.49924114214122
@@ -38077,7 +38077,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.617283636742424,
           "baseDistanceYd": 227.06,
-          "elevationDeltaYd": 11.056961663977475,
+          "elevationDeltaYd": 11.056961663977473,
           "factors": [
             "+11 yd uphill",
             "-3 yd altitude/temp"
@@ -38120,7 +38120,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.164317745000001,
           "baseDistanceYd": 194.76,
-          "elevationDeltaYd": 6.7530303322338,
+          "elevationDeltaYd": 6.753030332233799,
           "windDeltaYd": 13.382411554421042
         },
         "playsLikeYd": 210.73112414165485
@@ -38251,7 +38251,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.890657132613638,
           "baseDistanceYd": 227.13,
-          "elevationDeltaYd": 3.9527737544675174,
+          "elevationDeltaYd": 3.9527737544675166,
           "factors": [
             "+4 yd uphill",
             "+6 yd wind",
@@ -38292,10 +38292,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.245035585340909,
           "baseDistanceYd": 66.61,
-          "elevationDeltaYd": 20.565228371762664,
+          "elevationDeltaYd": 20.56522837176266,
           "windDeltaYd": 0.0
         },
-        "playsLikeYd": 83.93019278642176
+        "playsLikeYd": 83.93019278642174
       }
     },
     {
@@ -38420,7 +38420,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.3935662283333334,
           "baseDistanceYd": 73.16,
-          "elevationDeltaYd": -9.490258626899234,
+          "elevationDeltaYd": -9.490258626899232,
           "factors": [
             "-9 yd downhill",
             "-3 yd altitude/temp"
@@ -38463,7 +38463,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.453086222727272,
           "baseDistanceYd": 156.06,
-          "elevationDeltaYd": 17.197717246088747,
+          "elevationDeltaYd": 17.197717246088743,
           "windDeltaYd": 30.419108812631816
         },
         "playsLikeYd": 194.22373983599329
@@ -38594,7 +38594,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -8.612742971477273,
           "baseDistanceYd": 129.29,
-          "elevationDeltaYd": -2.160969706314816,
+          "elevationDeltaYd": -2.1609697063148157,
           "factors": [
             "-2 yd downhill",
             "-1 yd wind",
@@ -38638,7 +38638,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.061978805833334,
           "baseDistanceYd": 222.91,
-          "elevationDeltaYd": 1.665747481951004,
+          "elevationDeltaYd": 1.6657474819510039,
           "windDeltaYd": -2.349385626954138
         },
         "playsLikeYd": 213.16438304916352
@@ -38769,7 +38769,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.7445896636363643,
           "baseDistanceYd": 158.88,
-          "elevationDeltaYd": -6.212787905655096,
+          "elevationDeltaYd": -6.212787905655095,
           "factors": [
             "-6 yd downhill",
             "-11 yd wind",
@@ -38813,7 +38813,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -9.219218764886365,
           "baseDistanceYd": 116.67,
-          "elevationDeltaYd": 7.167216192610806,
+          "elevationDeltaYd": 7.167216192610805,
           "windDeltaYd": -5.541478656233606
         },
         "playsLikeYd": 109.07651877149084
@@ -38944,7 +38944,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.17512076318182,
           "baseDistanceYd": 161.96,
-          "elevationDeltaYd": 4.078830320669216,
+          "elevationDeltaYd": 4.078830320669215,
           "factors": [
             "+4 yd uphill",
             "+1 yd wind",
@@ -38988,7 +38988,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.122802624090909,
           "baseDistanceYd": 141.96,
-          "elevationDeltaYd": -3.637632338963274,
+          "elevationDeltaYd": -3.637632338963273,
           "windDeltaYd": -9.247314010906425
         },
         "playsLikeYd": 126.9522510260394
@@ -39119,7 +39119,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.951384128333334,
           "baseDistanceYd": 229.13,
-          "elevationDeltaYd": 3.54759193453349,
+          "elevationDeltaYd": 3.547591934533489,
           "factors": [
             "+4 yd uphill",
             "+1 yd wind",
@@ -39163,7 +39163,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.3210562342424245,
           "baseDistanceYd": 109.66,
-          "elevationDeltaYd": 5.159315173826624,
+          "elevationDeltaYd": 5.159315173826623,
           "windDeltaYd": 1.7996428366675445
         },
         "playsLikeYd": 116.94001424473659
@@ -39291,7 +39291,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.29561745606060563,
           "baseDistanceYd": 210.8,
-          "elevationDeltaYd": -5.564496993760651,
+          "elevationDeltaYd": -5.56449699376065,
           "factors": [
             "-6 yd downhill"
           ],
@@ -39333,7 +39333,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.4008055747727268,
           "baseDistanceYd": 85.86,
-          "elevationDeltaYd": 19.106573820000165,
+          "elevationDeltaYd": 19.10657382000016,
           "windDeltaYd": -3.519107270699097
         },
         "playsLikeYd": 102.8482721240738
@@ -39464,7 +39464,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.485901985909094,
           "baseDistanceYd": 175.86,
-          "elevationDeltaYd": 12.650676822384654,
+          "elevationDeltaYd": 12.65067682238465,
           "factors": [
             "+13 yd uphill",
             "+1 yd wind",
@@ -39505,7 +39505,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -10.877876422272728,
           "baseDistanceYd": 147.72,
-          "elevationDeltaYd": -3.133406074156483,
+          "elevationDeltaYd": -3.1334060741564826,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 133.7087175035708
@@ -39633,7 +39633,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.972882793030302,
           "baseDistanceYd": 192.56,
-          "elevationDeltaYd": -11.020945502205562,
+          "elevationDeltaYd": -11.02094550220556,
           "factors": [
             "-11 yd downhill",
             "-7 yd altitude/temp"
@@ -39676,10 +39676,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.6452347062500003,
           "baseDistanceYd": 97.29,
-          "elevationDeltaYd": 17.062656639444068,
+          "elevationDeltaYd": 17.062656639444064,
           "windDeltaYd": 2.80736381877194
         },
-        "playsLikeYd": 115.51478575196603
+        "playsLikeYd": 115.51478575196602
       }
     },
     {
@@ -39807,7 +39807,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.075085968181819,
           "baseDistanceYd": 120.72,
-          "elevationDeltaYd": 8.823959634118832,
+          "elevationDeltaYd": 8.82395963411883,
           "factors": [
             "+9 yd uphill",
             "+9 yd wind",
@@ -39851,8 +39851,8 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.1682356563636365,
           "baseDistanceYd": 82.23,
-          "elevationDeltaYd": -4.231899008199848,
-          "windDeltaYd": 6.967489555115916
+          "elevationDeltaYd": -4.231899008199847,
+          "windDeltaYd": 6.967489555115913
         },
         "playsLikeYd": 82.79735489055244
       }
@@ -39979,7 +39979,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.709640021931818,
           "baseDistanceYd": 131.61,
-          "elevationDeltaYd": -7.725466700075468,
+          "elevationDeltaYd": -7.725466700075466,
           "factors": [
             "-8 yd downhill",
             "-3 yd altitude/temp"
@@ -40022,10 +40022,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.692764308674243,
           "baseDistanceYd": 155.03,
-          "elevationDeltaYd": -5.672545479076392,
+          "elevationDeltaYd": -5.6725454790763905,
           "windDeltaYd": -4.707621588616154
         },
-        "playsLikeYd": 137.9570686236332
+        "playsLikeYd": 137.95706862363323
       }
     },
     {
@@ -40150,7 +40150,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.9902088237878797,
           "baseDistanceYd": 125.08,
-          "elevationDeltaYd": -11.615212171442137,
+          "elevationDeltaYd": -11.615212171442135,
           "factors": [
             "-12 yd downhill",
             "-4 yd altitude/temp"
@@ -40193,7 +40193,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.445605258712123,
           "baseDistanceYd": 190.27,
-          "elevationDeltaYd": -12.506612175296999,
+          "elevationDeltaYd": -12.506612175296995,
           "windDeltaYd": 35.05708890654802
         },
         "playsLikeYd": 206.3748714725389
@@ -40321,7 +40321,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.07039071200757614,
           "baseDistanceYd": 203.23,
-          "elevationDeltaYd": -0.315141415504244,
+          "elevationDeltaYd": -0.3151414155042439,
           "factors": [],
           "summaryLine": "203 to the pin = plays 203.",
           "windDeltaYd": 0.0
@@ -40485,14 +40485,14 @@
             },
             "clubClass": "wedge_pw",
             "clubId": "bag-wedge_pw",
-            "expectedStrokes": 2.1663637815043666,
-            "strokesGapFromBest": 0.326726195313249
+            "expectedStrokes": 2.166363781504367,
+            "strokesGapFromBest": 0.3267261953132494
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": -3.9269186942045446,
           "baseDistanceYd": 132.79,
-          "elevationDeltaYd": -10.345642468982183,
+          "elevationDeltaYd": -10.34564246898218,
           "factors": [
             "-10 yd downhill",
             "-5 yd wind",
@@ -40533,7 +40533,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.097555836022728,
           "baseDistanceYd": 191.19,
-          "elevationDeltaYd": 20.241082915815443,
+          "elevationDeltaYd": 20.24108291581544,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 207.3335270797927
@@ -40664,7 +40664,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.8182879321590906,
           "baseDistanceYd": 91.33,
-          "elevationDeltaYd": -10.678791965372382,
+          "elevationDeltaYd": -10.67879196537238,
           "factors": [
             "-11 yd downhill",
             "-8 yd wind",
@@ -40705,7 +40705,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.893453971553033,
           "baseDistanceYd": 191.99,
-          "elevationDeltaYd": 10.57974752049962,
+          "elevationDeltaYd": 10.579747520499618,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 190.67629354894657
@@ -40833,7 +40833,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.1686020334090905,
           "baseDistanceYd": 178.51,
-          "elevationDeltaYd": -2.9983454675118075,
+          "elevationDeltaYd": -2.9983454675118066,
           "factors": [
             "-3 yd downhill",
             "-4 yd altitude/temp"
@@ -40873,7 +40873,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -3.354029031098485,
           "baseDistanceYd": 133.01,
-          "elevationDeltaYd": 5.645533357747457,
+          "elevationDeltaYd": 5.645533357747455,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 135.30150432664897
@@ -41004,7 +41004,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.7794637213636357,
           "baseDistanceYd": 139.87,
-          "elevationDeltaYd": 0.24310909196041683,
+          "elevationDeltaYd": 0.24310909196041677,
           "factors": [
             "+12 yd wind",
             "+1 yd altitude/temp"
@@ -41047,7 +41047,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.761351707272728,
           "baseDistanceYd": 116.64,
-          "elevationDeltaYd": -19.14258998177208,
+          "elevationDeltaYd": -19.142589981772076,
           "windDeltaYd": 0.10722391020485324
         },
         "playsLikeYd": 94.84328222116005
@@ -41178,7 +41178,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.334343830757577,
           "baseDistanceYd": 179.77,
-          "elevationDeltaYd": -13.217931370292291,
+          "elevationDeltaYd": -13.21793137029229,
           "factors": [
             "-13 yd downhill",
             "+23 yd wind",
@@ -41222,7 +41222,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.209427920757577,
           "baseDistanceYd": 126.02,
-          "elevationDeltaYd": -3.421535368331792,
+          "elevationDeltaYd": -3.4215353683317913,
           "windDeltaYd": -0.038350512517450065
         },
         "playsLikeYd": 118.35068619839318
@@ -41353,7 +41353,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 0.2485535965909092,
           "baseDistanceYd": 114.7,
-          "elevationDeltaYd": 1.7918040481527016,
+          "elevationDeltaYd": 1.7918040481527013,
           "factors": [
             "+2 yd uphill",
             "+14 yd wind"
@@ -41396,10 +41396,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -6.6757061404545475,
           "baseDistanceYd": 64.92,
-          "elevationDeltaYd": -14.199371778576937,
+          "elevationDeltaYd": -14.199371778576934,
           "windDeltaYd": 6.633215922983942
         },
-        "playsLikeYd": 50.678138003952455
+        "playsLikeYd": 50.67813800395247
       }
     },
     {
@@ -41527,14 +41527,14 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.821493017007576,
           "baseDistanceYd": 150.41,
-          "elevationDeltaYd": 2.791252537323304,
+          "elevationDeltaYd": 2.7912525373233037,
           "factors": [
             "+3 yd uphill",
             "-4 yd wind",
             "-2 yd altitude/temp"
           ],
           "summaryLine": "150 to the pin, +3 yd uphill, -4 yd wind, -2 yd altitude/temp = plays 147.",
-          "windDeltaYd": -4.468116767717438
+          "windDeltaYd": -4.468116767717442
         },
         "modelVersion": "v1",
         "playsLikeYd": 146.91164275259828,
@@ -41571,10 +41571,10 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.6183551539772734,
           "baseDistanceYd": 96.21,
-          "elevationDeltaYd": 18.593343514750394,
+          "elevationDeltaYd": 18.59334351475039,
           "windDeltaYd": -5.146888194193579
         },
-        "playsLikeYd": 109.03810016657954
+        "playsLikeYd": 109.03810016657953
       }
     },
     {
@@ -41702,7 +41702,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.53382061121212,
           "baseDistanceYd": 135.92,
-          "elevationDeltaYd": -12.920798035674004,
+          "elevationDeltaYd": -12.920798035674002,
           "factors": [
             "-13 yd downhill",
             "+12 yd wind",
@@ -41746,7 +41746,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -7.024399975265152,
           "baseDistanceYd": 108.49,
-          "elevationDeltaYd": -1.4316424304335658,
+          "elevationDeltaYd": -1.4316424304335655,
           "windDeltaYd": 8.00747820115672
         },
         "playsLikeYd": 108.04143579545799
@@ -41874,7 +41874,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.625528422045455,
           "baseDistanceYd": 91.26,
-          "elevationDeltaYd": 2.1069454636569453,
+          "elevationDeltaYd": 2.106945463656945,
           "factors": [
             "+2 yd uphill",
             "-3 yd altitude/temp"
@@ -41914,7 +41914,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.559573389810607,
           "baseDistanceYd": 124.73,
-          "elevationDeltaYd": -20.610248573977557,
+          "elevationDeltaYd": -20.610248573977554,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 92.56017803621184
@@ -42042,7 +42042,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -1.7545011968181816,
           "baseDistanceYd": 131.14,
-          "elevationDeltaYd": 6.239800026984031,
+          "elevationDeltaYd": 6.23980002698403,
           "factors": [
             "+6 yd uphill",
             "-2 yd altitude/temp"
@@ -42082,7 +42082,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -5.151219684545455,
           "baseDistanceYd": 95.83,
-          "elevationDeltaYd": 16.03619602894453,
+          "elevationDeltaYd": 16.036196028944527,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 106.71497634439908
@@ -42210,7 +42210,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.388023052878788,
           "baseDistanceYd": 179.33,
-          "elevationDeltaYd": -11.53417580745533,
+          "elevationDeltaYd": -11.534175807455329,
           "factors": [
             "-12 yd downhill",
             "-4 yd altitude/temp"
@@ -42253,7 +42253,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -11.851698667424243,
           "baseDistanceYd": 150.07,
-          "elevationDeltaYd": -10.255602064552399,
+          "elevationDeltaYd": -10.255602064552397,
           "windDeltaYd": -14.61289624136634
         },
         "playsLikeYd": 113.34980302665701
@@ -42381,7 +42381,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 2.087253317613636,
           "baseDistanceYd": 160.59,
-          "elevationDeltaYd": 2.5571474858058654,
+          "elevationDeltaYd": 2.557147485805865,
           "factors": [
             "+3 yd uphill",
             "+2 yd altitude/temp"
@@ -42424,7 +42424,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -14.395676674696972,
           "baseDistanceYd": 153.74,
-          "elevationDeltaYd": 6.951119221979325,
+          "elevationDeltaYd": 6.951119221979323,
           "windDeltaYd": -4.557952306477739
         },
         "playsLikeYd": 141.73749024080462
@@ -42555,7 +42555,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -12.818333439204546,
           "baseDistanceYd": 172.35,
-          "elevationDeltaYd": 11.273058634608956,
+          "elevationDeltaYd": 11.273058634608955,
           "factors": [
             "+11 yd uphill",
             "+9 yd wind",
@@ -42599,7 +42599,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.657861059886365,
           "baseDistanceYd": 110.31,
-          "elevationDeltaYd": 15.243840469962432,
+          "elevationDeltaYd": 15.243840469962429,
           "windDeltaYd": 26.74404473479027
         },
         "playsLikeYd": 147.64002414486635
@@ -42727,7 +42727,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 1.7309114395833332,
           "baseDistanceYd": 149.05,
-          "elevationDeltaYd": 3.6196242580773164,
+          "elevationDeltaYd": 3.619624258077316,
           "factors": [
             "+4 yd uphill",
             "+2 yd altitude/temp"
@@ -42770,7 +42770,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -20.80696312041667,
           "baseDistanceYd": 229.79,
-          "elevationDeltaYd": -10.453690954297922,
+          "elevationDeltaYd": -10.45369095429792,
           "windDeltaYd": 8.110653865314074
         },
         "playsLikeYd": 206.6399997905995
@@ -42898,7 +42898,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -2.4969809022727265,
           "baseDistanceYd": 190.2,
-          "elevationDeltaYd": -7.77048690229036,
+          "elevationDeltaYd": -7.770486902290359,
           "factors": [
             "-8 yd downhill",
             "-2 yd altitude/temp"
@@ -42941,7 +42941,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -4.063928769356062,
           "baseDistanceYd": 64.63,
-          "elevationDeltaYd": 13.78518591819993,
+          "elevationDeltaYd": 13.785185918199929,
           "windDeltaYd": -7.830028635390661
         },
         "playsLikeYd": 66.5212285134532
@@ -43072,7 +43072,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": -0.880468237651515,
           "baseDistanceYd": 78.97,
-          "elevationDeltaYd": 2.1699737467577944,
+          "elevationDeltaYd": 2.169973746757794,
           "factors": [
             "+2 yd uphill",
             "-10 yd wind",
@@ -43113,7 +43113,7 @@
         "breakdown": {
           "altitudeTempDeltaYd": 2.208499305,
           "baseDistanceYd": 100.06,
-          "elevationDeltaYd": 16.576438455523235,
+          "elevationDeltaYd": 16.57643845552323,
           "windDeltaYd": 0.0
         },
         "playsLikeYd": 118.84493776052324
@@ -43237,14 +43237,14 @@
             },
             "clubClass": "iron_7",
             "clubId": "bag-iron_7",
-            "expectedStrokes": 2.0678978153256784,
-            "strokesGapFromBest": 0.052293180477536616
+            "expectedStrokes": 2.067897815325678,
+            "strokesGapFromBest": 0.05229318047753617
           }
         ],
         "breakdown": {
           "altitudeTempDeltaYd": -3.816755308295455,
           "baseDistanceYd": 121.83,
-          "elevationDeltaYd": 10.687796005815361,
+          "elevationDeltaYd": 10.687796005815358,
           "factors": [
             "+11 yd uphill",
             "-3 yd wind",
@@ -43254,7 +43254,7 @@
           "windDeltaYd": -3.478254198691676
         },
         "modelVersion": "v1",
-        "playsLikeYd": 125.22278649882824,
+        "playsLikeYd": 125.22278649882821,
         "recommended": {
           "carryEstimate": {
             "meanYd": 125.256332,
