@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://caddybot.app/schemas/round-v1.schema.json",
+  "title": "CaddybotRoundV1",
+  "description": "A round (or range session). Designed to mirror to Postgres later (CLAUDE.md rule 7): UUID PK, created_at/updated_at in UTC, soft-delete deleted_at, user_id local sentinel. Phase 1 has no course database (decision log #5) -- course_ref stores user-marked pins only. This schema DEFINES the shape for course geometry refs; it deliberately contains no resolution logic (no course lookup, no polygon/boundary geometry, no external course ID system) -- Phase 1 scope is manual pin marking, not course-database resolution.",
+  "type": "object",
+  "additionalProperties": false,
+  "$defs": {
+    "uuid": { "type": "string", "format": "uuid" },
+    "utcTimestamp": { "type": "string", "format": "date-time" },
+    "roundType": {
+      "type": "string",
+      "enum": ["regulation_18", "regulation_9", "par3_course", "range"]
+    },
+    "holePin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["hole_number", "pin_lat", "pin_lon", "marked_at_utc"],
+      "properties": {
+        "hole_number": { "type": "integer", "minimum": 1, "maximum": 18 },
+        "pin_lat": { "type": "number", "minimum": -90, "maximum": 90 },
+        "pin_lon": { "type": "number", "minimum": -180, "maximum": 180 },
+        "pin_alt_m": { "type": "number" },
+        "marked_at_utc": { "$ref": "#/$defs/utcTimestamp" }
+      }
+    }
+  },
+  "properties": {
+    "round_id": { "$ref": "#/$defs/uuid" },
+    "user_id": {
+      "type": "string",
+      "description": "Local sentinel user id (no auth in v1 -- CLAUDE.md rule 1). A stable per-device UUID, not a real account identifier."
+    },
+    "round_type": { "$ref": "#/$defs/roundType" },
+    "course_ref": {
+      "type": "object",
+      "description": "User-marked course geometry only (decision log #5). No resolution against any course database.",
+      "additionalProperties": false,
+      "properties": {
+        "course_name": { "type": "string" },
+        "course_id": {
+          "type": ["string", "null"],
+          "description": "Free-form local identifier the user assigns to reuse pins across rounds at the 'same' course. Not a foreign key into any external/bundled course database -- none exists in Phase 1."
+        },
+        "hole_pins": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/holePin" }
+        }
+      }
+    },
+    "tee_name": { "type": "string" },
+    "started_at_utc": { "$ref": "#/$defs/utcTimestamp" },
+    "completed_at_utc": {
+      "anyOf": [ { "$ref": "#/$defs/utcTimestamp" }, { "type": "null" } ]
+    },
+    "hole_count": {
+      "anyOf": [
+        { "type": "integer", "enum": [9, 18] },
+        { "type": "null" }
+      ],
+      "description": "null for round_type=range."
+    },
+    "notes": { "type": "string" },
+    "created_at": { "$ref": "#/$defs/utcTimestamp" },
+    "updated_at": { "$ref": "#/$defs/utcTimestamp" },
+    "deleted_at": {
+      "anyOf": [ { "$ref": "#/$defs/utcTimestamp" }, { "type": "null" } ],
+      "description": "Soft delete. null = active."
+    }
+  },
+  "required": ["round_id", "user_id", "round_type", "started_at_utc", "created_at", "updated_at"]
+}

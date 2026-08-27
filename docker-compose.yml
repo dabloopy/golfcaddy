@@ -1,0 +1,30 @@
+# Local wrapper around the ml/ toolchain image (see Dockerfile). No server is defined here — there
+# is nothing in this repo to containerize besides the Python training/export CLI. Do not add an
+# app/web/api service.
+#
+# Usage:
+#   docker compose run --rm ml pytest                          # run the test suite
+#   docker compose run --rm ml ruff check .                    # lint
+#   docker compose run --rm ml python -m caddybot_ml.export     # regenerate model-v1.json + golden fixtures
+#
+# The bind mount keeps ml/ writable from the host so regenerated fixtures/model artifacts land
+# back in the repo (needed for the `parity` CI job's `git diff --exit-code` step to mean anything
+# when reproduced locally).
+
+services:
+  ml:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      # Bind-mount source so edits and regenerated fixtures round-trip to the host...
+      - ./ml:/workspace/ml
+      # ...but keep the venv in a named volume, otherwise the bind mount above would shadow the
+      # .venv that was built into the image and every run would need a fresh `uv sync`.
+      - ml-venv:/workspace/ml/.venv
+    working_dir: /workspace/ml
+    # entrypoint/CMD come from the Dockerfile (ml-entrypoint.sh, defaulting to `pytest`); override
+    # per-invocation with `docker compose run --rm ml <args>`, e.g. `ruff check .`.
+
+volumes:
+  ml-venv:

@@ -1,0 +1,20 @@
+{
+  "name": "caddybot",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.12.0",
+  "scripts": {
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "test": "pnpm -r test",
+    "test:scoring": "pnpm --filter @caddybot/scoring test",
+    "lint": "eslint .",
+    "ml:export": "cd ml && uv run python -m caddybot_ml.export",
+    "ml:test": "cd ml && uv run pytest"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.13.0",
+    "eslint": "^9.13.0",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.11.0"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://caddybot.app/schemas/model-v1.schema.json",
+  "title": "CaddybotModelV1",
+  "description": "The versioned model artifact emitted by ml/src/caddybot_ml/export.py (a local CLI run, never a runtime service -- CLAUDE.md rule 3) and shipped to the app as a bundled/EAS-Update JSON asset. Contains everything that is DATA (fitted/tabulated/computed once offline) as opposed to CODE (the live-condition physics math in physics.ts/ballistics.py, which is mirrored source in both languages, not shipped here -- see docs/architecture/API_SPEC.md 'Data vs code boundary'). No timestamps or other non-deterministic fields anywhere in this document: the CI parity job regenerates this artifact and requires `git diff --exit-code` to pass on a clean run, so every field here must be byte-identical across repeated generations for the same seed. All arrays that do not have a fixed, meaningful order (e.g. a table of records) MUST be emitted pre-sorted by their key fields.",
+  "type": "object",
+  "additionalProperties": false,
+  "$defs": {
+    "clubClass": {
+      "type": "string",
+      "description": "Canonical club-class taxonomy. A user's bag entry (shot-v1 club_id, an opaque UUID) maps to exactly one of these for population-prior lookups.",
+      "enum": [
+        "driver", "wood_3", "wood_5",
+        "hybrid_2", "hybrid_3", "hybrid_4", "hybrid_5",
+        "iron_2", "iron_3", "iron_4", "iron_5", "iron_6", "iron_7", "iron_8", "iron_9",
+        "wedge_pw", "wedge_gw", "wedge_sw", "wedge_lw"
+      ]
+    },
+    "handicapBand": {
+      "type": "string",
+      "enum": ["0_4", "5_9", "10_14", "15_19", "20_24", "25_plus"]
+    },
+    "lieBucket": {
+      "type": "string",
+      "description": "The 4-bucket physics/carry-prior grouping (CLAUDE.md 'four buckets: tee/fairway, light rough, heavy rough/bunker, trouble'). Derived from the 6-value canonical Lie enum in contracts/shot-v1.schema.json by: tee+fairway -> tee_fairway; light_rough -> light_rough; heavy_rough+bunker -> heavy_rough_bunker; trouble -> trouble.",
+      "enum": ["tee_fairway", "light_rough", "heavy_rough_bunker", "trouble"]
+    },
+    "strokesLieCategory": {
+      "type": "string",
+      "description": "The 5-category Broadie expected-strokes grouping. Derived from the canonical Lie enum by: tee -> Tee; fairway -> Fairway; light_rough+heavy_rough -> Rough; bunker -> Sand; trouble -> Recovery.",
+      "enum": ["Tee", "Fairway", "Rough", "Sand", "Recovery"]
+    }
+  },
+  "properties": {
+    "model_version": {
+      "type": "string",
+      "pattern": "^v[0-9]+$",
+      "description": "Stamped onto every shot's derived.model_version at ingest so history can be recomputed when this changes."
+    },
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "golden_fixture_seed": {
+      "type": "integer",
+      "description": "The single fixed integer seed used to generate ml/fixtures/golden-v1.json's randomized cases. Recorded here (not just in export.py source) so the provenance of any fixture is self-describing. Re-running export.py with this seed MUST reproduce byte-identical output -- no wall-clock, no unseeded RNG, no unordered iteration anywhere in the generation path."
+    },
+
+    "carry_total_split": {
+      "type": "object",
+      "description": "Physics acts on carry; published/user-entered numbers are ambiguous between carry and total. Ratio = carry_yd / total_yd, applied when converting a user's anchor distance into a carry estimate.",
+      "additionalProperties": false,
+      "properties": {
+        "driver": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "wood_3": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "wood_5": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "hybrid_2": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "hybrid_3": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "hybrid_4": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "hybrid_5": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "iron_2": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "iron_3": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "iron_4": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "iron_5": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "iron_6": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "iron_7": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "iron_8": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "iron_9": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "wedge_pw": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "wedge_gw": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "wedge_sw": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "wedge_lw": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 }
+      },
+      "required": [
+        "driver", "wood_3", "wood_5", "hybrid_2", "hybrid_3", "hybrid_4", "hybrid_5",
+        "iron_2", "iron_3", "iron_4", "iron_5", "iron_6", "iron_7", "iron_8", "iron_9",
+        "wedge_pw", "wedge_gw", "wedge_sw", "wedge_lw"
+      ]
+    },
+
+    "carry_priors": {
+      "type": "array",
+      "description": "Population carry-distribution parameters, one record per (club_class, handicap_band, lie_bucket). MUST be sorted ascending by (club_class, handicap_band, lie_bucket) as strings, and MUST cover the full cross-product of club_classes x handicap_bands x the 4 lie_buckets with no duplicates and no gaps -- export.py enforces this invariant beyond what JSON Schema can express structurally. The carry distribution is a two-piece (split) Student-t built around a LOCATION/SPLIT POINT that is NOT mean_carry_yd -- see mean_carry_yd's own description below for why, and API_SPEC.md §4.1 for the exact derivation both languages must share. Density uses sigma_short_yd for x below the split point (the heavy short-side tail -- you can duff a shot 40 yards short, never 40 yards past) and sigma_long_yd for x at or above it, continuous at the split point, each half weighted by its own scale so the two halves integrate to sigma_short_yd/(sigma_short_yd+sigma_long_yd) and sigma_long_yd/(sigma_short_yd+sigma_long_yd) respectively. lie_bucket=tee_fairway is the calm/flat/sea-level baseline; the other three buckets already have the CLAUDE.md lie mean/dispersion effects baked in (this is population/behavioral data, not live-condition physics, so it lives here rather than in physics.ts -- see API_SPEC.md).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "club_class", "handicap_band", "lie_bucket",
+          "mean_carry_yd", "sigma_short_yd", "sigma_long_yd", "nu", "lateral_sigma_yd"
+        ],
+        "properties": {
+          "club_class": { "$ref": "#/$defs/clubClass" },
+          "handicap_band": { "$ref": "#/$defs/handicapBand" },
+          "lie_bucket": { "$ref": "#/$defs/lieBucket" },
+          "mean_carry_yd": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "description": "The TRUE MEAN E[X] of the carry distribution -- what a published carry table reports and what a player's onboarding answer ('my 7-iron carries about 155') means. This is deliberately NOT the split point of the two-piece density (they differ whenever sigma_short_yd != sigma_long_yd, which is always, since the distribution is asymmetric by construction). Consumers MUST derive the split point before evaluating the piecewise density -- see API_SPEC.md §4.1's muSplit formula. Do not split at this value directly."
+          },
+          "sigma_short_yd": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "description": "Scale of the heavy short-side tail (applies below the derived split point, not below mean_carry_yd)."
+          },
+          "sigma_long_yd": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "description": "Scale of the light long-side tail (applies at/above the derived split point, not at/above mean_carry_yd)."
+          },
+          "nu": {
+            "type": "number",
+            "exclusiveMinimum": 2,
+            "description": "Student-t degrees of freedom. Default 4 per CLAUDE.md; must exceed 2 for finite variance."
+          },
+          "lateral_sigma_yd": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Population lateral (offline) dispersion sigma. Not consumed by Phase 1 recommend.ts (1-D distance-only decision layer, documented simplification in API_SPEC.md) but shipped now so player.ts's Phase-4 interface shape doesn't change later."
+          }
+        }
+      }
+    },
+
+    "expected_strokes_surface": {
+      "type": "array",
+      "description": "Handicap-indexed, amateur-scaled expected-strokes-to-hole-out table, one record per (handicap_band, strokes_lie_category, distance_yd) grid point. MUST be sorted ascending by (handicap_band, strokes_lie_category, distance_yd). distance_yd values MUST be identical (same sorted set) across every (handicap_band, strokes_lie_category) pair so both languages can do a single shared piecewise-linear-in-distance interpolation routine. See API_SPEC.md for the exact scaling methodology from Broadie's PGA Tour table and its documented calibration anchor (20-handicap, 100 yd, fairway ~= 3.3-3.5 strokes).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["handicap_band", "lie_category", "distance_yd", "expected_strokes"],
+        "properties": {
+          "handicap_band": { "$ref": "#/$defs/handicapBand" },
+          "lie_category": { "$ref": "#/$defs/strokesLieCategory" },
+          "distance_yd": { "type": "number", "minimum": 0 },
+          "expected_strokes": { "type": "number", "exclusiveMinimum": 0 }
+        }
+      }
+    },
+
+    "quadrature": {
+      "type": "object",
+      "description": "Fixed quadrature nodes and weights for the STANDARD (location 0, scale 1) half Student-t(nu) density on [0, infinity), computed exactly once offline in Python via quantile-transformed Gauss-Legendre construction (nodes = the half-density's inverse CDF evaluated at Gauss-Legendre quadrature points on (0,1); NOT classical moment-based Golub-Welsch, because Student-t(nu=4) has infinite moments of order >= nu=4, so raw-moment orthogonal-polynomial construction is not applicable here -- quantile transform sidesteps that since it only needs a well-defined, smooth quantile function) and consumed identically by strokes/recommend code in both languages. This is the mechanism that replaces Monte Carlo sampling in the golden path: cross-language RNG parity is unachievable (NumPy's Mersenne Twister will never agree bit-for-bit with any JS RNG), so recommend.ts and its Python mirror never draw random samples or call a t-distribution CDF/quantile function at runtime -- they only do a fixed-length weighted sum against these numbers. A club's full (two-piece, asymmetric) expected value is assembled from two evaluations of this same half-line quadrature, once scaled by sigma_short_yd (below the split point) and once by sigma_long_yd (at/above the split point), each weighted by its own scale's share as described in carry_priors. weights sum to 1.0 (a proper probability half-density). The SAME arrays also give the split point itself for free: m = sum(weights[i] * nodes[i]) is the half-density's first moment (== E|Z| of the symmetric base distribution); carry_priors.mean_carry_yd (a true mean) and the split point mu are related by mean_carry_yd = mu + m * (sigma_long_yd - sigma_short_yd), so mu = mean_carry_yd - m * (sigma_long_yd - sigma_short_yd). See API_SPEC.md §4.1 -- both languages compute mu with this one-line helper rather than splitting at mean_carry_yd directly.",
+      "additionalProperties": false,
+      "required": ["distribution", "nu", "node_count", "nodes", "weights"],
+      "properties": {
+        "distribution": { "const": "half_student_t" },
+        "nu": { "type": "number", "exclusiveMinimum": 2 },
+        "node_count": { "type": "integer", "minimum": 4 },
+        "nodes": {
+          "type": "array",
+          "description": "Non-negative standardized deviates, strictly ascending, length == node_count.",
+          "items": { "type": "number", "minimum": 0 }
+        },
+        "weights": {
+          "type": "array",
+          "description": "Length == node_count, all positive, summing to 1.0 (+/- 1e-12).",
+          "items": { "type": "number", "exclusiveMinimum": 0 }
+        }
+      }
+    }
+  },
+  "required": [
+    "model_version", "schema_version", "golden_fixture_seed",
+    "carry_total_split", "carry_priors", "expected_strokes_surface", "quadrature"
+  ]
+}

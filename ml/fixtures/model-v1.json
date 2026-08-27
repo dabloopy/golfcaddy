@@ -1,0 +1,6771 @@
+{
+  "carry_priors": [
+    {
+      "club_class": "driver",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 9.334038,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 207.423056,
+      "nu": 4.0,
+      "sigma_long_yd": 15.556729,
+      "sigma_short_yd": 29.557786
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 10.060018,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 223.555961,
+      "nu": 4.0,
+      "sigma_long_yd": 11.317521,
+      "sigma_short_yd": 21.503289
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 10.371153,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 230.470063,
+      "nu": 4.0,
+      "sigma_long_yd": 8.642627,
+      "sigma_short_yd": 16.420992
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 5.704134,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 126.758534,
+      "nu": 4.0,
+      "sigma_long_yd": 10.932924,
+      "sigma_short_yd": 20.772555
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 10.8,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 180.0,
+      "nu": 4.0,
+      "sigma_long_yd": 18.0,
+      "sigma_short_yd": 34.2
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 11.64,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 194.0,
+      "nu": 4.0,
+      "sigma_long_yd": 13.095,
+      "sigma_short_yd": 24.8805
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 12.0,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 200.0,
+      "nu": 4.0,
+      "sigma_long_yd": 10.0,
+      "sigma_short_yd": 19.0
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 6.6,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 110.0,
+      "nu": 4.0,
+      "sigma_long_yd": 12.65,
+      "sigma_short_yd": 24.035
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 11.27013,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 167.710261,
+      "nu": 4.0,
+      "sigma_long_yd": 18.783549,
+      "sigma_short_yd": 35.688743
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 12.146695,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 180.754392,
+      "nu": 4.0,
+      "sigma_long_yd": 13.665032,
+      "sigma_short_yd": 25.963561
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 12.522366,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 186.344734,
+      "nu": 4.0,
+      "sigma_long_yd": 10.435305,
+      "sigma_short_yd": 19.82708
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 6.887301,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 102.489604,
+      "nu": 4.0,
+      "sigma_long_yd": 13.200661,
+      "sigma_short_yd": 25.081256
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 11.708205,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 152.450589,
+      "nu": 4.0,
+      "sigma_long_yd": 19.513675,
+      "sigma_short_yd": 37.075983
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 12.618843,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 164.307857,
+      "nu": 4.0,
+      "sigma_long_yd": 14.196199,
+      "sigma_short_yd": 26.972778
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 13.009117,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 169.389543,
+      "nu": 4.0,
+      "sigma_long_yd": 10.840931,
+      "sigma_short_yd": 20.597768
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 7.155014,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 93.164249,
+      "nu": 4.0,
+      "sigma_long_yd": 13.713777,
+      "sigma_short_yd": 26.056177
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 12.20994,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 137.49932,
+      "nu": 4.0,
+      "sigma_long_yd": 20.349899,
+      "sigma_short_yd": 38.664809
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 13.159602,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 148.193712,
+      "nu": 4.0,
+      "sigma_long_yd": 14.804552,
+      "sigma_short_yd": 28.128648
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 13.5666,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 152.777022,
+      "nu": 4.0,
+      "sigma_long_yd": 11.3055,
+      "sigma_short_yd": 21.480449
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 7.46163,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 84.027362,
+      "nu": 4.0,
+      "sigma_long_yd": 14.301457,
+      "sigma_short_yd": 27.172768
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 10.311675,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 195.296874,
+      "nu": 4.0,
+      "sigma_long_yd": 17.186125,
+      "sigma_short_yd": 32.653637
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 11.113694,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 210.48663,
+      "nu": 4.0,
+      "sigma_long_yd": 12.502906,
+      "sigma_short_yd": 23.755521
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 11.457417,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 216.996526,
+      "nu": 4.0,
+      "sigma_long_yd": 9.547847,
+      "sigma_short_yd": 18.14091
+    },
+    {
+      "club_class": "driver",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 6.301579,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 119.348089,
+      "nu": 4.0,
+      "sigma_long_yd": 12.078027,
+      "sigma_short_yd": 22.948251
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.321614,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 184.92475,
+      "nu": 4.0,
+      "sigma_long_yd": 13.869356,
+      "sigma_short_yd": 26.351777
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.96885,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 199.307786,
+      "nu": 4.0,
+      "sigma_long_yd": 10.089957,
+      "sigma_short_yd": 19.170918
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 9.246237,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 205.471944,
+      "nu": 4.0,
+      "sigma_long_yd": 7.705198,
+      "sigma_short_yd": 14.639876
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 5.085431,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 113.009569,
+      "nu": 4.0,
+      "sigma_long_yd": 9.747075,
+      "sigma_short_yd": 18.519443
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.612,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 160.2,
+      "nu": 4.0,
+      "sigma_long_yd": 16.02,
+      "sigma_short_yd": 30.438
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 10.3596,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 172.66,
+      "nu": 4.0,
+      "sigma_long_yd": 11.65455,
+      "sigma_short_yd": 22.143645
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 10.68,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 178.0,
+      "nu": 4.0,
+      "sigma_long_yd": 8.9,
+      "sigma_short_yd": 16.91
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.874,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 97.9,
+      "nu": 4.0,
+      "sigma_long_yd": 11.2585,
+      "sigma_short_yd": 21.39115
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.031444,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 149.277434,
+      "nu": 4.0,
+      "sigma_long_yd": 16.719073,
+      "sigma_short_yd": 31.766238
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.811667,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 160.887902,
+      "nu": 4.0,
+      "sigma_long_yd": 12.163125,
+      "sigma_short_yd": 23.109938
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 11.146048,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 165.863816,
+      "nu": 4.0,
+      "sigma_long_yd": 9.288374,
+      "sigma_short_yd": 17.64791
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 6.130327,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 91.225099,
+      "nu": 4.0,
+      "sigma_long_yd": 11.749793,
+      "sigma_short_yd": 22.324606
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.434958,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 135.871854,
+      "nu": 4.0,
+      "sigma_long_yd": 17.391597,
+      "sigma_short_yd": 33.044035
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 11.246566,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 146.439664,
+      "nu": 4.0,
+      "sigma_long_yd": 12.652387,
+      "sigma_short_yd": 24.039535
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 11.594398,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 150.968726,
+      "nu": 4.0,
+      "sigma_long_yd": 9.661998,
+      "sigma_short_yd": 18.357797
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 6.376919,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 83.032799,
+      "nu": 4.0,
+      "sigma_long_yd": 12.222428,
+      "sigma_short_yd": 23.222613
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.91242,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 122.887611,
+      "nu": 4.0,
+      "sigma_long_yd": 18.187366,
+      "sigma_short_yd": 34.555996
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.761164,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 132.445536,
+      "nu": 4.0,
+      "sigma_long_yd": 13.231309,
+      "sigma_short_yd": 25.139487
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 12.124911,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 136.54179,
+      "nu": 4.0,
+      "sigma_long_yd": 10.104092,
+      "sigma_short_yd": 19.197776
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 6.668701,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 75.097984,
+      "nu": 4.0,
+      "sigma_long_yd": 12.781677,
+      "sigma_short_yd": 24.285186
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.184252,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 173.944174,
+      "nu": 4.0,
+      "sigma_long_yd": 15.307087,
+      "sigma_short_yd": 29.083466
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.898583,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 187.473165,
+      "nu": 4.0,
+      "sigma_long_yd": 11.135906,
+      "sigma_short_yd": 21.158221
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 10.204725,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 193.271304,
+      "nu": 4.0,
+      "sigma_long_yd": 8.503937,
+      "sigma_short_yd": 16.157481
+    },
+    {
+      "club_class": "hybrid_2",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.612599,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 106.299217,
+      "nu": 4.0,
+      "sigma_long_yd": 10.757481,
+      "sigma_short_yd": 20.439213
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.041892,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 178.708701,
+      "nu": 4.0,
+      "sigma_long_yd": 13.403153,
+      "sigma_short_yd": 25.46599
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.667372,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 192.608267,
+      "nu": 4.0,
+      "sigma_long_yd": 9.750793,
+      "sigma_short_yd": 18.526508
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.935435,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 198.565223,
+      "nu": 4.0,
+      "sigma_long_yd": 7.446196,
+      "sigma_short_yd": 14.147772
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.914489,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 109.210873,
+      "nu": 4.0,
+      "sigma_long_yd": 9.419438,
+      "sigma_short_yd": 17.896932
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.288,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 154.8,
+      "nu": 4.0,
+      "sigma_long_yd": 15.48,
+      "sigma_short_yd": 29.412
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 10.0104,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 166.84,
+      "nu": 4.0,
+      "sigma_long_yd": 11.2617,
+      "sigma_short_yd": 21.39723
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 10.32,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 172.0,
+      "nu": 4.0,
+      "sigma_long_yd": 8.6,
+      "sigma_short_yd": 16.34
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.676,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 94.6,
+      "nu": 4.0,
+      "sigma_long_yd": 10.879,
+      "sigma_short_yd": 20.6701
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.696677,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 144.295793,
+      "nu": 4.0,
+      "sigma_long_yd": 16.161129,
+      "sigma_short_yd": 30.706145
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.450863,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 155.518799,
+      "nu": 4.0,
+      "sigma_long_yd": 11.757221,
+      "sigma_short_yd": 22.33872
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.774086,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 160.328659,
+      "nu": 4.0,
+      "sigma_long_yd": 8.978405,
+      "sigma_short_yd": 17.058969
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 5.925747,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 88.180762,
+      "nu": 4.0,
+      "sigma_long_yd": 11.357682,
+      "sigma_short_yd": 21.579596
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.095022,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 131.445595,
+      "nu": 4.0,
+      "sigma_long_yd": 16.825036,
+      "sigma_short_yd": 31.967569
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.88019,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 141.669141,
+      "nu": 4.0,
+      "sigma_long_yd": 12.240214,
+      "sigma_short_yd": 23.256406
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 11.216691,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 146.050661,
+      "nu": 4.0,
+      "sigma_long_yd": 9.347242,
+      "sigma_short_yd": 17.75976
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 6.16918,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 80.327863,
+      "nu": 4.0,
+      "sigma_long_yd": 11.824261,
+      "sigma_short_yd": 22.466097
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.570113,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 119.032802,
+      "nu": 4.0,
+      "sigma_long_yd": 17.616855,
+      "sigma_short_yd": 33.472024
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.392233,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 128.290909,
+      "nu": 4.0,
+      "sigma_long_yd": 12.816262,
+      "sigma_short_yd": 24.350897
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.74457,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 132.258669,
+      "nu": 4.0,
+      "sigma_long_yd": 9.787142,
+      "sigma_short_yd": 18.595569
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 6.459513,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 72.742268,
+      "nu": 4.0,
+      "sigma_long_yd": 12.380734,
+      "sigma_short_yd": 23.523395
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 8.873824,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 168.064846,
+      "nu": 4.0,
+      "sigma_long_yd": 14.789706,
+      "sigma_short_yd": 28.100442
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.56401,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 181.136556,
+      "nu": 4.0,
+      "sigma_long_yd": 10.759511,
+      "sigma_short_yd": 20.443072
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.859804,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 186.738718,
+      "nu": 4.0,
+      "sigma_long_yd": 8.216504,
+      "sigma_short_yd": 15.611357
+    },
+    {
+      "club_class": "hybrid_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.422892,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 102.706295,
+      "nu": 4.0,
+      "sigma_long_yd": 10.393877,
+      "sigma_short_yd": 19.748366
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 7.713851,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 171.418915,
+      "nu": 4.0,
+      "sigma_long_yd": 12.856419,
+      "sigma_short_yd": 24.427195
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.313817,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 184.751498,
+      "nu": 4.0,
+      "sigma_long_yd": 9.353045,
+      "sigma_short_yd": 17.770785
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.570946,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 190.465461,
+      "nu": 4.0,
+      "sigma_long_yd": 7.142455,
+      "sigma_short_yd": 13.570664
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.71402,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 104.756004,
+      "nu": 4.0,
+      "sigma_long_yd": 9.035205,
+      "sigma_short_yd": 17.16689
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 8.91,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 148.5,
+      "nu": 4.0,
+      "sigma_long_yd": 14.85,
+      "sigma_short_yd": 28.215
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.603,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 160.05,
+      "nu": 4.0,
+      "sigma_long_yd": 10.803375,
+      "sigma_short_yd": 20.526413
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.9,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 165.0,
+      "nu": 4.0,
+      "sigma_long_yd": 8.25,
+      "sigma_short_yd": 15.675
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.445,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 90.75,
+      "nu": 4.0,
+      "sigma_long_yd": 10.43625,
+      "sigma_short_yd": 19.828875
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.306566,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 138.490565,
+      "nu": 4.0,
+      "sigma_long_yd": 15.510943,
+      "sigma_short_yd": 29.470792
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.03041,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 149.262053,
+      "nu": 4.0,
+      "sigma_long_yd": 11.284211,
+      "sigma_short_yd": 21.440001
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.340629,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 153.878406,
+      "nu": 4.0,
+      "sigma_long_yd": 8.617191,
+      "sigma_short_yd": 16.372662
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 5.687346,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 84.633123,
+      "nu": 4.0,
+      "sigma_long_yd": 10.900746,
+      "sigma_short_yd": 20.711418
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 9.697759,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 126.272909,
+      "nu": 4.0,
+      "sigma_long_yd": 16.162932,
+      "sigma_short_yd": 30.709571
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.45203,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 136.094135,
+      "nu": 4.0,
+      "sigma_long_yd": 11.758533,
+      "sigma_short_yd": 22.341213
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.775288,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 140.303232,
+      "nu": 4.0,
+      "sigma_long_yd": 8.979407,
+      "sigma_short_yd": 17.060873
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 5.926409,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 77.166778,
+      "nu": 4.0,
+      "sigma_long_yd": 11.35895,
+      "sigma_short_yd": 21.582004
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.169353,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 114.51974,
+      "nu": 4.0,
+      "sigma_long_yd": 16.948921,
+      "sigma_short_yd": 32.202951
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.960303,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 123.426831,
+      "nu": 4.0,
+      "sigma_long_yd": 12.33034,
+      "sigma_short_yd": 23.427647
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.299281,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 127.244155,
+      "nu": 4.0,
+      "sigma_long_yd": 9.416067,
+      "sigma_short_yd": 17.890528
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 6.214605,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 69.984285,
+      "nu": 4.0,
+      "sigma_long_yd": 11.911325,
+      "sigma_short_yd": 22.631518
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 8.511096,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 161.195001,
+      "nu": 4.0,
+      "sigma_long_yd": 14.18516,
+      "sigma_short_yd": 26.951804
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.17307,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 173.732389,
+      "nu": 4.0,
+      "sigma_long_yd": 10.319704,
+      "sigma_short_yd": 19.607437
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.456773,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 179.105556,
+      "nu": 4.0,
+      "sigma_long_yd": 7.880644,
+      "sigma_short_yd": 14.973224
+    },
+    {
+      "club_class": "hybrid_4",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.201225,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 98.508056,
+      "nu": 4.0,
+      "sigma_long_yd": 9.969015,
+      "sigma_short_yd": 18.941129
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 7.38165,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 164.036661,
+      "nu": 4.0,
+      "sigma_long_yd": 12.30275,
+      "sigma_short_yd": 23.375224
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 7.955778,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 176.795068,
+      "nu": 4.0,
+      "sigma_long_yd": 8.95025,
+      "sigma_short_yd": 17.005476
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.201833,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 182.262957,
+      "nu": 4.0,
+      "sigma_long_yd": 6.834861,
+      "sigma_short_yd": 12.986236
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.511008,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 100.244626,
+      "nu": 4.0,
+      "sigma_long_yd": 8.646099,
+      "sigma_short_yd": 16.427588
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 8.532,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 142.2,
+      "nu": 4.0,
+      "sigma_long_yd": 14.22,
+      "sigma_short_yd": 27.018
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.1956,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 153.26,
+      "nu": 4.0,
+      "sigma_long_yd": 10.34505,
+      "sigma_short_yd": 19.655595
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.48,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 158.0,
+      "nu": 4.0,
+      "sigma_long_yd": 7.9,
+      "sigma_short_yd": 15.01
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.214,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 86.9,
+      "nu": 4.0,
+      "sigma_long_yd": 9.9935,
+      "sigma_short_yd": 18.98765
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 8.919794,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 132.735025,
+      "nu": 4.0,
+      "sigma_long_yd": 14.866323,
+      "sigma_short_yd": 28.246013
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.613555,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 143.058861,
+      "nu": 4.0,
+      "sigma_long_yd": 10.81525,
+      "sigma_short_yd": 20.548975
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.910882,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 147.483361,
+      "nu": 4.0,
+      "sigma_long_yd": 8.259068,
+      "sigma_short_yd": 15.69223
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 5.450985,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 81.115849,
+      "nu": 4.0,
+      "sigma_long_yd": 10.447721,
+      "sigma_short_yd": 19.850671
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 9.311142,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 121.238826,
+      "nu": 4.0,
+      "sigma_long_yd": 15.51857,
+      "sigma_short_yd": 29.485283
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.035342,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 130.668513,
+      "nu": 4.0,
+      "sigma_long_yd": 11.289759,
+      "sigma_short_yd": 21.450543
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.345713,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 134.709807,
+      "nu": 4.0,
+      "sigma_long_yd": 8.621428,
+      "sigma_short_yd": 16.380713
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 5.690142,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 74.090394,
+      "nu": 4.0,
+      "sigma_long_yd": 10.906106,
+      "sigma_short_yd": 20.721601
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 9.784072,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 110.180988,
+      "nu": 4.0,
+      "sigma_long_yd": 16.306786,
+      "sigma_short_yd": 30.982894
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.545055,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 118.75062,
+      "nu": 4.0,
+      "sigma_long_yd": 11.863187,
+      "sigma_short_yd": 22.540055
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.871191,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 122.42332,
+      "nu": 4.0,
+      "sigma_long_yd": 9.059326,
+      "sigma_short_yd": 17.212719
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 5.979155,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 67.332826,
+      "nu": 4.0,
+      "sigma_long_yd": 11.460047,
+      "sigma_short_yd": 21.774089
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 8.1457,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 154.274629,
+      "nu": 4.0,
+      "sigma_long_yd": 13.576167,
+      "sigma_short_yd": 25.794718
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 8.779255,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 166.273767,
+      "nu": 4.0,
+      "sigma_long_yd": 9.876662,
+      "sigma_short_yd": 18.765657
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.050778,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 171.416254,
+      "nu": 4.0,
+      "sigma_long_yd": 7.542315,
+      "sigma_short_yd": 14.330399
+    },
+    {
+      "club_class": "hybrid_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 4.977928,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 94.27894,
+      "nu": 4.0,
+      "sigma_long_yd": 9.541029,
+      "sigma_short_yd": 18.127955
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.181475,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 181.81056,
+      "nu": 4.0,
+      "sigma_long_yd": 13.635792,
+      "sigma_short_yd": 25.908005
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.817812,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 195.951381,
+      "nu": 4.0,
+      "sigma_long_yd": 9.920039,
+      "sigma_short_yd": 18.848073
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 9.090528,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 202.011733,
+      "nu": 4.0,
+      "sigma_long_yd": 7.57544,
+      "sigma_short_yd": 14.393336
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.99979,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 111.106453,
+      "nu": 4.0,
+      "sigma_long_yd": 9.582932,
+      "sigma_short_yd": 18.20757
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.45,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 157.5,
+      "nu": 4.0,
+      "sigma_long_yd": 15.75,
+      "sigma_short_yd": 29.925
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 10.185,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 169.75,
+      "nu": 4.0,
+      "sigma_long_yd": 11.458125,
+      "sigma_short_yd": 21.770437
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 10.5,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 175.0,
+      "nu": 4.0,
+      "sigma_long_yd": 8.75,
+      "sigma_short_yd": 16.625
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.775,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 96.25,
+      "nu": 4.0,
+      "sigma_long_yd": 11.06875,
+      "sigma_short_yd": 21.030625
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.864287,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 146.789982,
+      "nu": 4.0,
+      "sigma_long_yd": 16.440478,
+      "sigma_short_yd": 31.236908
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.631509,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 158.20698,
+      "nu": 4.0,
+      "sigma_long_yd": 11.960448,
+      "sigma_short_yd": 22.724851
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.960319,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 163.099979,
+      "nu": 4.0,
+      "sigma_long_yd": 9.133599,
+      "sigma_short_yd": 17.353838
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 6.028175,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 89.704989,
+      "nu": 4.0,
+      "sigma_long_yd": 11.554003,
+      "sigma_short_yd": 21.952605
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.263923,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 133.644836,
+      "nu": 4.0,
+      "sigma_long_yd": 17.106539,
+      "sigma_short_yd": 32.502424
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 11.062229,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 144.039435,
+      "nu": 4.0,
+      "sigma_long_yd": 12.445007,
+      "sigma_short_yd": 23.645514
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 11.404359,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 148.494263,
+      "nu": 4.0,
+      "sigma_long_yd": 9.503633,
+      "sigma_short_yd": 18.056902
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 6.272398,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 81.671845,
+      "nu": 4.0,
+      "sigma_long_yd": 12.022096,
+      "sigma_short_yd": 22.841981
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.741551,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 120.963415,
+      "nu": 4.0,
+      "sigma_long_yd": 17.902585,
+      "sigma_short_yd": 34.014912
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.577005,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 130.371681,
+      "nu": 4.0,
+      "sigma_long_yd": 13.024131,
+      "sigma_short_yd": 24.745849
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.935057,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 134.403794,
+      "nu": 4.0,
+      "sigma_long_yd": 9.945881,
+      "sigma_short_yd": 18.897173
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 6.564281,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 73.922087,
+      "nu": 4.0,
+      "sigma_long_yd": 12.581539,
+      "sigma_short_yd": 23.904924
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.028847,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 171.000888,
+      "nu": 4.0,
+      "sigma_long_yd": 15.048078,
+      "sigma_short_yd": 28.591348
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.731091,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 184.300957,
+      "nu": 4.0,
+      "sigma_long_yd": 10.947477,
+      "sigma_short_yd": 20.800206
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 10.032052,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 190.000987,
+      "nu": 4.0,
+      "sigma_long_yd": 8.360043,
+      "sigma_short_yd": 15.884082
+    },
+    {
+      "club_class": "iron_2",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.517629,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 104.500543,
+      "nu": 4.0,
+      "sigma_long_yd": 10.575455,
+      "sigma_short_yd": 20.093364
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 7.854103,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 174.535623,
+      "nu": 4.0,
+      "sigma_long_yd": 13.090172,
+      "sigma_short_yd": 24.871326
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.464978,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 188.110616,
+      "nu": 4.0,
+      "sigma_long_yd": 9.5231,
+      "sigma_short_yd": 18.09389
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.726781,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 193.92847,
+      "nu": 4.0,
+      "sigma_long_yd": 7.272318,
+      "sigma_short_yd": 13.817403
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.79973,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 106.660658,
+      "nu": 4.0,
+      "sigma_long_yd": 9.199482,
+      "sigma_short_yd": 17.479015
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.072,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 151.2,
+      "nu": 4.0,
+      "sigma_long_yd": 15.12,
+      "sigma_short_yd": 28.728
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.7776,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 162.96,
+      "nu": 4.0,
+      "sigma_long_yd": 10.9998,
+      "sigma_short_yd": 20.89962
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 10.08,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 168.0,
+      "nu": 4.0,
+      "sigma_long_yd": 8.4,
+      "sigma_short_yd": 15.96
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.544,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 92.4,
+      "nu": 4.0,
+      "sigma_long_yd": 10.626,
+      "sigma_short_yd": 20.1894
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.475776,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 141.008575,
+      "nu": 4.0,
+      "sigma_long_yd": 15.79296,
+      "sigma_short_yd": 30.006625
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.212781,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 151.975909,
+      "nu": 4.0,
+      "sigma_long_yd": 11.489379,
+      "sigma_short_yd": 21.82982
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.52864,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 156.676195,
+      "nu": 4.0,
+      "sigma_long_yd": 8.773867,
+      "sigma_short_yd": 16.670347
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 5.790752,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 86.171907,
+      "nu": 4.0,
+      "sigma_long_yd": 11.098942,
+      "sigma_short_yd": 21.087989
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 9.874082,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 128.56878,
+      "nu": 4.0,
+      "sigma_long_yd": 16.456804,
+      "sigma_short_yd": 31.267927
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.642066,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 138.568574,
+      "nu": 4.0,
+      "sigma_long_yd": 11.972325,
+      "sigma_short_yd": 22.747417
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.971203,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 142.8542,
+      "nu": 4.0,
+      "sigma_long_yd": 9.142669,
+      "sigma_short_yd": 17.371071
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 6.034161,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 78.56981,
+      "nu": 4.0,
+      "sigma_long_yd": 11.565476,
+      "sigma_short_yd": 21.974404
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.35425,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 116.601917,
+      "nu": 4.0,
+      "sigma_long_yd": 17.257084,
+      "sigma_short_yd": 32.788459
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.159581,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 125.670955,
+      "nu": 4.0,
+      "sigma_long_yd": 12.554528,
+      "sigma_short_yd": 23.853604
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.504722,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 129.557685,
+      "nu": 4.0,
+      "sigma_long_yd": 9.587269,
+      "sigma_short_yd": 18.215811
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 6.327597,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 71.256727,
+      "nu": 4.0,
+      "sigma_long_yd": 12.127895,
+      "sigma_short_yd": 23.043
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 8.665843,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 164.125819,
+      "nu": 4.0,
+      "sigma_long_yd": 14.443072,
+      "sigma_short_yd": 27.441837
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.339853,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 176.89116,
+      "nu": 4.0,
+      "sigma_long_yd": 10.507335,
+      "sigma_short_yd": 19.963936
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.628715,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 182.362021,
+      "nu": 4.0,
+      "sigma_long_yd": 8.023929,
+      "sigma_short_yd": 15.245465
+    },
+    {
+      "club_class": "iron_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.295793,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 100.299111,
+      "nu": 4.0,
+      "sigma_long_yd": 10.15027,
+      "sigma_short_yd": 19.285513
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 7.475088,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 166.113075,
+      "nu": 4.0,
+      "sigma_long_yd": 12.458481,
+      "sigma_short_yd": 23.671113
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.056484,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 179.03298,
+      "nu": 4.0,
+      "sigma_long_yd": 9.063545,
+      "sigma_short_yd": 17.220735
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.305654,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 184.570083,
+      "nu": 4.0,
+      "sigma_long_yd": 6.921378,
+      "sigma_short_yd": 13.150618
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.56811,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 101.513546,
+      "nu": 4.0,
+      "sigma_long_yd": 8.755543,
+      "sigma_short_yd": 16.635532
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 8.64,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 144.0,
+      "nu": 4.0,
+      "sigma_long_yd": 14.4,
+      "sigma_short_yd": 27.36
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.312,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 155.2,
+      "nu": 4.0,
+      "sigma_long_yd": 10.476,
+      "sigma_short_yd": 19.9044
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.6,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 160.0,
+      "nu": 4.0,
+      "sigma_long_yd": 8.0,
+      "sigma_short_yd": 15.2
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.28,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 88.0,
+      "nu": 4.0,
+      "sigma_long_yd": 10.12,
+      "sigma_short_yd": 19.228
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.032702,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 134.415215,
+      "nu": 4.0,
+      "sigma_long_yd": 15.054504,
+      "sigma_short_yd": 28.603558
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.735246,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 144.869732,
+      "nu": 4.0,
+      "sigma_long_yd": 10.952152,
+      "sigma_short_yd": 20.809088
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.036336,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 149.350239,
+      "nu": 4.0,
+      "sigma_long_yd": 8.363613,
+      "sigma_short_yd": 15.890865
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 5.519985,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 82.142632,
+      "nu": 4.0,
+      "sigma_long_yd": 10.579971,
+      "sigma_short_yd": 20.101945
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 9.429004,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 122.773495,
+      "nu": 4.0,
+      "sigma_long_yd": 15.715007,
+      "sigma_short_yd": 29.858514
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.162371,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 132.322544,
+      "nu": 4.0,
+      "sigma_long_yd": 11.432668,
+      "sigma_short_yd": 21.722069
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.476672,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 136.414994,
+      "nu": 4.0,
+      "sigma_long_yd": 8.73056,
+      "sigma_short_yd": 16.588063
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 5.762169,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 75.028247,
+      "nu": 4.0,
+      "sigma_long_yd": 11.044158,
+      "sigma_short_yd": 20.9839
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 9.907921,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 111.575684,
+      "nu": 4.0,
+      "sigma_long_yd": 16.513201,
+      "sigma_short_yd": 31.375082
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.678537,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 120.253793,
+      "nu": 4.0,
+      "sigma_long_yd": 12.013354,
+      "sigma_short_yd": 22.825372
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.008801,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 123.972982,
+      "nu": 4.0,
+      "sigma_long_yd": 9.174001,
+      "sigma_short_yd": 17.430601
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 6.05484,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 68.18514,
+      "nu": 4.0,
+      "sigma_long_yd": 11.605111,
+      "sigma_short_yd": 22.049711
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 8.248811,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 156.227472,
+      "nu": 4.0,
+      "sigma_long_yd": 13.748018,
+      "sigma_short_yd": 26.121233
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 8.890385,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 168.378498,
+      "nu": 4.0,
+      "sigma_long_yd": 10.001683,
+      "sigma_short_yd": 19.003197
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.165345,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 173.58608,
+      "nu": 4.0,
+      "sigma_long_yd": 7.637788,
+      "sigma_short_yd": 14.511796
+    },
+    {
+      "club_class": "iron_4",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.04094,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 95.472344,
+      "nu": 4.0,
+      "sigma_long_yd": 9.661801,
+      "sigma_short_yd": 18.357422
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 7.064092,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 156.979819,
+      "nu": 4.0,
+      "sigma_long_yd": 11.773486,
+      "sigma_short_yd": 22.369624
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 7.613521,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 169.189361,
+      "nu": 4.0,
+      "sigma_long_yd": 8.565211,
+      "sigma_short_yd": 16.273902
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 7.848991,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 174.422021,
+      "nu": 4.0,
+      "sigma_long_yd": 6.540826,
+      "sigma_short_yd": 12.427569
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.316945,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 95.932112,
+      "nu": 4.0,
+      "sigma_long_yd": 8.274145,
+      "sigma_short_yd": 15.720875
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 8.208,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 136.8,
+      "nu": 4.0,
+      "sigma_long_yd": 13.68,
+      "sigma_short_yd": 25.992
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 8.8464,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 147.44,
+      "nu": 4.0,
+      "sigma_long_yd": 9.9522,
+      "sigma_short_yd": 18.90918
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.12,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 152.0,
+      "nu": 4.0,
+      "sigma_long_yd": 7.6,
+      "sigma_short_yd": 14.44
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.016,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 83.6,
+      "nu": 4.0,
+      "sigma_long_yd": 9.614,
+      "sigma_short_yd": 18.2666
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 8.606365,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 128.070903,
+      "nu": 4.0,
+      "sigma_long_yd": 14.343941,
+      "sigma_short_yd": 27.253488
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.275749,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 138.031973,
+      "nu": 4.0,
+      "sigma_long_yd": 10.435217,
+      "sigma_short_yd": 19.826913
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.562627,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 142.301004,
+      "nu": 4.0,
+      "sigma_long_yd": 7.968856,
+      "sigma_short_yd": 15.140827
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 5.259445,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 78.265552,
+      "nu": 4.0,
+      "sigma_long_yd": 10.080603,
+      "sigma_short_yd": 19.153146
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 9.020153,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 117.449906,
+      "nu": 4.0,
+      "sigma_long_yd": 15.033588,
+      "sigma_short_yd": 28.563817
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 9.72172,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 126.584898,
+      "nu": 4.0,
+      "sigma_long_yd": 10.936935,
+      "sigma_short_yd": 20.780177
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.022392,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 130.499895,
+      "nu": 4.0,
+      "sigma_long_yd": 8.351993,
+      "sigma_short_yd": 15.868787
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 5.512316,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 71.774942,
+      "nu": 4.0,
+      "sigma_long_yd": 10.565272,
+      "sigma_short_yd": 20.074016
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 9.518917,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 107.195013,
+      "nu": 4.0,
+      "sigma_long_yd": 15.864862,
+      "sigma_short_yd": 30.143238
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.259277,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 115.532403,
+      "nu": 4.0,
+      "sigma_long_yd": 11.541687,
+      "sigma_short_yd": 21.929205
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.576575,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 119.10557,
+      "nu": 4.0,
+      "sigma_long_yd": 8.813812,
+      "sigma_short_yd": 16.746243
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 5.817116,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 65.508064,
+      "nu": 4.0,
+      "sigma_long_yd": 11.149472,
+      "sigma_short_yd": 21.183998
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 7.810896,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 147.933641,
+      "nu": 4.0,
+      "sigma_long_yd": 13.01816,
+      "sigma_short_yd": 24.734505
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 8.41841,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 159.439591,
+      "nu": 4.0,
+      "sigma_long_yd": 9.470712,
+      "sigma_short_yd": 17.994352
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 8.678774,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 164.370713,
+      "nu": 4.0,
+      "sigma_long_yd": 7.232311,
+      "sigma_short_yd": 13.741392
+    },
+    {
+      "club_class": "iron_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 4.773325,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 90.403892,
+      "nu": 4.0,
+      "sigma_long_yd": 9.148874,
+      "sigma_short_yd": 17.38286
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 6.705274,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 149.006097,
+      "nu": 4.0,
+      "sigma_long_yd": 11.175457,
+      "sigma_short_yd": 21.233369
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 7.226796,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 160.595461,
+      "nu": 4.0,
+      "sigma_long_yd": 8.130145,
+      "sigma_short_yd": 15.447276
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 7.450305,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 165.562331,
+      "nu": 4.0,
+      "sigma_long_yd": 6.208587,
+      "sigma_short_yd": 11.796316
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.097668,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 91.059282,
+      "nu": 4.0,
+      "sigma_long_yd": 7.853863,
+      "sigma_short_yd": 14.92234
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 7.83,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 130.5,
+      "nu": 4.0,
+      "sigma_long_yd": 13.05,
+      "sigma_short_yd": 24.795
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 8.439,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 140.65,
+      "nu": 4.0,
+      "sigma_long_yd": 9.493875,
+      "sigma_short_yd": 18.038363
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 8.7,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 145.0,
+      "nu": 4.0,
+      "sigma_long_yd": 7.25,
+      "sigma_short_yd": 13.775
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 4.785,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 79.75,
+      "nu": 4.0,
+      "sigma_long_yd": 9.17125,
+      "sigma_short_yd": 17.425375
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 8.231914,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 122.498713,
+      "nu": 4.0,
+      "sigma_long_yd": 13.719856,
+      "sigma_short_yd": 26.067726
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 8.872173,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 132.026391,
+      "nu": 4.0,
+      "sigma_long_yd": 9.981195,
+      "sigma_short_yd": 18.964271
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.146571,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 136.109682,
+      "nu": 4.0,
+      "sigma_long_yd": 7.622142,
+      "sigma_short_yd": 14.48207
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 5.030614,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 74.860325,
+      "nu": 4.0,
+      "sigma_long_yd": 9.64201,
+      "sigma_short_yd": 18.319819
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 8.657718,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 112.730698,
+      "nu": 4.0,
+      "sigma_long_yd": 14.429529,
+      "sigma_short_yd": 27.416106
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 9.331096,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 121.498642,
+      "nu": 4.0,
+      "sigma_long_yd": 10.497483,
+      "sigma_short_yd": 19.945217
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 9.619686,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 125.256332,
+      "nu": 4.0,
+      "sigma_long_yd": 8.016405,
+      "sigma_short_yd": 15.23117
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 5.290827,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 68.890982,
+      "nu": 4.0,
+      "sigma_long_yd": 10.140753,
+      "sigma_short_yd": 19.26743
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 9.167924,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 103.242388,
+      "nu": 4.0,
+      "sigma_long_yd": 15.279873,
+      "sigma_short_yd": 29.03176
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 9.880985,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 111.272352,
+      "nu": 4.0,
+      "sigma_long_yd": 11.116108,
+      "sigma_short_yd": 21.120605
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.186582,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 114.713764,
+      "nu": 4.0,
+      "sigma_long_yd": 8.488819,
+      "sigma_short_yd": 16.128755
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 5.60262,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 63.09257,
+      "nu": 4.0,
+      "sigma_long_yd": 10.738355,
+      "sigma_short_yd": 20.402875
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 7.429142,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 140.703449,
+      "nu": 4.0,
+      "sigma_long_yd": 12.381903,
+      "sigma_short_yd": 23.525617
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 8.006964,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 151.64705,
+      "nu": 4.0,
+      "sigma_long_yd": 9.007835,
+      "sigma_short_yd": 17.114886
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 8.254602,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 156.337165,
+      "nu": 4.0,
+      "sigma_long_yd": 6.878835,
+      "sigma_short_yd": 13.069787
+    },
+    {
+      "club_class": "iron_6",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 4.540031,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 85.985441,
+      "nu": 4.0,
+      "sigma_long_yd": 8.701727,
+      "sigma_short_yd": 16.533281
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 6.296981,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 139.932912,
+      "nu": 4.0,
+      "sigma_long_yd": 10.494968,
+      "sigma_short_yd": 19.94044
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 6.786746,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 150.816582,
+      "nu": 4.0,
+      "sigma_long_yd": 7.635089,
+      "sigma_short_yd": 14.50667
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 6.996646,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 155.481013,
+      "nu": 4.0,
+      "sigma_long_yd": 5.830538,
+      "sigma_short_yd": 11.078022
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 3.848155,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 85.514557,
+      "nu": 4.0,
+      "sigma_long_yd": 7.375631,
+      "sigma_short_yd": 14.013698
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 7.398,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 123.3,
+      "nu": 4.0,
+      "sigma_long_yd": 12.33,
+      "sigma_short_yd": 23.427
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 7.9734,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 132.89,
+      "nu": 4.0,
+      "sigma_long_yd": 8.970075,
+      "sigma_short_yd": 17.043143
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 8.22,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 137.0,
+      "nu": 4.0,
+      "sigma_long_yd": 6.85,
+      "sigma_short_yd": 13.015
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 4.521,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 75.35,
+      "nu": 4.0,
+      "sigma_long_yd": 8.66525,
+      "sigma_short_yd": 16.463975
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 7.800452,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 116.07815,
+      "nu": 4.0,
+      "sigma_long_yd": 13.000753,
+      "sigma_short_yd": 24.70143
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 8.407153,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 125.106451,
+      "nu": 4.0,
+      "sigma_long_yd": 9.458048,
+      "sigma_short_yd": 17.970291
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 8.667169,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 128.975722,
+      "nu": 4.0,
+      "sigma_long_yd": 7.22264,
+      "sigma_short_yd": 13.723017
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 4.766943,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 70.936647,
+      "nu": 4.0,
+      "sigma_long_yd": 9.13664,
+      "sigma_short_yd": 17.359616
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 8.231829,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 107.185276,
+      "nu": 4.0,
+      "sigma_long_yd": 13.719715,
+      "sigma_short_yd": 26.067459
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 8.872083,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 115.521908,
+      "nu": 4.0,
+      "sigma_long_yd": 9.981093,
+      "sigma_short_yd": 18.964076
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 9.146477,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 119.094751,
+      "nu": 4.0,
+      "sigma_long_yd": 7.622064,
+      "sigma_short_yd": 14.481922
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 5.030562,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 65.502113,
+      "nu": 4.0,
+      "sigma_long_yd": 9.641911,
+      "sigma_short_yd": 18.319631
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 8.741863,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 98.444404,
+      "nu": 4.0,
+      "sigma_long_yd": 14.569772,
+      "sigma_short_yd": 27.682566
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 9.421786,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 106.10119,
+      "nu": 4.0,
+      "sigma_long_yd": 10.599509,
+      "sigma_short_yd": 20.139067
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 9.713181,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 109.382671,
+      "nu": 4.0,
+      "sigma_long_yd": 8.094318,
+      "sigma_short_yd": 15.379203
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 5.34225,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 60.160469,
+      "nu": 4.0,
+      "sigma_long_yd": 10.239312,
+      "sigma_short_yd": 19.454692
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 6.994428,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 132.470222,
+      "nu": 4.0,
+      "sigma_long_yd": 11.65738,
+      "sigma_short_yd": 22.149021
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 7.538439,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 142.773462,
+      "nu": 4.0,
+      "sigma_long_yd": 8.480744,
+      "sigma_short_yd": 16.113413
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 7.771586,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 147.189136,
+      "nu": 4.0,
+      "sigma_long_yd": 6.476322,
+      "sigma_short_yd": 12.305012
+    },
+    {
+      "club_class": "iron_7",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 4.274373,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 80.954025,
+      "nu": 4.0,
+      "sigma_long_yd": 8.192547,
+      "sigma_short_yd": 15.56584
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 5.866193,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 130.35985,
+      "nu": 4.0,
+      "sigma_long_yd": 9.776989,
+      "sigma_short_yd": 18.576279
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 6.322453,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 140.49895,
+      "nu": 4.0,
+      "sigma_long_yd": 7.112759,
+      "sigma_short_yd": 13.514243
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 6.517993,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 144.844278,
+      "nu": 4.0,
+      "sigma_long_yd": 5.43166,
+      "sigma_short_yd": 10.320155
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 3.584896,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 79.664353,
+      "nu": 4.0,
+      "sigma_long_yd": 6.87105,
+      "sigma_short_yd": 13.054996
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 6.912,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 115.2,
+      "nu": 4.0,
+      "sigma_long_yd": 11.52,
+      "sigma_short_yd": 21.888
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 7.4496,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 124.16,
+      "nu": 4.0,
+      "sigma_long_yd": 8.3808,
+      "sigma_short_yd": 15.92352
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 7.68,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 128.0,
+      "nu": 4.0,
+      "sigma_long_yd": 6.4,
+      "sigma_short_yd": 12.16
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 4.224,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 70.4,
+      "nu": 4.0,
+      "sigma_long_yd": 8.096,
+      "sigma_short_yd": 15.3824
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 7.295767,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 108.567963,
+      "nu": 4.0,
+      "sigma_long_yd": 12.159612,
+      "sigma_short_yd": 23.103263
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 7.863216,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 117.012138,
+      "nu": 4.0,
+      "sigma_long_yd": 8.846118,
+      "sigma_short_yd": 16.807623
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 8.106408,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 120.63107,
+      "nu": 4.0,
+      "sigma_long_yd": 6.75534,
+      "sigma_short_yd": 12.835146
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 4.458524,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 66.347088,
+      "nu": 4.0,
+      "sigma_long_yd": 8.545505,
+      "sigma_short_yd": 16.236459
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 7.704792,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 100.322818,
+      "nu": 4.0,
+      "sigma_long_yd": 12.841321,
+      "sigma_short_yd": 24.398509
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 8.304054,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 108.125704,
+      "nu": 4.0,
+      "sigma_long_yd": 9.342061,
+      "sigma_short_yd": 17.749916
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 8.56088,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 111.469798,
+      "nu": 4.0,
+      "sigma_long_yd": 7.134067,
+      "sigma_short_yd": 13.554727
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 4.708484,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 61.308389,
+      "nu": 4.0,
+      "sigma_long_yd": 9.024595,
+      "sigma_short_yd": 17.14673
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 8.182531,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 92.145621,
+      "nu": 4.0,
+      "sigma_long_yd": 13.637552,
+      "sigma_short_yd": 25.911349
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 8.81895,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 99.312503,
+      "nu": 4.0,
+      "sigma_long_yd": 9.921319,
+      "sigma_short_yd": 18.850506
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 9.091701,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 102.384024,
+      "nu": 4.0,
+      "sigma_long_yd": 7.576418,
+      "sigma_short_yd": 14.395194
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 5.000436,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 56.311213,
+      "nu": 4.0,
+      "sigma_long_yd": 9.584168,
+      "sigma_short_yd": 18.20992
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 6.525155,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 123.582472,
+      "nu": 4.0,
+      "sigma_long_yd": 10.875258,
+      "sigma_short_yd": 20.662989
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 7.032667,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 133.194442,
+      "nu": 4.0,
+      "sigma_long_yd": 7.91175,
+      "sigma_short_yd": 15.032325
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 7.250172,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 137.313858,
+      "nu": 4.0,
+      "sigma_long_yd": 6.04181,
+      "sigma_short_yd": 11.479438
+    },
+    {
+      "club_class": "iron_8",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 3.987594,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 75.522622,
+      "nu": 4.0,
+      "sigma_long_yd": 7.642889,
+      "sigma_short_yd": 14.52149
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 5.404198,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 120.09329,
+      "nu": 4.0,
+      "sigma_long_yd": 9.006997,
+      "sigma_short_yd": 17.113294
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 5.824525,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 129.43388,
+      "nu": 4.0,
+      "sigma_long_yd": 6.55259,
+      "sigma_short_yd": 12.449921
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 6.004665,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 133.436989,
+      "nu": 4.0,
+      "sigma_long_yd": 5.003887,
+      "sigma_short_yd": 9.507385
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 3.302565,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 73.390344,
+      "nu": 4.0,
+      "sigma_long_yd": 6.329917,
+      "sigma_short_yd": 12.026843
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 6.372,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 106.2,
+      "nu": 4.0,
+      "sigma_long_yd": 10.62,
+      "sigma_short_yd": 20.178
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 6.8676,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 114.46,
+      "nu": 4.0,
+      "sigma_long_yd": 7.72605,
+      "sigma_short_yd": 14.679495
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 7.08,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 118.0,
+      "nu": 4.0,
+      "sigma_long_yd": 5.9,
+      "sigma_short_yd": 11.21
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 3.894,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 64.9,
+      "nu": 4.0,
+      "sigma_long_yd": 7.4635,
+      "sigma_short_yd": 14.18065
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 6.724454,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 100.066287,
+      "nu": 4.0,
+      "sigma_long_yd": 11.207424,
+      "sigma_short_yd": 21.294106
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 7.247468,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 107.84922,
+      "nu": 4.0,
+      "sigma_long_yd": 8.153401,
+      "sigma_short_yd": 15.491462
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 7.471616,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 111.184763,
+      "nu": 4.0,
+      "sigma_long_yd": 6.226347,
+      "sigma_short_yd": 11.830059
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 4.109389,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 61.15162,
+      "nu": 4.0,
+      "sigma_long_yd": 7.876329,
+      "sigma_short_yd": 14.965024
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 7.094915,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 92.381699,
+      "nu": 4.0,
+      "sigma_long_yd": 11.824858,
+      "sigma_short_yd": 22.467229
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 7.646741,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 99.566943,
+      "nu": 4.0,
+      "sigma_long_yd": 8.602584,
+      "sigma_short_yd": 16.344909
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 7.883238,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 102.646333,
+      "nu": 4.0,
+      "sigma_long_yd": 6.569365,
+      "sigma_short_yd": 12.481794
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 4.335781,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 56.455483,
+      "nu": 4.0,
+      "sigma_long_yd": 8.310247,
+      "sigma_short_yd": 15.789469
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 7.521517,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 84.701767,
+      "nu": 4.0,
+      "sigma_long_yd": 12.535861,
+      "sigma_short_yd": 23.818137
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 8.106524,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 91.289682,
+      "nu": 4.0,
+      "sigma_long_yd": 9.119839,
+      "sigma_short_yd": 17.327695
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 8.357241,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 94.113074,
+      "nu": 4.0,
+      "sigma_long_yd": 6.964367,
+      "sigma_short_yd": 13.232298
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 4.596483,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 51.762191,
+      "nu": 4.0,
+      "sigma_long_yd": 8.809925,
+      "sigma_short_yd": 16.738857
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 6.014117,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 113.903726,
+      "nu": 4.0,
+      "sigma_long_yd": 10.023528,
+      "sigma_short_yd": 19.044703
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 6.481881,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 122.762905,
+      "nu": 4.0,
+      "sigma_long_yd": 7.292117,
+      "sigma_short_yd": 13.855021
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 6.682352,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 126.559696,
+      "nu": 4.0,
+      "sigma_long_yd": 5.568627,
+      "sigma_short_yd": 10.580391
+    },
+    {
+      "club_class": "iron_9",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 3.675294,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 69.607833,
+      "nu": 4.0,
+      "sigma_long_yd": 7.044313,
+      "sigma_short_yd": 13.384194
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.154855,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 92.330105,
+      "nu": 4.0,
+      "sigma_long_yd": 6.924758,
+      "sigma_short_yd": 13.15704
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.47801,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 99.511335,
+      "nu": 4.0,
+      "sigma_long_yd": 5.037761,
+      "sigma_short_yd": 9.571747
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.616505,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 102.589005,
+      "nu": 4.0,
+      "sigma_long_yd": 3.847088,
+      "sigma_short_yd": 7.309467
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 2.539078,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 56.423953,
+      "nu": 4.0,
+      "sigma_long_yd": 4.866566,
+      "sigma_short_yd": 9.246475
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 4.86,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 81.0,
+      "nu": 4.0,
+      "sigma_long_yd": 8.1,
+      "sigma_short_yd": 15.39
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.238,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 87.3,
+      "nu": 4.0,
+      "sigma_long_yd": 5.89275,
+      "sigma_short_yd": 11.196225
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.4,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 90.0,
+      "nu": 4.0,
+      "sigma_long_yd": 4.5,
+      "sigma_short_yd": 8.55
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 2.97,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 49.5,
+      "nu": 4.0,
+      "sigma_long_yd": 5.6925,
+      "sigma_short_yd": 10.81575
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 5.105296,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 75.971662,
+      "nu": 4.0,
+      "sigma_long_yd": 8.508826,
+      "sigma_short_yd": 16.16677
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 5.502374,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 81.880569,
+      "nu": 4.0,
+      "sigma_long_yd": 6.190171,
+      "sigma_short_yd": 11.761325
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 5.672551,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 84.412958,
+      "nu": 4.0,
+      "sigma_long_yd": 4.727126,
+      "sigma_short_yd": 8.981539
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 3.119903,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 46.427127,
+      "nu": 4.0,
+      "sigma_long_yd": 5.979814,
+      "sigma_short_yd": 11.361646
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 5.354786,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 69.723781,
+      "nu": 4.0,
+      "sigma_long_yd": 8.924644,
+      "sigma_short_yd": 16.956824
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 5.77127,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 75.146742,
+      "nu": 4.0,
+      "sigma_long_yd": 6.492678,
+      "sigma_short_yd": 12.336089
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 5.949763,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 77.470868,
+      "nu": 4.0,
+      "sigma_long_yd": 4.958136,
+      "sigma_short_yd": 9.420458
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 3.272369,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 42.608977,
+      "nu": 4.0,
+      "sigma_long_yd": 6.272041,
+      "sigma_short_yd": 11.916879
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 5.644022,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 63.558801,
+      "nu": 4.0,
+      "sigma_long_yd": 9.406703,
+      "sigma_short_yd": 17.872735
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 6.083001,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 68.502263,
+      "nu": 4.0,
+      "sigma_long_yd": 6.843376,
+      "sigma_short_yd": 13.002415
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 6.271135,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 70.62089,
+      "nu": 4.0,
+      "sigma_long_yd": 5.225946,
+      "sigma_short_yd": 9.929297
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 3.449124,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 38.841489,
+      "nu": 4.0,
+      "sigma_long_yd": 6.610821,
+      "sigma_short_yd": 12.560561
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 4.609278,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 87.296941,
+      "nu": 4.0,
+      "sigma_long_yd": 7.682131,
+      "sigma_short_yd": 14.596049
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 4.967778,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 94.086703,
+      "nu": 4.0,
+      "sigma_long_yd": 5.58875,
+      "sigma_short_yd": 10.618625
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.121421,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 96.996601,
+      "nu": 4.0,
+      "sigma_long_yd": 4.26785,
+      "sigma_short_yd": 8.108916
+    },
+    {
+      "club_class": "wedge_gw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 2.816781,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 53.348131,
+      "nu": 4.0,
+      "sigma_long_yd": 5.398831,
+      "sigma_short_yd": 10.257779
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 2.792388,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 62.053066,
+      "nu": 4.0,
+      "sigma_long_yd": 4.65398,
+      "sigma_short_yd": 8.842562
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 3.009574,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 66.879416,
+      "nu": 4.0,
+      "sigma_long_yd": 3.38577,
+      "sigma_short_yd": 6.432964
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 3.102653,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 68.947852,
+      "nu": 4.0,
+      "sigma_long_yd": 2.585544,
+      "sigma_short_yd": 4.912534
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 1.706459,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 37.921318,
+      "nu": 4.0,
+      "sigma_long_yd": 3.270714,
+      "sigma_short_yd": 6.214356
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 3.24,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 54.0,
+      "nu": 4.0,
+      "sigma_long_yd": 5.4,
+      "sigma_short_yd": 10.26
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 3.492,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 58.2,
+      "nu": 4.0,
+      "sigma_long_yd": 3.9285,
+      "sigma_short_yd": 7.46415
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 3.6,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 60.0,
+      "nu": 4.0,
+      "sigma_long_yd": 3.0,
+      "sigma_short_yd": 5.7
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 1.98,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 33.0,
+      "nu": 4.0,
+      "sigma_long_yd": 3.795,
+      "sigma_short_yd": 7.2105
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 3.393301,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 50.495552,
+      "nu": 4.0,
+      "sigma_long_yd": 5.655502,
+      "sigma_short_yd": 10.745454
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 3.657225,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 54.422984,
+      "nu": 4.0,
+      "sigma_long_yd": 4.114378,
+      "sigma_short_yd": 7.817317
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 3.770335,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 56.106169,
+      "nu": 4.0,
+      "sigma_long_yd": 3.141945,
+      "sigma_short_yd": 5.969696
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 2.073684,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 30.858393,
+      "nu": 4.0,
+      "sigma_long_yd": 3.974561,
+      "sigma_short_yd": 7.551666
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 3.54901,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 46.211069,
+      "nu": 4.0,
+      "sigma_long_yd": 5.915017,
+      "sigma_short_yd": 11.238532
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 3.825044,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 49.805264,
+      "nu": 4.0,
+      "sigma_long_yd": 4.303175,
+      "sigma_short_yd": 8.176032
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 3.943345,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 51.345633,
+      "nu": 4.0,
+      "sigma_long_yd": 3.28612,
+      "sigma_short_yd": 6.243629
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 2.16884,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 28.240098,
+      "nu": 4.0,
+      "sigma_long_yd": 4.156942,
+      "sigma_short_yd": 7.898191
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 3.732581,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 42.033573,
+      "nu": 4.0,
+      "sigma_long_yd": 6.220969,
+      "sigma_short_yd": 11.819841
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 4.022893,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 45.302851,
+      "nu": 4.0,
+      "sigma_long_yd": 4.525755,
+      "sigma_short_yd": 8.598934
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 4.147313,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 46.70397,
+      "nu": 4.0,
+      "sigma_long_yd": 3.456094,
+      "sigma_short_yd": 6.566578
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 2.281022,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 25.687184,
+      "nu": 4.0,
+      "sigma_long_yd": 4.371959,
+      "sigma_short_yd": 8.306721
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 3.086294,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 58.452542,
+      "nu": 4.0,
+      "sigma_long_yd": 5.143824,
+      "sigma_short_yd": 9.773265
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 3.326339,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 62.998851,
+      "nu": 4.0,
+      "sigma_long_yd": 3.742132,
+      "sigma_short_yd": 7.11005
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 3.429216,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 64.947269,
+      "nu": 4.0,
+      "sigma_long_yd": 2.85768,
+      "sigma_short_yd": 5.429592
+    },
+    {
+      "club_class": "wedge_lw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 1.886069,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 35.720998,
+      "nu": 4.0,
+      "sigma_long_yd": 3.614965,
+      "sigma_short_yd": 6.868434
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.819799,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 107.106649,
+      "nu": 4.0,
+      "sigma_long_yd": 8.032999,
+      "sigma_short_yd": 15.262697
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 5.194672,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 115.437166,
+      "nu": 4.0,
+      "sigma_long_yd": 5.844007,
+      "sigma_short_yd": 11.103612
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 5.355332,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 119.007387,
+      "nu": 4.0,
+      "sigma_long_yd": 4.462777,
+      "sigma_short_yd": 8.479276
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 2.945433,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 65.454063,
+      "nu": 4.0,
+      "sigma_long_yd": 5.645413,
+      "sigma_short_yd": 10.726285
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.67,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 94.5,
+      "nu": 4.0,
+      "sigma_long_yd": 9.45,
+      "sigma_short_yd": 17.955
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 6.111,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 101.85,
+      "nu": 4.0,
+      "sigma_long_yd": 6.874875,
+      "sigma_short_yd": 13.062262
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 6.3,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 105.0,
+      "nu": 4.0,
+      "sigma_long_yd": 5.25,
+      "sigma_short_yd": 9.975
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 3.465,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 57.75,
+      "nu": 4.0,
+      "sigma_long_yd": 6.64125,
+      "sigma_short_yd": 12.618375
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 5.97226,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 88.872919,
+      "nu": 4.0,
+      "sigma_long_yd": 9.953767,
+      "sigma_short_yd": 18.912157
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 6.436769,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 95.785257,
+      "nu": 4.0,
+      "sigma_long_yd": 7.241365,
+      "sigma_short_yd": 13.758594
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 6.635845,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 98.747688,
+      "nu": 4.0,
+      "sigma_long_yd": 5.529871,
+      "sigma_short_yd": 10.506754
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 3.649715,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 54.311228,
+      "nu": 4.0,
+      "sigma_long_yd": 6.995286,
+      "sigma_short_yd": 13.291044
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 6.28378,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 81.820049,
+      "nu": 4.0,
+      "sigma_long_yd": 10.472966,
+      "sigma_short_yd": 19.898636
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 6.772518,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 88.183831,
+      "nu": 4.0,
+      "sigma_long_yd": 7.619083,
+      "sigma_short_yd": 14.476258
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 6.981978,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 90.911166,
+      "nu": 4.0,
+      "sigma_long_yd": 5.818315,
+      "sigma_short_yd": 11.054798
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 3.840088,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 50.001141,
+      "nu": 4.0,
+      "sigma_long_yd": 7.360168,
+      "sigma_short_yd": 13.984319
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 6.63942,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 74.768238,
+      "nu": 4.0,
+      "sigma_long_yd": 11.065699,
+      "sigma_short_yd": 21.024829
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 7.155819,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 80.583545,
+      "nu": 4.0,
+      "sigma_long_yd": 8.050296,
+      "sigma_short_yd": 15.295563
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 7.377133,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 83.07582,
+      "nu": 4.0,
+      "sigma_long_yd": 6.147611,
+      "sigma_short_yd": 11.68046
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 4.057423,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 45.691701,
+      "nu": 4.0,
+      "sigma_long_yd": 7.776728,
+      "sigma_short_yd": 14.775782
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.359642,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 101.508367,
+      "nu": 4.0,
+      "sigma_long_yd": 8.932736,
+      "sigma_short_yd": 16.972199
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.776503,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 109.403463,
+      "nu": 4.0,
+      "sigma_long_yd": 6.498566,
+      "sigma_short_yd": 12.347275
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.955158,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 112.787075,
+      "nu": 4.0,
+      "sigma_long_yd": 4.962631,
+      "sigma_short_yd": 9.428999
+    },
+    {
+      "club_class": "wedge_pw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 3.275337,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 62.032891,
+      "nu": 4.0,
+      "sigma_long_yd": 6.277729,
+      "sigma_short_yd": 11.927684
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 3.476073,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 77.246057,
+      "nu": 4.0,
+      "sigma_long_yd": 5.793454,
+      "sigma_short_yd": 11.007563
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 3.746434,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 83.254083,
+      "nu": 4.0,
+      "sigma_long_yd": 4.214738,
+      "sigma_short_yd": 8.008002
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 3.862303,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 85.828952,
+      "nu": 4.0,
+      "sigma_long_yd": 3.218586,
+      "sigma_short_yd": 6.115313
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 2.124267,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 47.205924,
+      "nu": 4.0,
+      "sigma_long_yd": 4.071511,
+      "sigma_short_yd": 7.735871
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 4.05,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 67.5,
+      "nu": 4.0,
+      "sigma_long_yd": 6.75,
+      "sigma_short_yd": 12.825
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 4.365,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 72.75,
+      "nu": 4.0,
+      "sigma_long_yd": 4.910625,
+      "sigma_short_yd": 9.330188
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 4.5,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 75.0,
+      "nu": 4.0,
+      "sigma_long_yd": 3.75,
+      "sigma_short_yd": 7.125
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 2.475,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 41.25,
+      "nu": 4.0,
+      "sigma_long_yd": 4.74375,
+      "sigma_short_yd": 9.013125
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 4.249088,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 63.230478,
+      "nu": 4.0,
+      "sigma_long_yd": 7.081814,
+      "sigma_short_yd": 13.455446
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 4.579573,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 68.148404,
+      "nu": 4.0,
+      "sigma_long_yd": 5.152019,
+      "sigma_short_yd": 9.788837
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 4.721209,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 70.256087,
+      "nu": 4.0,
+      "sigma_long_yd": 3.934341,
+      "sigma_short_yd": 7.475248
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 2.596665,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 38.640848,
+      "nu": 4.0,
+      "sigma_long_yd": 4.976941,
+      "sigma_short_yd": 9.456188
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 4.448676,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 57.925465,
+      "nu": 4.0,
+      "sigma_long_yd": 7.41446,
+      "sigma_short_yd": 14.087473
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 4.794684,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 62.430779,
+      "nu": 4.0,
+      "sigma_long_yd": 5.394019,
+      "sigma_short_yd": 10.248637
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 4.942973,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 64.361628,
+      "nu": 4.0,
+      "sigma_long_yd": 4.119144,
+      "sigma_short_yd": 7.826374
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 2.718635,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 35.398895,
+      "nu": 4.0,
+      "sigma_long_yd": 5.210717,
+      "sigma_short_yd": 9.900363
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 4.682236,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 52.727881,
+      "nu": 4.0,
+      "sigma_long_yd": 7.803726,
+      "sigma_short_yd": 14.82708
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 5.04641,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 56.828939,
+      "nu": 4.0,
+      "sigma_long_yd": 5.677211,
+      "sigma_short_yd": 10.786701
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 5.202484,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 58.586535,
+      "nu": 4.0,
+      "sigma_long_yd": 4.335404,
+      "sigma_short_yd": 8.237267
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 2.861366,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 32.222594,
+      "nu": 4.0,
+      "sigma_long_yd": 5.484286,
+      "sigma_short_yd": 10.420142
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 3.849692,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 72.910827,
+      "nu": 4.0,
+      "sigma_long_yd": 6.416153,
+      "sigma_short_yd": 12.19069
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 4.149112,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 78.581669,
+      "nu": 4.0,
+      "sigma_long_yd": 4.667751,
+      "sigma_short_yd": 8.868727
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 4.277435,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 81.01203,
+      "nu": 4.0,
+      "sigma_long_yd": 3.564529,
+      "sigma_short_yd": 6.772606
+    },
+    {
+      "club_class": "wedge_sw",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 2.352589,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 44.556617,
+      "nu": 4.0,
+      "sigma_long_yd": 4.50913,
+      "sigma_short_yd": 8.567346
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.645206,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 192.115685,
+      "nu": 4.0,
+      "sigma_long_yd": 14.408676,
+      "sigma_short_yd": 27.376485
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 9.317611,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 207.058017,
+      "nu": 4.0,
+      "sigma_long_yd": 10.482312,
+      "sigma_short_yd": 19.916393
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 9.605784,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 213.461873,
+      "nu": 4.0,
+      "sigma_long_yd": 8.00482,
+      "sigma_short_yd": 15.209158
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 5.283181,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 117.40403,
+      "nu": 4.0,
+      "sigma_long_yd": 10.126098,
+      "sigma_short_yd": 19.239585
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.99,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 166.5,
+      "nu": 4.0,
+      "sigma_long_yd": 16.65,
+      "sigma_short_yd": 31.635
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 10.767,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 179.45,
+      "nu": 4.0,
+      "sigma_long_yd": 12.112875,
+      "sigma_short_yd": 23.014463
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 11.1,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 185.0,
+      "nu": 4.0,
+      "sigma_long_yd": 9.25,
+      "sigma_short_yd": 17.575
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 6.105,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 101.75,
+      "nu": 4.0,
+      "sigma_long_yd": 11.70125,
+      "sigma_short_yd": 22.232375
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.423921,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 155.117875,
+      "nu": 4.0,
+      "sigma_long_yd": 17.373202,
+      "sigma_short_yd": 33.009084
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 11.234671,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 167.182599,
+      "nu": 4.0,
+      "sigma_long_yd": 12.639004,
+      "sigma_short_yd": 24.014108
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 11.582135,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 172.353195,
+      "nu": 4.0,
+      "sigma_long_yd": 9.651779,
+      "sigma_short_yd": 18.33838
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 6.370174,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 94.794257,
+      "nu": 4.0,
+      "sigma_long_yd": 12.2095,
+      "sigma_short_yd": 23.198051
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.835683,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 141.089618,
+      "nu": 4.0,
+      "sigma_long_yd": 18.059471,
+      "sigma_short_yd": 34.312995
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 11.678458,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 152.063255,
+      "nu": 4.0,
+      "sigma_long_yd": 13.138265,
+      "sigma_short_yd": 24.962704
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 12.039647,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 156.766243,
+      "nu": 4.0,
+      "sigma_long_yd": 10.03304,
+      "sigma_short_yd": 19.062775
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 6.621806,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 86.221433,
+      "nu": 4.0,
+      "sigma_long_yd": 12.691795,
+      "sigma_short_yd": 24.114411
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.318577,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 127.461458,
+      "nu": 4.0,
+      "sigma_long_yd": 18.864296,
+      "sigma_short_yd": 35.842162
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 12.198911,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 137.375127,
+      "nu": 4.0,
+      "sigma_long_yd": 13.723775,
+      "sigma_short_yd": 26.075173
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 12.576197,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 141.623842,
+      "nu": 4.0,
+      "sigma_long_yd": 10.480164,
+      "sigma_short_yd": 19.912312
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 6.916908,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 77.893113,
+      "nu": 4.0,
+      "sigma_long_yd": 13.257408,
+      "sigma_short_yd": 25.189075
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.544173,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 180.760858,
+      "nu": 4.0,
+      "sigma_long_yd": 15.906956,
+      "sigma_short_yd": 30.223216
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 10.286498,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 194.820036,
+      "nu": 4.0,
+      "sigma_long_yd": 11.57231,
+      "sigma_short_yd": 21.987389
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 10.604637,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 200.845398,
+      "nu": 4.0,
+      "sigma_long_yd": 8.837198,
+      "sigma_short_yd": 16.790675
+    },
+    {
+      "club_class": "wood_3",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.83255,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 110.464969,
+      "nu": 4.0,
+      "sigma_long_yd": 11.179055,
+      "sigma_short_yd": 21.240204
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.181475,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 181.81056,
+      "nu": 4.0,
+      "sigma_long_yd": 13.635792,
+      "sigma_short_yd": 25.908005
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 8.817812,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 195.951381,
+      "nu": 4.0,
+      "sigma_long_yd": 9.920039,
+      "sigma_short_yd": 18.848073
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 9.090528,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 202.011733,
+      "nu": 4.0,
+      "sigma_long_yd": 7.57544,
+      "sigma_short_yd": 14.393336
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "0_4",
+      "lateral_sigma_yd": 4.99979,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 111.106453,
+      "nu": 4.0,
+      "sigma_long_yd": 9.582932,
+      "sigma_short_yd": 18.20757
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 9.45,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 157.5,
+      "nu": 4.0,
+      "sigma_long_yd": 15.75,
+      "sigma_short_yd": 29.925
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 10.185,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 169.75,
+      "nu": 4.0,
+      "sigma_long_yd": 11.458125,
+      "sigma_short_yd": 21.770437
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 10.5,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 175.0,
+      "nu": 4.0,
+      "sigma_long_yd": 8.75,
+      "sigma_short_yd": 16.625
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "10_14",
+      "lateral_sigma_yd": 5.775,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 96.25,
+      "nu": 4.0,
+      "sigma_long_yd": 11.06875,
+      "sigma_short_yd": 21.030625
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 9.864287,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 146.789982,
+      "nu": 4.0,
+      "sigma_long_yd": 16.440478,
+      "sigma_short_yd": 31.236908
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.631509,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 158.20698,
+      "nu": 4.0,
+      "sigma_long_yd": 11.960448,
+      "sigma_short_yd": 22.724851
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 10.960319,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 163.099979,
+      "nu": 4.0,
+      "sigma_long_yd": 9.133599,
+      "sigma_short_yd": 17.353838
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "15_19",
+      "lateral_sigma_yd": 6.028175,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 89.704989,
+      "nu": 4.0,
+      "sigma_long_yd": 11.554003,
+      "sigma_short_yd": 21.952605
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 10.263923,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 133.644836,
+      "nu": 4.0,
+      "sigma_long_yd": 17.106539,
+      "sigma_short_yd": 32.502424
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 11.062229,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 144.039435,
+      "nu": 4.0,
+      "sigma_long_yd": 12.445007,
+      "sigma_short_yd": 23.645514
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 11.404359,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 148.494263,
+      "nu": 4.0,
+      "sigma_long_yd": 9.503633,
+      "sigma_short_yd": 18.056902
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "20_24",
+      "lateral_sigma_yd": 6.272398,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 81.671845,
+      "nu": 4.0,
+      "sigma_long_yd": 12.022096,
+      "sigma_short_yd": 22.841981
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 10.741551,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 120.963415,
+      "nu": 4.0,
+      "sigma_long_yd": 17.902585,
+      "sigma_short_yd": 34.014912
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.577005,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 130.371681,
+      "nu": 4.0,
+      "sigma_long_yd": 13.024131,
+      "sigma_short_yd": 24.745849
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 11.935057,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 134.403794,
+      "nu": 4.0,
+      "sigma_long_yd": 9.945881,
+      "sigma_short_yd": 18.897173
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "25_plus",
+      "lateral_sigma_yd": 6.564281,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 73.922087,
+      "nu": 4.0,
+      "sigma_long_yd": 12.581539,
+      "sigma_short_yd": 23.904924
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.028847,
+      "lie_bucket": "heavy_rough_bunker",
+      "mean_carry_yd": 171.000888,
+      "nu": 4.0,
+      "sigma_long_yd": 15.048078,
+      "sigma_short_yd": 28.591348
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 9.731091,
+      "lie_bucket": "light_rough",
+      "mean_carry_yd": 184.300957,
+      "nu": 4.0,
+      "sigma_long_yd": 10.947477,
+      "sigma_short_yd": 20.800206
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 10.032052,
+      "lie_bucket": "tee_fairway",
+      "mean_carry_yd": 190.000987,
+      "nu": 4.0,
+      "sigma_long_yd": 8.360043,
+      "sigma_short_yd": 15.884082
+    },
+    {
+      "club_class": "wood_5",
+      "handicap_band": "5_9",
+      "lateral_sigma_yd": 5.517629,
+      "lie_bucket": "trouble",
+      "mean_carry_yd": 104.500543,
+      "nu": 4.0,
+      "sigma_long_yd": 10.575455,
+      "sigma_short_yd": 20.093364
+    }
+  ],
+  "carry_total_split": {
+    "driver": 0.865,
+    "hybrid_2": 0.9011111111111111,
+    "hybrid_3": 0.9122222222222222,
+    "hybrid_4": 0.9233333333333333,
+    "hybrid_5": 0.94,
+    "iron_2": 0.9066666666666666,
+    "iron_3": 0.9233333333333333,
+    "iron_4": 0.94,
+    "iron_5": 0.9444999999999999,
+    "iron_6": 0.949,
+    "iron_7": 0.955,
+    "iron_8": 0.965,
+    "iron_9": 0.975,
+    "wedge_gw": 0.99,
+    "wedge_lw": 1.0,
+    "wedge_pw": 0.985,
+    "wedge_sw": 0.995,
+    "wood_3": 0.89,
+    "wood_5": 0.9066666666666666
+  },
+  "expected_strokes_surface": [
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "0_4",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.208475,
+      "handicap_band": "0_4",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.571563,
+      "handicap_band": "0_4",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 2.903287,
+      "handicap_band": "0_4",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 2.881984,
+      "handicap_band": "0_4",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 2.86,
+      "handicap_band": "0_4",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.079689,
+      "handicap_band": "0_4",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 3.29815,
+      "handicap_band": "0_4",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 3.615738,
+      "handicap_band": "0_4",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 3.932653,
+      "handicap_band": "0_4",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 4.249024,
+      "handicap_band": "0_4",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "0_4",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.714408,
+      "handicap_band": "0_4",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.336657,
+      "handicap_band": "0_4",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.846588,
+      "handicap_band": "0_4",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.874873,
+      "handicap_band": "0_4",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.902,
+      "handicap_band": "0_4",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.978972,
+      "handicap_band": "0_4",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.053855,
+      "handicap_band": "0_4",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.257254,
+      "handicap_band": "0_4",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.459509,
+      "handicap_band": "0_4",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 4.660841,
+      "handicap_band": "0_4",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "0_4",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.31017,
+      "handicap_band": "0_4",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.675875,
+      "handicap_band": "0_4",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 2.959945,
+      "handicap_band": "0_4",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.026381,
+      "handicap_band": "0_4",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.092,
+      "handicap_band": "0_4",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.321627,
+      "handicap_band": "0_4",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 3.54978,
+      "handicap_band": "0_4",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 3.816885,
+      "handicap_band": "0_4",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.083183,
+      "handicap_band": "0_4",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 4.348829,
+      "handicap_band": "0_4",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "0_4",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.612289,
+      "handicap_band": "0_4",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.231266,
+      "handicap_band": "0_4",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.838266,
+      "handicap_band": "0_4",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.578127,
+      "handicap_band": "0_4",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.317,
+      "handicap_band": "0_4",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.5128,
+      "handicap_band": "0_4",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 3.706818,
+      "handicap_band": "0_4",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 3.984569,
+      "handicap_band": "0_4",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.261346,
+      "handicap_band": "0_4",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 4.537335,
+      "handicap_band": "0_4",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "0_4",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.107204,
+      "handicap_band": "0_4",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.468328,
+      "handicap_band": "0_4",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 2.688294,
+      "handicap_band": "0_4",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 2.829937,
+      "handicap_band": "0_4",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 2.971,
+      "handicap_band": "0_4",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.091986,
+      "handicap_band": "0_4",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 3.211928,
+      "handicap_band": "0_4",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 3.526127,
+      "handicap_band": "0_4",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 3.839755,
+      "handicap_band": "0_4",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 4.15292,
+      "handicap_band": "0_4",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "10_14",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.242376,
+      "handicap_band": "10_14",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.657814,
+      "handicap_band": "10_14",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.036435,
+      "handicap_band": "10_14",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.069922,
+      "handicap_band": "10_14",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.1,
+      "handicap_band": "10_14",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.418447,
+      "handicap_band": "10_14",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 3.73075,
+      "handicap_band": "10_14",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.138688,
+      "handicap_band": "10_14",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.543263,
+      "handicap_band": "10_14",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 4.94512,
+      "handicap_band": "10_14",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "10_14",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.772039,
+      "handicap_band": "10_14",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.483283,
+      "handicap_band": "10_14",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 4.07294,
+      "handicap_band": "10_14",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 4.194367,
+      "handicap_band": "10_14",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 4.31,
+      "handicap_band": "10_14",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 4.55486,
+      "handicap_band": "10_14",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.789275,
+      "handicap_band": "10_14",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 5.146269,
+      "handicap_band": "10_14",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 5.497547,
+      "handicap_band": "10_14",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 5.844204,
+      "handicap_band": "10_14",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "10_14",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.350851,
+      "handicap_band": "10_14",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.779377,
+      "handicap_band": "10_14",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.119723,
+      "handicap_band": "10_14",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.251906,
+      "handicap_band": "10_14",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.38,
+      "handicap_band": "10_14",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.728136,
+      "handicap_band": "10_14",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.0689,
+      "handicap_band": "10_14",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.444425,
+      "handicap_band": "10_14",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.815916,
+      "handicap_band": "10_14",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 5.184144,
+      "handicap_band": "10_14",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "10_14",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.661445,
+      "handicap_band": "10_14",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.35633,
+      "handicap_band": "10_14",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 4.031331,
+      "handicap_band": "10_14",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.850637,
+      "handicap_band": "10_14",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.665,
+      "handicap_band": "10_14",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 4.003998,
+      "handicap_band": "10_14",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.334088,
+      "handicap_band": "10_14",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.742847,
+      "handicap_band": "10_14",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 5.146732,
+      "handicap_band": "10_14",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 5.546674,
+      "handicap_band": "10_14",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "10_14",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.13602,
+      "handicap_band": "10_14",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.541642,
+      "handicap_band": "10_14",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 2.80147,
+      "handicap_band": "10_14",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 2.989684,
+      "handicap_band": "10_14",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.175,
+      "handicap_band": "10_14",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.37993,
+      "handicap_band": "10_14",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 3.579638,
+      "handicap_band": "10_14",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 3.970634,
+      "handicap_band": "10_14",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.358774,
+      "handicap_band": "10_14",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 4.744602,
+      "handicap_band": "10_14",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "15_19",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.264977,
+      "handicap_band": "15_19",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.715314,
+      "handicap_band": "15_19",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.125201,
+      "handicap_band": "15_19",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.195213,
+      "handicap_band": "15_19",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.26,
+      "handicap_band": "15_19",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.644285,
+      "handicap_band": "15_19",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.01915,
+      "handicap_band": "15_19",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.487321,
+      "handicap_band": "15_19",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.950337,
+      "handicap_band": "15_19",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 5.409184,
+      "handicap_band": "15_19",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "15_19",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.81046,
+      "handicap_band": "15_19",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.581035,
+      "handicap_band": "15_19",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 4.223842,
+      "handicap_band": "15_19",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 4.407363,
+      "handicap_band": "15_19",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 4.582,
+      "handicap_band": "15_19",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 4.938785,
+      "handicap_band": "15_19",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 5.279556,
+      "handicap_band": "15_19",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 5.738946,
+      "handicap_band": "15_19",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 6.189573,
+      "handicap_band": "15_19",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 6.633112,
+      "handicap_band": "15_19",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "15_19",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.377972,
+      "handicap_band": "15_19",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.848377,
+      "handicap_band": "15_19",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.226241,
+      "handicap_band": "15_19",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.402256,
+      "handicap_band": "15_19",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.572,
+      "handicap_band": "15_19",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.999142,
+      "handicap_band": "15_19",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.414981,
+      "handicap_band": "15_19",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.862785,
+      "handicap_band": "15_19",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 5.304404,
+      "handicap_band": "15_19",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 5.741021,
+      "handicap_band": "15_19",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "15_19",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.694216,
+      "handicap_band": "15_19",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.439706,
+      "handicap_band": "15_19",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 4.160041,
+      "handicap_band": "15_19",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 4.032309,
+      "handicap_band": "15_19",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.897,
+      "handicap_band": "15_19",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 4.331463,
+      "handicap_band": "15_19",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.752268,
+      "handicap_band": "15_19",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 5.248365,
+      "handicap_band": "15_19",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 5.736989,
+      "handicap_band": "15_19",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 6.219567,
+      "handicap_band": "15_19",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "15_19",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.15523,
+      "handicap_band": "15_19",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.590517,
+      "handicap_band": "15_19",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 2.876921,
+      "handicap_band": "15_19",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.096181,
+      "handicap_band": "15_19",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.311,
+      "handicap_band": "15_19",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.571892,
+      "handicap_band": "15_19",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 3.824778,
+      "handicap_band": "15_19",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.266973,
+      "handicap_band": "15_19",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.704786,
+      "handicap_band": "15_19",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 5.139056,
+      "handicap_band": "15_19",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "20_24",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.284752,
+      "handicap_band": "20_24",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.765628,
+      "handicap_band": "20_24",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.202871,
+      "handicap_band": "20_24",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.304844,
+      "handicap_band": "20_24",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.4,
+      "handicap_band": "20_24",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.841894,
+      "handicap_band": "20_24",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.271501,
+      "handicap_band": "20_24",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.792375,
+      "handicap_band": "20_24",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 5.306526,
+      "handicap_band": "20_24",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 5.81524,
+      "handicap_band": "20_24",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "20_24",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.844079,
+      "handicap_band": "20_24",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.666567,
+      "handicap_band": "20_24",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 4.35588,
+      "handicap_band": "20_24",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 4.593734,
+      "handicap_band": "20_24",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 4.82,
+      "handicap_band": "20_24",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 5.274719,
+      "handicap_band": "20_24",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 5.708551,
+      "handicap_band": "20_24",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 6.257538,
+      "handicap_band": "20_24",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 6.795095,
+      "handicap_band": "20_24",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 7.323408,
+      "handicap_band": "20_24",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "20_24",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.401703,
+      "handicap_band": "20_24",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.908753,
+      "handicap_band": "20_24",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.319445,
+      "handicap_band": "20_24",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.533812,
+      "handicap_band": "20_24",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.74,
+      "handicap_band": "20_24",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 4.236272,
+      "handicap_band": "20_24",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.717801,
+      "handicap_band": "20_24",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 5.22885,
+      "handicap_band": "20_24",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 5.731832,
+      "handicap_band": "20_24",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 6.228288,
+      "handicap_band": "20_24",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "20_24",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.722891,
+      "handicap_band": "20_24",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.51266,
+      "handicap_band": "20_24",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 4.272663,
+      "handicap_band": "20_24",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 4.191273,
+      "handicap_band": "20_24",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 4.1,
+      "handicap_band": "20_24",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 4.617996,
+      "handicap_band": "20_24",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 5.118176,
+      "handicap_band": "20_24",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 5.690694,
+      "handicap_band": "20_24",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 6.253463,
+      "handicap_band": "20_24",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 6.808348,
+      "handicap_band": "20_24",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "20_24",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.172039,
+      "handicap_band": "20_24",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.633283,
+      "handicap_band": "20_24",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 2.94294,
+      "handicap_band": "20_24",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.189367,
+      "handicap_band": "20_24",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.43,
+      "handicap_band": "20_24",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.73986,
+      "handicap_band": "20_24",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.039275,
+      "handicap_band": "20_24",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.526269,
+      "handicap_band": "20_24",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 5.007547,
+      "handicap_band": "20_24",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 5.484204,
+      "handicap_band": "20_24",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "25_plus",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.320066,
+      "handicap_band": "25_plus",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.855472,
+      "handicap_band": "25_plus",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.341567,
+      "handicap_band": "25_plus",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.500612,
+      "handicap_band": "25_plus",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.65,
+      "handicap_band": "25_plus",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 4.194766,
+      "handicap_band": "25_plus",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.722126,
+      "handicap_band": "25_plus",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 5.337115,
+      "handicap_band": "25_plus",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 5.942579,
+      "handicap_band": "25_plus",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 6.54034,
+      "handicap_band": "25_plus",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "25_plus",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.904112,
+      "handicap_band": "25_plus",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.819303,
+      "handicap_band": "25_plus",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 4.591664,
+      "handicap_band": "25_plus",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 4.92654,
+      "handicap_band": "25_plus",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 5.245,
+      "handicap_band": "25_plus",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 5.874602,
+      "handicap_band": "25_plus",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 6.474614,
+      "handicap_band": "25_plus",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 7.183595,
+      "handicap_band": "25_plus",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 7.876384,
+      "handicap_band": "25_plus",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 8.556077,
+      "handicap_band": "25_plus",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "25_plus",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.444079,
+      "handicap_band": "25_plus",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.016567,
+      "handicap_band": "25_plus",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.48588,
+      "handicap_band": "25_plus",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.768734,
+      "handicap_band": "25_plus",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 4.04,
+      "handicap_band": "25_plus",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 4.659719,
+      "handicap_band": "25_plus",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 5.258551,
+      "handicap_band": "25_plus",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 5.882538,
+      "handicap_band": "25_plus",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 6.495095,
+      "handicap_band": "25_plus",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 7.098408,
+      "handicap_band": "25_plus",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "25_plus",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.774095,
+      "handicap_band": "25_plus",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.642935,
+      "handicap_band": "25_plus",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 4.473772,
+      "handicap_band": "25_plus",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 4.475137,
+      "handicap_band": "25_plus",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 4.4625,
+      "handicap_band": "25_plus",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 5.12966,
+      "handicap_band": "25_plus",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 5.771582,
+      "handicap_band": "25_plus",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 6.480567,
+      "handicap_band": "25_plus",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 7.17574,
+      "handicap_band": "25_plus",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 7.859743,
+      "handicap_band": "25_plus",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "25_plus",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.202056,
+      "handicap_band": "25_plus",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.709652,
+      "handicap_band": "25_plus",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.060832,
+      "handicap_band": "25_plus",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.35577,
+      "handicap_band": "25_plus",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.6425,
+      "handicap_band": "25_plus",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 4.039801,
+      "handicap_band": "25_plus",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.422307,
+      "handicap_band": "25_plus",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.989298,
+      "handicap_band": "25_plus",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 5.548192,
+      "handicap_band": "25_plus",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 6.100539,
+      "handicap_band": "25_plus",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "5_9",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.222601,
+      "handicap_band": "5_9",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.607501,
+      "handicap_band": "5_9",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 2.958766,
+      "handicap_band": "5_9",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 2.960292,
+      "handicap_band": "5_9",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 2.96,
+      "handicap_band": "5_9",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.220838,
+      "handicap_band": "5_9",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 3.4784,
+      "handicap_band": "5_9",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 3.833633,
+      "handicap_band": "5_9",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.187074,
+      "handicap_band": "5_9",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 4.539064,
+      "handicap_band": "5_9",
+      "lie_category": "Fairway"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "5_9",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.738421,
+      "handicap_band": "5_9",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.397751,
+      "handicap_band": "5_9",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.940901,
+      "handicap_band": "5_9",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 4.007996,
+      "handicap_band": "5_9",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 4.072,
+      "handicap_band": "5_9",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 4.218925,
+      "handicap_band": "5_9",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 4.36028,
+      "handicap_band": "5_9",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.627677,
+      "handicap_band": "5_9",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.892025,
+      "handicap_band": "5_9",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 5.153909,
+      "handicap_band": "5_9",
+      "lie_category": "Recovery"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "5_9",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.327121,
+      "handicap_band": "5_9",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.719001,
+      "handicap_band": "5_9",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.026519,
+      "handicap_band": "5_9",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.12035,
+      "handicap_band": "5_9",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.212,
+      "handicap_band": "5_9",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.491006,
+      "handicap_band": "5_9",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 3.76608,
+      "handicap_band": "5_9",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.07836,
+      "handicap_band": "5_9",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.388488,
+      "handicap_band": "5_9",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 4.696877,
+      "handicap_band": "5_9",
+      "lie_category": "Rough"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "5_9",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.632771,
+      "handicap_band": "5_9",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 3.283376,
+      "handicap_band": "5_9",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 3.91871,
+      "handicap_band": "5_9",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 3.691673,
+      "handicap_band": "5_9",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.462,
+      "handicap_band": "5_9",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.717466,
+      "handicap_band": "5_9",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 3.96818,
+      "handicap_band": "5_9",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 4.300518,
+      "handicap_band": "5_9",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.630257,
+      "handicap_band": "5_9",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 4.957893,
+      "handicap_band": "5_9",
+      "lie_category": "Sand"
+    },
+    {
+      "distance_yd": 0.0,
+      "expected_strokes": 1.0,
+      "handicap_band": "5_9",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 10.0,
+      "expected_strokes": 2.119211,
+      "handicap_band": "5_9",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 30.0,
+      "expected_strokes": 2.498876,
+      "handicap_band": "5_9",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 50.0,
+      "expected_strokes": 2.735451,
+      "handicap_band": "5_9",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 75.0,
+      "expected_strokes": 2.896498,
+      "handicap_band": "5_9",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 100.0,
+      "expected_strokes": 3.056,
+      "handicap_band": "5_9",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 150.0,
+      "expected_strokes": 3.211963,
+      "handicap_band": "5_9",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 200.0,
+      "expected_strokes": 3.36514,
+      "handicap_band": "5_9",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 250.0,
+      "expected_strokes": 3.711338,
+      "handicap_band": "5_9",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 300.0,
+      "expected_strokes": 4.056013,
+      "handicap_band": "5_9",
+      "lie_category": "Tee"
+    },
+    {
+      "distance_yd": 350.0,
+      "expected_strokes": 4.399454,
+      "handicap_band": "5_9",
+      "lie_category": "Tee"
+    }
+  ],
+  "golden_fixture_seed": 20260826,
+  "model_version": "v1",
+  "quadrature": {
+    "distribution": "half_student_t",
+    "node_count": 96,
+    "nodes": [
+      0.0002069973,
+      0.0010904159,
+      0.0026787741,
+      0.0049707564,
+      0.0079640174,
+      0.0116554822,
+      0.0160414028,
+      0.0211173997,
+      0.0268785048,
+      0.0333192102,
+      0.0404335207,
+      0.0482150103,
+      0.0566568828,
+      0.0657520351,
+      0.0754931224,
+      0.0858726258,
+      0.0968829203,
+      0.108516345,
+      0.1207652698,
+      0.1336221679,
+      0.1470796806,
+      0.1611306861,
+      0.1757683663,
+      0.19098627,
+      0.2067783769,
+      0.2231391587,
+      0.2400636403,
+      0.2575474571,
+      0.2755869162,
+      0.2941790464,
+      0.3133216607,
+      0.3330134074,
+      0.3532538283,
+      0.3740434136,
+      0.3953836541,
+      0.4172771088,
+      0.4397274565,
+      0.4627395595,
+      0.4863195373,
+      0.5104748267,
+      0.5352142628,
+      0.5605481603,
+      0.5864884011,
+      0.6130485283,
+      0.6402438591,
+      0.6680915904,
+      0.6966109439,
+      0.7258232988,
+      0.7557523555,
+      0.7864243171,
+      0.8178680959,
+      0.8501155313,
+      0.8832016537,
+      0.9171649827,
+      0.9520478303,
+      0.98789671,
+      1.0247627386,
+      1.0627021299,
+      1.1017767598,
+      1.1420548104,
+      1.1836115021,
+      1.2265299651,
+      1.2709022366,
+      1.316830419,
+      1.3644280624,
+      1.4138217629,
+      1.4651530676,
+      1.5185807475,
+      1.5742835036,
+      1.6324632181,
+      1.6933489121,
+      1.757201548,
+      1.8243199281,
+      1.8950480333,
+      1.9697841241,
+      2.0489922834,
+      2.1332170673,
+      2.2231023939,
+      2.3194161987,
+      2.423083005,
+      2.5352276644,
+      2.6572350565,
+      2.7908331987,
+      2.9382113478,
+      3.1021921452,
+      3.2864895334,
+      3.4961083004,
+      3.7379873003,
+      4.0220844227,
+      4.3633135683,
+      4.7852579434,
+      5.3279749583,
+      6.066573381,
+      7.1641063189,
+      9.0723003575,
+      13.891348426
+    ],
+    "nu": 4.0,
+    "weights": [
+      0.000398396,
+      0.0009269804,
+      0.0014553659,
+      0.0019822772,
+      0.0025071014,
+      0.0030292728,
+      0.0035482354,
+      0.0040634385,
+      0.0045743356,
+      0.0050803853,
+      0.005581051,
+      0.0060758023,
+      0.0065641148,
+      0.0070454709,
+      0.0075193605,
+      0.0079852815,
+      0.0084427399,
+      0.0088912512,
+      0.0093303398,
+      0.0097595406,
+      0.0101783986,
+      0.0105864699,
+      0.0109833222,
+      0.0113685348,
+      0.0117416995,
+      0.0121024209,
+      0.0124503166,
+      0.012785018,
+      0.0131061704,
+      0.0134134334,
+      0.0137064814,
+      0.0139850038,
+      0.0142487055,
+      0.0144973071,
+      0.014730545,
+      0.0149481721,
+      0.0151499577,
+      0.0153356881,
+      0.0155051663,
+      0.0156582128,
+      0.0157946654,
+      0.0159143794,
+      0.0160172281,
+      0.0161031024,
+      0.0161719113,
+      0.0162235819,
+      0.0162580594,
+      0.0162753068,
+      0.0162753072,
+      0.0162580594,
+      0.0162235819,
+      0.0161719113,
+      0.0161031024,
+      0.0160172281,
+      0.0159143794,
+      0.0157946654,
+      0.0156582128,
+      0.0155051663,
+      0.0153356881,
+      0.0151499577,
+      0.0149481721,
+      0.014730545,
+      0.0144973071,
+      0.0142487055,
+      0.0139850038,
+      0.0137064814,
+      0.0134134334,
+      0.0131061704,
+      0.012785018,
+      0.0124503166,
+      0.0121024209,
+      0.0117416995,
+      0.0113685348,
+      0.0109833222,
+      0.0105864699,
+      0.0101783986,
+      0.0097595406,
+      0.0093303398,
+      0.0088912512,
+      0.0084427399,
+      0.0079852815,
+      0.0075193605,
+      0.0070454709,
+      0.0065641148,
+      0.0060758023,
+      0.005581051,
+      0.0050803853,
+      0.0045743356,
+      0.0040634385,
+      0.0035482354,
+      0.0030292728,
+      0.0025071014,
+      0.0019822772,
+      0.0014553659,
+      0.0009269804,
+      0.000398396
+    ]
+  },
+  "schema_version": "1.0.0"
+}

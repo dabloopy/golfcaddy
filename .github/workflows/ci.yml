@@ -1,0 +1,197 @@
+name: CI
+
+# ubuntu-latest only, everywhere. Never macOS runners (10x minute multiplier) -- see CLAUDE.md and
+# docs/architecture.md section 8.5. EAS Build is deliberately NOT wired into CI: it is Apple/Play
+# hardware billed separately, free tier is 15 iOS + 15 Android builds/month, and a push-triggered
+# build would burn that in about two days. Trigger EAS Build manually, outside this workflow.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  UV_VERSION: "0.5.11"
+  NODE_VERSION: "20"
+  PNPM_VERSION: "9.12.0"
+
+jobs:
+  # ---------------------------------------------------------------------------------------------
+  # python: uv sync -> ruff check -> pytest (ml/tests/**, incl. hypothesis property tests)
+  # ---------------------------------------------------------------------------------------------
+  python:
+    name: python (ruff + pytest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          version: ${{ env.UV_VERSION }}
+          enable-cache: true
+
+      - name: uv sync
+        working-directory: ml
+        run: uv sync --frozen || uv sync
+
+      - name: ruff check
+        working-directory: ml
+        run: uv run ruff check .
+
+      - name: pytest (incl. hypothesis property tests)
+        working-directory: ml
+        run: uv run pytest -v
+
+  # ---------------------------------------------------------------------------------------------
+  # ts: pnpm install -> tsc --noEmit -> eslint -> vitest run (packages/scoring/test/**)
+  # ---------------------------------------------------------------------------------------------
+  ts:
+    name: ts (tsc + eslint + vitest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: ${{ env.PNPM_VERSION }}
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+
+      - name: pnpm install
+        run: pnpm install --frozen-lockfile || pnpm install
+
+      - name: tsc --noEmit
+        run: pnpm typecheck
+
+      - name: eslint
+        run: pnpm lint
+
+      - name: vitest run (packages/scoring)
+        # Includes physics.test.ts, golden.test.ts, and the import-boundary.test.ts mechanical
+        # guard that fails the build if packages/scoring/src imports react/react-native/expo-*.
+        run: pnpm test:scoring
+
+  # ---------------------------------------------------------------------------------------------
+  # mobile: jest-expo + @testing-library/react-native component tests, and Drizzle schema/
+  # migration tests, under apps/mobile/**/__tests__/. This job decides whether CI runs them --
+  # see docs/DEPLOYMENT_AND_QA_REPORT.md for status.
+  #
+  # Mobile test command: `pnpm --filter @caddybot/mobile test` -> `jest`
+  # (preset jest-expo ~57.0.5, apps/mobile/jest.config.js), one script covers both the Drizzle
+  # schema/migration tests (src/db/__tests__) and the component tests (src/ui, app/onboarding).
+  # No extra env vars needed in CI; clearMocks:true is already set in jest.config.js.
+  # ---------------------------------------------------------------------------------------------
+  mobile:
+    name: mobile (jest-expo)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: ${{ env.PNPM_VERSION }}
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+
+      - name: pnpm install
+        run: pnpm install --frozen-lockfile || pnpm install
+
+      - name: jest-expo (apps/mobile)
+        run: pnpm --filter @caddybot/mobile test
+
+  # ---------------------------------------------------------------------------------------------
+  # parity: regenerate goldens -> git diff --exit-code -> run both suites.
+  #
+  # This is the single most important job in the repo (CLAUDE.md rule #4). ml/fixtures/golden-v1.json
+  # is the source of truth, not either implementation. Divergence between Python and TypeScript,
+  # OR a stale/hand-edited fixture, must be a red build here.
+  # ---------------------------------------------------------------------------------------------
+  parity:
+    name: parity (golden-file cross-language contract)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          version: ${{ env.UV_VERSION }}
+          enable-cache: true
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: ${{ env.PNPM_VERSION }}
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+
+      - name: uv sync
+        working-directory: ml
+        run: uv sync --frozen || uv sync
+
+      - name: pnpm install
+        run: pnpm install --frozen-lockfile || pnpm install
+
+      - name: Hash fixtures before regeneration
+        # PRIMARY determinism check (P0): `git diff --exit-code` alone is meaningless
+        # against an untracked/uncommitted working tree -- it silently no-ops on files git isn't
+        # tracking, so a broken/non-deterministic generator would pass unnoticed. A before/after
+        # SHA-256 comparison tests exactly what matters (does regenerating produce byte-identical
+        # output) independent of git tracking state, staging, or commit status.
+        working-directory: ml
+        run: |
+          sha256sum fixtures/golden-v1.json fixtures/model-v1.json > /tmp/golden-hashes-before.txt
+          cat /tmp/golden-hashes-before.txt
+
+      - name: Regenerate golden fixtures
+        working-directory: ml
+        run: uv run python -m caddybot_ml.export
+
+      - name: Verify regeneration is byte-identical (SHA-256, primary check)
+        working-directory: ml
+        run: |
+          sha256sum fixtures/golden-v1.json fixtures/model-v1.json > /tmp/golden-hashes-after.txt
+          if ! diff /tmp/golden-hashes-before.txt /tmp/golden-hashes-after.txt; then
+            echo "::error::Regenerating ml/fixtures/{golden-v1,model-v1}.json produced different" \
+                 "bytes than what's checked out. Either the committed fixture is stale, or" \
+                 "generation is non-deterministic (unseeded RNG, unordered dict/set iteration," \
+                 "unstable float rounding, wall-clock timestamp). Per CLAUDE.md rule 4, this" \
+                 "is a red build -- the exact diff follows."
+            exit 1
+          fi
+
+      - name: git diff --exit-code (secondary check -- fixture matches committed state)
+        # SECONDARY check: only meaningful once these files are tracked/committed (git ignores
+        # untracked files here, so this step is a no-op vacuous pass on an uncommitted tree -- see
+        # the SHA-256 step above, which is the real gate and does not have that blind spot). Kept
+        # because once history exists, this also catches "someone hand-edited the committed
+        # fixture without regenerating it", which a pure regenerate-and-hash check upstream of any
+        # commit cannot see.
+        run: git diff --exit-code -- ml/fixtures/ contracts/
+
+      - name: pytest (Python golden reproduction)
+        working-directory: ml
+        run: uv run pytest -v
+
+      - name: vitest run (TypeScript golden reproduction)
+        run: pnpm test:scoring

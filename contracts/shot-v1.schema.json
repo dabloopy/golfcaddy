@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://caddybot.app/schemas/shot-v1.schema.json",
+  "title": "CaddybotShotV1",
+  "description": "One logged golf shot. Reproduces docs/architecture.md §7. Units are explicit in every field name (_yd yards, _m metres, _mps metres/second, _deg degrees, _c Celsius, _hpa hectopascals, _pct percent 0-100). Scope floor: full swings only, 50+ yards (CLAUDE.md rule 6) -- shots below that floor are out of scope for this schema's consumers, though the schema itself does not reject them (swing_type / distance filtering is an application-level concern, not a shot-validity concern).",
+  "type": "object",
+  "additionalProperties": false,
+  "$defs": {
+    "uuid": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "utcTimestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO-8601, UTC (Z-suffixed)."
+    },
+    "lie": {
+      "type": "string",
+      "description": "Canonical lie category. Categorical, NOT ordinal (CLAUDE.md §Phase 1 physics constants) -- effects are not monotone in any ordering across these six values. Two coarser groupings are derived from this canonical enum elsewhere: (a) the 4-bucket physics/carry-prior grouping {tee_fairway, light_rough, heavy_rough_bunker, trouble} used by contracts/model-v1.schema.json's carry_priors, mapping tee+fairway->tee_fairway, light_rough->light_rough, heavy_rough+bunker->heavy_rough_bunker, trouble->trouble; and (b) the 5-category Broadie expected-strokes grouping {Tee, Fairway, Rough, Sand, Recovery} used by the strokes surface, mapping tee->Tee, fairway->Fairway, light_rough+heavy_rough->Rough, bunker->Sand, trouble->Recovery. Both mappings are documented in docs/architecture/API_SPEC.md so the two groupings never silently diverge.",
+      "enum": ["tee", "fairway", "light_rough", "heavy_rough", "bunker", "trouble"]
+    },
+    "swingType": {
+      "type": "string",
+      "description": "Kinematic swing classification, captured directly by the user (never inferred geometrically). The field that decides whether the scope floor (CLAUDE.md rule 6) can be enforced: only 'full' swings over 50 yd are in-scope for physics/recommendation.",
+      "enum": ["full", "partial", "punch", "chip", "pitch", "putt"]
+    },
+    "roundType": {
+      "type": "string",
+      "enum": ["regulation_18", "regulation_9", "par3_course", "range"]
+    },
+    "weatherSource": {
+      "type": "string",
+      "enum": ["api", "manual", "none"]
+    },
+    "dataSource": {
+      "type": "string",
+      "enum": ["auto_gps", "watch", "manual", "post_round", "launch_monitor", "vendor_import"]
+    },
+    "strikeQuality": {
+      "type": "string",
+      "enum": ["flush", "thin", "fat"]
+    }
+  },
+  "properties": {
+    "shot_id": { "$ref": "#/$defs/uuid" },
+    "round_id": { "$ref": "#/$defs/uuid" },
+    "player_id": { "$ref": "#/$defs/uuid" },
+    "hole_number": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 18,
+      "description": "1-18 for a round on a course. 0 is the sentinel for round_type=range (no hole context)."
+    },
+    "shot_number_in_hole": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "timestamp_utc": { "$ref": "#/$defs/utcTimestamp" },
+    "timezone": {
+      "type": "string",
+      "description": "IANA time zone database name, e.g. 'America/Denver'.",
+      "pattern": "^[A-Za-z_]+(/[A-Za-z_+\\-0-9]+)+$"
+    },
+    "start_lat": { "type": "number", "minimum": -90, "maximum": 90 },
+    "start_lon": { "type": "number", "minimum": -180, "maximum": 180 },
+    "start_alt_m": { "type": "number", "description": "Metres above sea level; may be negative (below-sea-level courses)." },
+    "end_lat": { "type": "number", "minimum": -90, "maximum": 90 },
+    "end_lon": { "type": "number", "minimum": -180, "maximum": 180 },
+    "end_alt_m": { "type": "number" },
+    "club_id": {
+      "$ref": "#/$defs/uuid",
+      "description": "FK into this player's bag (not a fixed club enum -- bag entries are user data owned by apps/mobile's Drizzle schema). See types.ts ClubClass for the canonical club-class enum bag entries map onto for population-prior lookups."
+    },
+    "lie_start": { "$ref": "#/$defs/lie" },
+
+    "target_lat": { "type": "number", "minimum": -90, "maximum": 90 },
+    "target_lon": { "type": "number", "minimum": -180, "maximum": 180 },
+    "swing_type": { "$ref": "#/$defs/swingType" },
+    "round_type": { "$ref": "#/$defs/roundType" },
+    "lie_end": { "$ref": "#/$defs/lie" },
+    "penalty_flag": { "type": "boolean" },
+    "wind_speed_mps": { "type": "number", "minimum": 0 },
+    "wind_dir_deg": {
+      "type": "number",
+      "minimum": 0,
+      "exclusiveMaximum": 360,
+      "description": "Meteorological direction the wind blows FROM. Never fed raw into scoring -- physics.ts immediately decomposes it against shot bearing (wrap_to_pi(phi_wind - theta_shot)) into signed head/cross components."
+    },
+    "temp_c": { "type": "number" },
+    "pressure_hpa": { "type": "number", "minimum": 800, "maximum": 1100 },
+    "humidity_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+    "weather_source": { "$ref": "#/$defs/weatherSource" },
+    "data_source": { "$ref": "#/$defs/dataSource" },
+    "user_verified": { "type": "boolean" },
+    "strike_quality": { "$ref": "#/$defs/strikeQuality" },
+
+    "derived": {
+      "type": "object",
+      "description": "Computed at ingest by @caddybot/scoring, stored (not recomputed on read) so the whole shot history can be recomputed en masse when model_version advances.",
+      "additionalProperties": false,
+      "required": [
+        "model_version",
+        "shot_bearing_deg",
+        "measured_distance_yd",
+        "head_wind_mps",
+        "cross_wind_mps",
+        "air_density_kgm3",
+        "plays_like_yd",
+        "physics_residual_yd"
+      ],
+      "properties": {
+        "model_version": { "type": "string", "pattern": "^v[0-9]+$" },
+        "shot_bearing_deg": { "type": "number", "minimum": 0, "exclusiveMaximum": 360 },
+        "measured_distance_yd": { "type": "number", "minimum": 0 },
+        "head_wind_mps": { "type": "number", "description": "Signed; positive = into the golfer." },
+        "cross_wind_mps": { "type": "number", "description": "Signed; positive = left-to-right." },
+        "air_density_kgm3": { "type": "number", "exclusiveMinimum": 0 },
+        "plays_like_yd": { "type": "number", "minimum": 0 },
+        "physics_residual_yd": { "type": "number", "description": "measured_distance_yd minus plays_like-predicted distance; signed." }
+      }
+    }
+  },
+  "required": [
+    "shot_id", "round_id", "player_id", "hole_number", "shot_number_in_hole",
+    "timestamp_utc", "timezone",
+    "start_lat", "start_lon", "start_alt_m",
+    "end_lat", "end_lon", "end_alt_m",
+    "club_id", "lie_start"
+  ]
+}

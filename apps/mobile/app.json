@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Caddybot",
+    "slug": "caddybot",
+    "scheme": "caddybot",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "bundleIdentifier": "com.caddybot.app",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.caddybot.app",
+      "permissions": []
+    }
+  }
+}
