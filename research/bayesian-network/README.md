@@ -1,128 +1,89 @@
-# PrecisionCaddie Overview
-Golf Club Recommendation using Bayesian and HHM
+# PrecisionCaddie — Bayesian network club recommender
 
-PrecisionCaddie recommends the best golf club for a player based on the current playing conditions.
+The probabilistic-modeling prototype behind Caddybot, built for USF CS 562 (Probabilistic Reasoning).
+Given a player's handicap, the remaining distance, the lie and the wind, it recommends the club most
+likely to reach the target, using a discrete Bayesian network with exact inference.
 
-It uses a Bayesian Network to estimate the probability of different shot outcomes. The recommended club is the one with the highest probability of successfully reaching the target.
+This is probabilistic ML (Bayesian networks, conditional probability tables, Variable Elimination), not
+an LLM application. Development used an LLM in places; those cells are marked in the notebook and the
+bugs it helped find are logged in its final cell.
 
-# Project Goal
+## Model
 
-**Given:**
-- Player handicap
-- Remaining distance
-- Ball lie
-- Wind conditions
-
-**Goal**
-
-Recommend the golf club that maximizes the probability of hitting the intended target.
-
-# Deliverables:
-
-- A repository link containing a working Python implementation
-- A recorded presentation with an explanation and working demonstration
-- 1–2 slides explaining the model, assumptions, and inference or learning process
-- Run instructions covering setup, dependencies, and data
-- A short results summary using a measure, comparison, or case analysis
-
-# Variables:
-
-**PlayerSkill**
-- Derived from handicap
-- represents players' skill level
-
-Possible values:
 ```
-Low
-Medium
-High
+PlayerSkill ─┐
+Distance ────┤
+Lie ─────────┼──▶ ClubChoice
+Wind ────────┘
 ```
 
-**Distance**
+| Variable | States |
+|---|---|
+| PlayerSkill (from handicap) | low (scratch–5), mid (6–15), high (16+) |
+| Distance | Short (0–75 yd), Medium (76–150 yd), Long (151+ yd) |
+| Lie | Tee, Fairway, Rough, Bunker, Green |
+| Wind | Calm, Headwind, Tailwind, Crosswind |
+| ClubChoice | 14 clubs, Driver through Putter |
 
-- Remaining distance to the target
-- influences which clubs are reasonable choices
+The four parents have uniform priors. The 14 × 180 ClubChoice table is **derived, not hand-written**: for
+every combination of conditions, a shot-outcome engine scores each eligible club and the scores are
+normalized into a distribution.
 
-Possible values
-```
-Short
-Medium
-Long
-```
+**Shot-outcome engine**
+- Carry is Gaussian. Mean carry per club and skill comes from published handicap-level club distances;
+  dispersion is 5 / 7 / 10 % of carry for low / mid / high skill.
+- Lie and wind modifiers shift and widen the distribution; a hazard term scales down the chance of
+  finding the target.
+- Each club gets P(Short), P(Target), P(Long), P(Hazard). P(Target) across eligible clubs, normalized,
+  becomes that row of the table.
+- Eligibility rules: on the green, or inside 25 yards, it's the putter; no driver off the fairway;
+  only wedges through 5-iron from a bunker.
+- The carry model was sanity-checked against 832 launch-monitor shots.
 
-**Lie**
+**Inference:** exact, by Variable Elimination (pgmpy). The recommendation is the posterior mode, which is
+the club most likely to reach the target.
 
-- Current position of the golf ball
-- type of lie changes how easy it is to strike the ball cleanly
-- determines which clubs are practical
+## Results
 
-Possible values
-```
-Tee
-Fairway
-Rough
-Bunker
-Green
-```
+Mid-handicap player (10), 150 yards, fairway, calm:
 
-**Wind**
+| Club | P(ClubChoice) |
+|---|---|
+| Pitching wedge | 0.467 |
+| 9-iron | 0.238 |
+| Gap wedge | 0.225 |
+| 8-iron | 0.060 |
 
-- Current wind condition
-- changes the expected flight distance and shot accuracy
+With the same shot under different wind, the model clubs up into a headwind (PW → 9-iron), clubs down with a
+tailwind (PW → GW), and keeps the pick in a crosswind with lower confidence.
 
-Possible values
-```
-Calm
-Headwind
-Tailwind
-Crosswind
-```
+## Assumptions and limitations
 
-**Club**
+- The lie, wind and hazard constants come from golf domain knowledge, not from fitted data.
+- Distance has three states, so every distance in a bucket shares one representative target.
+- There are no labeled shot outcomes with lie and wind in this data, so results are evaluated under the
+  model's own engine. They show the value of conditioning on the playing conditions, not real-world accuracy.
 
-- The golf club currently being evaluated
-- Different clubs produce different distances and shot characteristics
+## Run it
 
-Possible values
-```
-Driver
-3-Wood
-4-Hybrid
-4-Iron
-5-Iron
-6-Iron
-7-Iron
-8-Iron
-9-Iron
-Pitching Wedge
-Gap Wedge
-Sand Wedge
-Lob Wedge
-Putter
-```
+1. Open `PrecisionCaddie.ipynb` in Google Colab (File → Upload notebook, or open it from GitHub).
+2. Upload the three CSVs from `data/` to the Colab session.
+3. Runtime → Run all. The first cell installs `pgmpy`.
+4. Try your own shot:
+   ```python
+   recommend_club(handicap=12, distance_yards=165, lie="Rough", wind="Headwind")
+   ```
 
-**ShotOutcome**
+## Data
 
-- The predicted result of using the selected club.
+| File | Source |
+|---|---|
+| `golf_club_distances_handicap.csv` | [HackMotion: golf club distances by handicap](https://hackmotion.com/golf-club-distances-by-handicap/) |
+| `golf_trajectory.csv` | [Kaggle: golf swing and trajectory data](https://www.kaggle.com/datasets/jamieb122/golf-swing-and-trajectory-data) |
+| `shot_baseline.csv` | [Kaggle: PGA Tour strokes-gained baseline values](https://www.kaggle.com/datasets/evancallaghan/pga-tour-strokes-gained-baseline-values) |
 
-Possible values
-```
-Short
-Target
-Long
-Hazard
-```
-*Meaning*
+## Future work
 
-`Short` -> The shot does not reach the intended distance.
-
-`Target` -> The shot reaches the desired landing area.
-
-`Long` -> The shot travels beyond the target.
-
-`Hazard` -> The shot lands in a bunker, water, trees, or another penalty area.
-
-## Data used from
-https://hackmotion.com/golf-club-distances-by-handicap/
-https://www.kaggle.com/datasets/jamieb122/golf-swing-and-trajectory-data
-https://www.kaggle.com/datasets/evancallaghan/pga-tour-strokes-gained-baseline-values
+- Learn the table from real shots (personal Arccos export) with Bayesian parameter learning, for a
+  personalized caddie. In the app, this becomes Phase 4 of the [Caddybot roadmap](../../README.md#roadmap).
+- Add a temporal model (an HMM over a round) to capture form and fatigue.
