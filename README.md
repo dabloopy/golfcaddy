@@ -130,7 +130,7 @@ which club recommendation is the wrong tool for.
 
 ## Research: PrecisionCaddie
 
-Before the app, the club-recommendation problem was modeled as a discrete Bayesian network:
+The club-recommendation problem was first modeled as a discrete Bayesian network:
 P(ClubChoice | PlayerSkill, Distance, Lie, Wind), with a 14 × 180 conditional probability table derived
 from a Gaussian shot-outcome engine and queried by exact inference (Variable Elimination, pgmpy). It
 lives in [`research/bayesian-network/`](research/bayesian-network/) with its own README, data and
