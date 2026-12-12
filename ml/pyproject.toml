@@ -3,6 +3,7 @@ name = "caddybot-ml"
 version = "0.1.0"
 description = "Caddybot offline ML CLI: ballistics ODE + polynomial surrogate, population priors, model-v1.json export. Never a runtime service (CLAUDE.md rule 3)."
 requires-python = ">=3.11"
+license = "MIT"
 dependencies = [
   "numpy>=1.26",
   "jsonschema>=4.22",

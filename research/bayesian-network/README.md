@@ -82,6 +82,8 @@ tailwind (PW → GW), and keeps the pick in a crosswind with lower confidence.
 | `golf_trajectory.csv` | [Kaggle: golf swing and trajectory data](https://www.kaggle.com/datasets/jamieb122/golf-swing-and-trajectory-data) |
 | `shot_baseline.csv` | [Kaggle: PGA Tour strokes-gained baseline values](https://www.kaggle.com/datasets/evancallaghan/pga-tour-strokes-gained-baseline-values) |
 
+These files are third-party data and are not covered by the repo's MIT license. See [`data/README.md`](data/README.md) for each file's terms.
+
 ## Future work
 
 - Learn the table from real shots (personal Arccos export) with Bayesian parameter learning, for a
