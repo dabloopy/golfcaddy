@@ -58,6 +58,7 @@ packages/scoring/   Pure TypeScript serving path. Imports nothing from React
 ml/                 Python CLI: ballistics ODE, population priors, artifact export
 apps/mobile/        Expo + expo-router, expo-sqlite + Drizzle
 docs/               Architecture, API spec, deployment & QA report
+research/           PrecisionCaddie: the Bayesian network prototype (Colab notebook + data)
 ```
 
 ## Getting started
@@ -126,6 +127,15 @@ Python and TypeScript implementations.
 **Out:** putting, chips and pitches inside 50 yards, bunker shots, and deliberate partial wedges.
 Inside 50 yards the decision stops being *which club* and becomes a technique-and-lie judgment,
 which club recommendation is the wrong tool for.
+
+## Research: PrecisionCaddie
+
+The club-recommendation problem was first modeled as a discrete Bayesian network:
+P(ClubChoice | PlayerSkill, Distance, Lie, Wind), with a 14 × 180 conditional probability table derived
+from a Gaussian shot-outcome engine and queried by exact inference (Variable Elimination, pgmpy). It
+lives in [`research/bayesian-network/`](research/bayesian-network/) with its own README, data and
+commit history. The app's Phase 4 player model builds on the same idea: per-club distributions that
+update from your own shots.
 
 ## Roadmap
 
