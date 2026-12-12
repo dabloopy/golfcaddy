@@ -1,6 +1,6 @@
 # PrecisionCaddie — Bayesian network club recommender
 
-The probabilistic-modeling prototype behind Caddybot, built for USF CS 562 (Probabilistic Reasoning).
+The probabilistic-modeling prototype behind GolfCaddy, built for USF CS 562 (Probabilistic Reasoning).
 Given a player's handicap, the remaining distance, the lie and the wind, it recommends the club most
 likely to reach the target, using a discrete Bayesian network with exact inference.
 
@@ -82,8 +82,10 @@ tailwind (PW → GW), and keeps the pick in a crosswind with lower confidence.
 | `golf_trajectory.csv` | [Kaggle: golf swing and trajectory data](https://www.kaggle.com/datasets/jamieb122/golf-swing-and-trajectory-data) |
 | `shot_baseline.csv` | [Kaggle: PGA Tour strokes-gained baseline values](https://www.kaggle.com/datasets/evancallaghan/pga-tour-strokes-gained-baseline-values) |
 
+These files are third-party data and are not covered by the repo's MIT license. See [`data/README.md`](data/README.md) for each file's terms.
+
 ## Future work
 
 - Learn the table from real shots (personal Arccos export) with Bayesian parameter learning, for a
-  personalized caddie. In the app, this becomes Phase 4 of the [Caddybot roadmap](../../README.md#roadmap).
+  personalized caddie. In the app, this becomes Phase 4 of the [GolfCaddy roadmap](../../README.md#roadmap).
 - Add a temporal model (an HMM over a round) to capture form and fatigue.

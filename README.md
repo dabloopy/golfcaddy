@@ -1,4 +1,4 @@
-# Caddybot
+# GolfCaddy
 
 An offline-capable mobile caddie. Standing over a shot, it tells you which club to hit — and *why* —
 by combining a ball-flight physics model with a statistical model of shot distributions.

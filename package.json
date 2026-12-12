@@ -2,6 +2,7 @@
   "name": "caddybot",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "packageManager": "pnpm@9.12.0",
   "scripts": {
     "typecheck": "pnpm -r --if-present run typecheck",
